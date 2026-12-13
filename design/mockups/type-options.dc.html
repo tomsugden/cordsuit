@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>A2 type options</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&amp;family=Jost:wght@400;600&amp;family=Inter:wght@400;700&amp;family=Rubik:wght@400;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div style="width: 1280px; height: 1000px; box-sizing: border-box; padding: 56px 80px; background: #ece6d6; color: #24221e; display: flex; flex-direction: column; gap: 28px">
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: #3b5670">A2 · four bold sans options on the Horizon layout</p>
+<sc-for list="{{options}}" as="o" hint-placeholder-count="4">
+<div style="display: flex; flex-direction: column">
+<div style="background: #cdd6d6; padding: 28px 32px 10px; display: flex; justify-content: space-between; align-items: flex-end; gap: 24px">
+<span style="font-family: {{o.display}}; font-weight: {{o.weight}}; letter-spacing: {{o.track}}; font-size: 88px; line-height: 0.9">The Cord Suit</span>
+<span style="font-family: {{o.display}}; font-weight: {{o.weight}}; letter-spacing: {{o.track}}; font-size: 40px; line-height: 1">Silver Jews</span>
+</div>
+<div style="height: 2px; background: #24221e"></div>
+<div style="display: flex; justify-content: space-between; gap: 24px; padding: 12px 32px 0">
+<span style="font-family: {{o.body}}; font-size: 18px; line-height: 1.4">An archive of the Silver Jews — songs, records, interviews, tour dates and drawings, kept since 1997.</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #4a463e; white-space: nowrap; padding-top: 4px">{{o.label}}</span>
+</div>
+</div>
+</sc-for>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":1000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      options: [
+        { label: 'archivo · Archivo 700 / 400', display: "'Archivo', sans-serif", weight: 700, track: '-0.02em', body: "'Archivo', sans-serif" },
+        { label: 'jost · Jost 600 / 400', display: "'Jost', sans-serif", weight: 600, track: '-0.01em', body: "'Jost', sans-serif" },
+        { label: 'inter · Inter 700 / 400', display: "'Inter', sans-serif", weight: 700, track: '-0.035em', body: "'Inter', sans-serif" },
+        { label: 'rubik · Rubik 700 / 400', display: "'Rubik', sans-serif", weight: 700, track: '-0.02em', body: "'Rubik', sans-serif" }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>

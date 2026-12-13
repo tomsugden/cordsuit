@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Cord Suit — American Water</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&amp;family=Jost:wght@400;500;600&amp;family=Inter:wght@400;500;700&amp;family=Rubik:wght@400;500;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#24221e;text-decoration:none}a:hover{color:#8a4b2a;text-decoration:underline}
+summary{cursor:pointer}
+</style>
+</helmet>
+<div style="background: #ece6d6; color: #24221e; font-family: {{body}}; min-height: 100vh">
+<header style="max-width: 1120px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 16px">
+<a href="Main.dc.html" style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase">The Cord Suit</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 24px; font-family: 'IBM Plex Mono', monospace; font-size: 13px">
+<a href="A2-songs.dc.html">Songs</a><a href="#" aria-current="page" style="color: #8a4b2a; text-decoration: underline">Records</a><a href="A2-articles.dc.html">Articles</a><a href="A2-gigs.dc.html">Gigs</a><a href="A2-drawings.dc.html">Drawings</a><a href="A2-tabs.dc.html">Tablature</a><a href="A2-books.dc.html">Books</a>
+</nav>
+</header>
+
+<section style="background: {{sky}}">
+<div style="max-width: 1120px; margin: 0 auto; padding: 64px 32px 0; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 48px">
+<img src="/_blob/2369e30fd6c06a68f0eb65ca5fa68451" alt="American Water cover, painting by Chris Kysor" style="width: 400px; max-width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block; margin-bottom: -2px">
+<div style="flex: 1 1 360px; padding-bottom: 24px">
+<p style="margin: 0 0 16px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}}"><a href="#" style="color: inherit">Records</a> / Third album</p>
+<h1 style="margin: 0; font-family: {{display}}; font-weight: {{weight}}; font-size: 88px; line-height: 0.92; letter-spacing: {{track}}">American Water</h1>
+</div>
+</div>
+</section>
+<div style="height: 2px; background: #24221e"></div>
+<div style="max-width: 1120px; margin: 0 auto; padding: 20px 32px 0; display: flex; flex-wrap: wrap; gap: 12px 48px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #4a463e">
+<span>1998</span><span>Drag City DC149 (US)</span><span>Domino WIG56 (Europe)</span><span>LP, CD</span>
+</div>
+
+<section style="max-width: 1120px; margin: 0 auto; padding: 72px 32px 0; display: flex; flex-wrap: wrap; gap: 64px">
+<div style="flex: 3 1 460px; min-width: 0">
+<h2 style="margin: 0 0 12px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}}">Tracklisting</h2>
+<ol style="margin: 0; padding: 0; list-style: none; border-top: 2px solid #24221e">
+<sc-for list="{{tracks}}" as="t" hint-placeholder-count="12">
+<li style="display: flex; align-items: baseline; gap: 20px; padding: 11px 0; border-bottom: 1px solid #bdb5a2">
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #4a463e; width: 20px">{{t.n}}</span>
+<sc-if value="{{t.linked}}" hint-placeholder-val="{{ true }}"><a href="#" style="flex: 1; font-size: 18px; font-weight: 500">{{t.title}}</a></sc-if>
+<sc-if value="{{t.unlinked}}" hint-placeholder-val="{{ false }}"><span style="flex: 1; font-size: 18px; font-weight: 500; color: #4a463e">{{t.title}}</span></sc-if>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #4a463e">{{t.tag}}</span>
+</li>
+</sc-for>
+</ol>
+<a href="#" style="display: inline-block; margin-top: 16px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8a4b2a">Guitar chords for the album →</a>
+</div>
+
+<aside style="flex: 2 1 300px; min-width: 0">
+<h2 style="margin: 0 0 12px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}}">Credits</h2>
+<dl style="margin: 0; border-top: 2px solid #24221e; font-size: 16px; line-height: 1.45">
+<div style="padding: 11px 0; border-bottom: 1px solid #bdb5a2"><dt style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #4a463e">Band</dt><dd style="margin: 4px 0 0">Tim Barnes, D.C. Berman, Michael Fellows, Steve Malkmus, Chris Stroffolino</dd></div>
+<div style="padding: 11px 0; border-bottom: 1px solid #bdb5a2"><dt style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #4a463e">Produced by</dt><dd style="margin: 4px 0 0">Nicolas Vernhes and The Silver Jews</dd></div>
+<div style="padding: 11px 0; border-bottom: 1px solid #bdb5a2"><dt style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #4a463e">Recorded at</dt><dd style="margin: 4px 0 0">The Rare Book Room, Brooklyn</dd></div>
+<div style="padding: 11px 0; border-bottom: 1px solid #bdb5a2"><dt style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #4a463e">Mastered at</dt><dd style="margin: 4px 0 0">Abbey Road, London</dd></div>
+<div style="padding: 11px 0; border-bottom: 1px solid #bdb5a2"><dt style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #4a463e">Cover painting</dt><dd style="margin: 4px 0 0">Chris Kysor</dd></div>
+</dl>
+</aside>
+</section>
+
+<section style="max-width: 1120px; margin: 0 auto; padding: 88px 32px 0; display: flex; flex-wrap: wrap; gap: 64px">
+<div style="flex: 3 1 460px; min-width: 0">
+<h2 style="margin: 0 0 12px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}}">Press</h2>
+<details open style="border-top: 2px solid #24221e; border-bottom: 1px solid #bdb5a2; padding: 14px 0">
+<summary style="font-family: {{display}}; font-weight: {{weight}}; letter-spacing: {{track}}; font-size: 22px">Drag City press release</summary>
+<p style="margin: 14px 0 0; padding: 24px; border: 1px dashed #8f8775; font-size: 16px; line-height: 1.6; color: #4a463e">[ Press release text from the archive, four paragraphs ]</p>
+</details>
+<sc-for list="{{reviews}}" as="r" hint-placeholder-count="6">
+<details style="border-bottom: 1px solid #bdb5a2; padding: 14px 0">
+<summary style="display: flex; justify-content: space-between; gap: 16px; list-style: none">
+<span style="font-size: 18px; font-weight: 500">{{r.title}}</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #4a463e; white-space: nowrap; padding-top: 4px">{{r.by}}</span>
+</summary>
+<p style="margin: 12px 0 0; color: #4a463e">[ Review text from the archive ]</p>
+</details>
+</sc-for>
+</div>
+<aside style="flex: 2 1 300px; min-width: 0">
+<h2 style="margin: 0 0 12px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}}">Articles about this record</h2>
+<div style="border-top: 2px solid #24221e">
+<sc-for list="{{articles}}" as="a" hint-placeholder-count="4">
+<a href="#" style="display: block; padding: 11px 0; border-bottom: 1px solid #bdb5a2; font-size: 16px">{{a}}</a>
+</sc-for>
+</div>
+</aside>
+</section>
+
+<nav aria-label="Other records" style="max-width: 1120px; margin: 0 auto; padding: 96px 32px 0">
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; border-top: 2px solid #24221e; padding-top: 20px">
+<a href="#" style="display: flex; align-items: center; gap: 16px">
+<img src="/_blob/25e665ef9f8ef4df801f779fbeb1fc25" alt="" style="width: 72px; height: 72px; object-fit: cover; display: block">
+<span><span style="display: block; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #4a463e">← 1996</span><span style="font-family: {{display}}; font-weight: {{weight}}; letter-spacing: {{track}}; font-size: 22px">The Natural Bridge</span></span>
+</a>
+<a href="#" style="display: flex; align-items: center; justify-content: flex-end; gap: 16px; text-align: right">
+<span><span style="display: block; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #4a463e">2001 →</span><span style="font-family: {{display}}; font-weight: {{weight}}; letter-spacing: {{track}}; font-size: 22px">Bright Flight</span></span>
+<img src="/_blob/2931cc259668328bb6905b2011f54e1d" alt="" style="width: 72px; height: 72px; object-fit: cover; display: block">
+</a>
+</div>
+</nav>
+
+<footer style="max-width: 1120px; margin: 0 auto; padding: 96px 32px 64px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; line-height: 1.8; color: #4a463e">
+<p style="margin: 0">The Cord Suit, a Silver Jews archive since 1997. <a href="#" style="text-decoration: underline">Credits and contributors</a></p>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"sky":{"editor":"color","default":"#cdd6d6","options":["#cdd6d6","#d9cfb8","#e3d3c4"]},"accent":{"editor":"color","default":"#3b5670"},"type":{"editor":"enum","default":"archivo","options":["archivo","jost","inter","rubik"]},"$preview":{"width":1280,"height":2300}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const T = {
+      archivo: { display: "'Archivo', sans-serif", weight: 700, track: '-0.02em', body: "'Archivo', sans-serif" },
+      jost: { display: "'Jost', sans-serif", weight: 600, track: '-0.01em', body: "'Jost', sans-serif" },
+      inter: { display: "'Inter', sans-serif", weight: 700, track: '-0.035em', body: "'Inter', sans-serif" },
+      rubik: { display: "'Rubik', sans-serif", weight: 700, track: '-0.02em', body: "'Rubik', sans-serif" }
+    };
+    const t = T[this.props.type ?? 'archivo'] ?? T.archivo;
+    const names = ['Random Rules', 'Smith & Jones Forever', 'Night Society', 'Federal Dust', 'People', 'Blue Arrangements', 'We Are Real', 'Send in the Clouds', 'Like Like the the the Death', 'Buckingham Rabbit', "Honk If You're Lonely", 'The Wild Kindness'];
+    return {
+      ...t,
+      sky: this.props.sky ?? '#cdd6d6',
+      accent: this.props.accent ?? '#3b5670',
+      tracks: names.map((title, i) => {
+        const linked = title !== 'Night Society';
+        return { n: String(i + 1).padStart(2, '0'), title, linked, unlinked: !linked, tag: linked ? 'lyrics' : 'no lyrics yet' };
+      }),
+      reviews: [
+        { title: 'Dazed & Confused, No. 48', by: 'Nov 1998' },
+        { title: 'Pitchfork', by: 'Zach Hammerman' },
+        { title: 'Poetic Comedians Craft Charming Album', by: 'Douglas Wolk' },
+        { title: 'The List', by: 'Paul Whitelaw' },
+        { title: 'Mojo', by: 'Sylvia Simmons' },
+        { title: 'Philadelphia Weekly', by: 'William Ricchini' }
+      ],
+      articles: ['Silver Jews Make Splash with American Water', 'From a Texaco Sign', 'Not Mad About You', 'Indie Workshop', 'A New Shine']
+    };
+  }
+}
+</script>
+</body>
+</html>
