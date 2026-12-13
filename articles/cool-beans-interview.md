@@ -4,7 +4,7 @@ subtitle: Interview with David Berman and Bob Nastanovich
 category: articles
 layout: article
 source:
-  name: Cool Beans!
+  name: "Cool Beans! #4"
 author:
   name: Matt Kelly
 date: 23rd September 1994

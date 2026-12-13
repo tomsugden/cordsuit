@@ -1,5 +1,5 @@
 ---
-title: "News"
+title: "News 2009–2011"
 category: news
 layout: article
 ---
@@ -94,4 +94,9 @@ There needs to be something more. I'll see what that might be.DCBif you want to 
 
 ## News Archives
 
-* News 2003 and Before* News 2004* News 2005* News 2006* News 2007* News 2008
+- [News 2008](news-2008.html)
+- [News 2007](news-2007.html)
+- [News 2006](news-2006.html)
+- [News 2005](news-2005.html)
+- [News 2004](news-2004.html)
+- [News 2003 and before](news-2003-and-before.html)

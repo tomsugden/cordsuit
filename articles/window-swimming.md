@@ -4,8 +4,6 @@ category: articles
 layout: article
 author:
   name: Domenic Maltempi
-source:
-  name: Unknown
 songs:
   - trains-across-the-sea
 records:

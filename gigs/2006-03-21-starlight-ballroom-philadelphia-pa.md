@@ -1,6 +1,6 @@
 ---
 venue: Starlight Ballroom
-location: Philadelphia PA
+location: Philadelphia, PA
 date: 2006-03-21
 tour: North America, March–April 2006
 setlist:

@@ -2,8 +2,6 @@
 title: Such Nice Boys...
 category: articles
 layout: article
-source:
-  name: Unknown
 songs:
   - random-rules
   - we-are-real

@@ -2,8 +2,6 @@
 title: Berman Untangles New Silver Jews Album
 category: articles
 layout: article
-source:
-  name: Unknown
 songs:
   - animal-shapes
   - khole

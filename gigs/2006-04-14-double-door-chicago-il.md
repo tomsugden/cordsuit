@@ -1,6 +1,6 @@
 ---
 venue: Double Door
-location: Chicago IL
+location: Chicago, IL
 date: 2006-04-14
 tour: North America, March–April 2006
 setlist:

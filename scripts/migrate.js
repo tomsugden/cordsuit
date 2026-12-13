@@ -1,6 +1,9 @@
 // One-off migration: move metadata the build needs into front matter and
 // fix data errors in the source files. Run once, review the diff, commit.
 // Kept in the repo as a record of what changed; see CHANGES.md.
+// It has already been run. It expects the original content, so running it
+// again on the migrated files will fail. Later hand edits are listed in
+// CHANGES.md and are not in this script.
 //
 //   node scripts/migrate.js
 
@@ -295,6 +298,9 @@ async function migrateArticles() {
     const d = a.data;
     if (d.author && /^unkn/i.test(d.author.name ?? '')) delete d.author;
     if (d.author && !d.author.name) delete d.author;
+    if (/^unkn/i.test(d.source?.name ?? '')) {
+      if (d.source.url) delete d.source.name; else delete d.source;
+    }
     if (d.source?.name) d.source.name = d.source.name.replace('&amp;', '&').replace('Provincilizm', 'Provincializm');
     if (d.date) d.date = String(d.date).replace('Septempber', 'September').trim();
     const sd = sortDate(d.date);

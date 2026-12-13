@@ -4,8 +4,6 @@ category: articles
 layout: article
 author:
   name: Stéphane Deschamps
-source:
-  name: Unknown
 records:
   - starlite-walker
 ---

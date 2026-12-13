@@ -2,8 +2,6 @@
 title: David Berman and Stephen Malkmus Interview
 category: articles
 layout: article
-source:
-  name: Unknown
 songs:
   - we-are-real
 records:

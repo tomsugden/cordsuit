@@ -1,6 +1,6 @@
 ---
 venue: Little Brothers
-location: Columbus OH
+location: Columbus, OH
 date: 2006-03-24
 tour: North America, March–April 2006
 setlist:

@@ -5,8 +5,6 @@ layout: article
 author:
   name: Ben Oswest
   url: http://boswestblog.com
-source:
-  name: Unknown
 date: 29 September 2006
 sort_date: 2006-09-29
 songs:

@@ -1,6 +1,6 @@
 ---
 venue: Satellite Ballroom
-location: Charlottesville VA
+location: Charlottesville, VA
 date: 2006-03-16
 tour: North America, March–April 2006
 setlist:

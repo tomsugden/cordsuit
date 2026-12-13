@@ -64,6 +64,7 @@ async function main() {
     const d = a.data;
     if (!d.title) err(a.file, 'missing title');
     if (d.author && (!d.author.name || /^unkn/i.test(d.author.name))) err(a.file, 'author name missing or "Unknown": remove author instead');
+    if (d.source && /^unkn/i.test(d.source.name ?? '')) err(a.file, 'source name "Unknown": remove it instead');
     if (d.sort_date && !/^\d{4}(-\d{2}(-\d{2})?)?$/.test(d.sort_date)) err(a.file, `bad sort_date ${d.sort_date}`);
     for (const s of d.songs ?? []) if (!songSlugs.has(s)) err(a.file, `unknown song ${s}`);
     for (const r of d.records ?? []) if (!recordSlugs.has(r)) err(a.file, `unknown record ${r}`);

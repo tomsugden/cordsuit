@@ -1,6 +1,6 @@
 ---
 venue: Webster Hall
-location: New York NY
+location: New York, NY
 date: 2006-03-18
 tour: North America, March–April 2006
 setlist:

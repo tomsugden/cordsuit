@@ -4,7 +4,9 @@ album: lookout-mountain-lookout-sea
 category: tablature
 ---
 
-// What Is Not But Could Be If //G D Em
+## What Is Not But Could Be If
+
+G D Em
 
 What is not but could be if Em  D Gwhat could appear in the morning mist G  D Emwith all associated risk
 
@@ -12,7 +14,11 @@ Em   D  Gwhat is not but could be if
 
 What was not but could have beenwas my obsession way back whennow I just remember thiswhat is not but could be if
 
-Dwhat is not but could be if Cwe could be crossing  Gthis abridged abyss into beginning Dand failure's got you in its grasp   Cand you're reaching for your very last Gvicious beginningone has lived life carelesslyif he or she has failed to seethat the truth is not alive or deadthe truth is struggling to be saidso how do we get out of this?family shadows all of thisthrough what is not but could be ifwith all associated riskwhat is not but could be ifwe could be crossingthis abridged abyss into beginningand failure's got you in its graspand you're reaching for your very lastvicious beginning/// Candy Jail ////GPain works on a sliding scaleEmSo does pleasure in a candy jail
+Dwhat is not but could be if Cwe could be crossing  Gthis abridged abyss into beginning Dand failure's got you in its grasp   Cand you're reaching for your very last Gvicious beginningone has lived life carelesslyif he or she has failed to seethat the truth is not alive or deadthe truth is struggling to be saidso how do we get out of this?family shadows all of thisthrough what is not but could be ifwith all associated riskwhat is not but could be ifwe could be crossingthis abridged abyss into beginningand failure's got you in its graspand you're reaching for your very lastvicious beginning
+
+## Candy Jail
+
+GPain works on a sliding scaleEmSo does pleasure in a candy jail
 
 C     DTrue love doesn't come around any more than fate allows on a
 

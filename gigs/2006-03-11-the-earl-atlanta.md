@@ -1,6 +1,6 @@
 ---
 venue: The Earl
-location: Atlanta GA
+location: Atlanta, GA
 date: 2006-03-11
 tour: North America, March–April 2006
 setlist:

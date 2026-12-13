@@ -1,6 +1,6 @@
 ---
 venue: Blind Pig
-location: Ann Arbor MI
+location: Ann Arbor, MI
 date: 2006-03-25
 tour: North America, March–April 2006
 setlist:

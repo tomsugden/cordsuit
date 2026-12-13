@@ -1,6 +1,6 @@
 ---
 venue: Middle East Club
-location: Cambridge MA
+location: Cambridge, MA
 date: 2006-03-19
 tour: North America, March–April 2006
 setlist:

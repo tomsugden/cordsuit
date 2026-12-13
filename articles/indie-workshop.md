@@ -4,8 +4,6 @@ category: articles
 layout: article
 author:
   name: Joe W
-source:
-  name: Unknown
 records:
   - american-water
   - bright-flight

@@ -4,7 +4,7 @@ subtitle: Excerpts from an article on the lo-fi music scene
 category: articles
 layout: article
 source:
-  name: Option Magazine
+  name: "Option Magazine #59"
 author:
   name: Brad Lips
 date: November 1994

@@ -1,6 +1,6 @@
 ---
 venue: Ottobar
-location: Baltimore MD
+location: Baltimore, MD
 date: 2006-03-22
 tour: North America, March–April 2006
 setlist:

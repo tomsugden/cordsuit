@@ -2,8 +2,6 @@
 title: The Late, Great Silver Jews
 author:
   name: Chris Nelson
-source:
-  name: Unknown
 category: articles
 layout: article
 songs:

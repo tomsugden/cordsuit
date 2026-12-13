@@ -1,6 +1,6 @@
 ---
-venue: Grey Eagle Tavern &amp; Music Hall
-location: Asheville NC
+venue: Grey Eagle Tavern & Music Hall
+location: Asheville, NC
 date: 2006-03-12
 tour: North America, March–April 2006
 setlist:
