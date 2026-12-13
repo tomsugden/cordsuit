@@ -1,26 +1,30 @@
 ---
 title: American Water Guitar Chords
+album: american-water
 category: tablature
-layout: article
 ---
 
 ## Random Rules
 
-Verse : C Em f (xx3210) CChorus: Dm f Dm f Dm f C
+Verse: C Em f (xx3210) C
+
+Chorus: Dm f Dm f Dm f C
 
 ## Smith and Jones Forever
 
-Verse : Am f , Am f C EChorus: G Am (E with toggle)
+Verse: Am f , Am f C E
+
+Chorus: G Am (E with toggle)
 
 ## Federal Dust
 
-Verse : C#m Bb Dm F# E but is probably in another tuning
+Verse: C#m Bb Dm F# E but is probably in another tuning
 
 Chorus: C#m F# E F# E
 
 ## People
 
-Verse : x02124, x02120 
+Verse: x02124, x02120 
 
 Chorus: E, B7
 
@@ -234,11 +238,11 @@ wow oh oh...
 
 ## Buckingham Rabbit
 
-Verse : G, F, Em 3x, D, Em twice.
+Verse: G, F, Em 3x, D, Em twice.
 
 Chorus: Fmaj7, Am
 
-## Honk If You're Lonely Tonight
+## Honk If You're Lonely
 
 Verse: D, E, G, a crazy chord that I think is just B string 3rd fret, D
 
@@ -246,7 +250,7 @@ Chorus: G, A, D, G, D, G, D, G, A, D
 
 ## The Wild Kindness
 
-Verse : Em, C, C, Em, Em, C, C, G
+Verse: Em, C, C, Em, Em, C, C, G
 
 Chorus: D, Am, C, G, D, Am, G, D, Am, G, D, Am, C
 

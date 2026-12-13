@@ -1,11 +1,9 @@
 ---
 venue: Puerto Habana
 location: Toulouse, France
-date: 27th June 2006
-setlist:
-encore:
+date: 2006-06-27
+tour: Europe, June 2006
 category: gigs
-layout: gig
 ---
 
 Setlist unknown.

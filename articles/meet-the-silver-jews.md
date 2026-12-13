@@ -3,10 +3,16 @@ title: Meet the Silver Jews
 source:
   name: Addicted to Noise
 date: October 96
-author: 
+author:
   name: Chris Nelson
 category: articles
 layout: article
+sort_date: 1996-10
+songs:
+  - dallas
+  - inside-the-golden-days-of-missing-you
+records:
+  - the-natural-bridge
 ---
 
 Some people look at errors as bad things, as mistakes to be avoided. Not the Silver Jews' David Berman. He sees them as inspirational gold for the mining. In fact, sometimes he even tries to commit them. "A lot of times, I'll see something and I'll get it wrong," explains Berman. "I'll read a book sometimes really fast, or I'll open up to a page, purposely to allow a sentence to hit me wrong, and use the error to my favor."

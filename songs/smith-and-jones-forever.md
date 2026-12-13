@@ -1,5 +1,5 @@
 ---
-title: "Smith &amp; Jones Forever"
+title: "Smith & Jones Forever"
 category: songs
 layout: song
 ---

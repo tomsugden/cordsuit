@@ -4,8 +4,16 @@ category: articles
 layout: article
 source:
   name: The Aquarium Drunkard
-author:
-  name: Unknwon
+songs:
+  - like-like-the-the-the-death
+  - my-pillow-is-the-threshold
+  - open-field
+  - send-in-the-clouds
+  - strange-victory-strange-defeat
+  - suffering-jukebox
+records:
+  - american-water
+  - lookout-mountain-lookout-sea
 ---
 
 ## Part 1

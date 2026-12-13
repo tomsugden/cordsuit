@@ -7,6 +7,11 @@ source:
   name: Sonicnet
 author:
   name: Chris Nelson
+songs:
+  - blue-arrangements
+  - random-rules
+records:
+  - american-water
 ---
 
 Silver Jews leader David Berman, in town to give a poetry reading, sat straight-backed in the tiny Chinese eatery with nothing before him but a Corona that he had poured into a juice glass. It was an odd juxtaposition - not only the beer in the juice glass, but the Mexican beer in an Asian restaurant. But then, Berman lives and breathes such contradictions - at least in his poetry. 

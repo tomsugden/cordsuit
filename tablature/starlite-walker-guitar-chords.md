@@ -1,10 +1,8 @@
 ---
-title: "Starlite Walker Guitar Chords"
+title: Starlite Walker Guitar Chords
+album: starlite-walker
 category: tablature
-layout: article
 ---
-
-
 
 ## Trains Across the Sea
 

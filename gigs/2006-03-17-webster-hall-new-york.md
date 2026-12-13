@@ -1,10 +1,11 @@
 ---
 venue: Webster Hall
 location: New York NY
-date: 17th March 2006
+date: 2006-03-17
+tour: North America, March–April 2006
 setlist:
   - Slow Education
-  - Smith and Jones
+  - Smith & Jones Forever
   - Animal Shapes
   - Random Rules
   - Dallas
@@ -21,5 +22,6 @@ setlist:
 encore:
   - There is a Place
 category: gigs
-layout: gig
 ---
+
+

@@ -4,10 +4,11 @@ subtitle: Interview with David Berman and Bob Nastanovich
 category: articles
 layout: article
 source:
-  name: Cool Beans! #4
+  name: Cool Beans!
 author:
   name: Matt Kelly
-date: 23rd Septempber 1994
+date: 23rd September 1994
+sort_date: 1994-09-23
 ---
 
 CB: Where does the name Silver Jews come from?

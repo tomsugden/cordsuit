@@ -1,7 +1,7 @@
 ---
-title: "Lookout Mountain, Lookout Sea Guitar Chords"
+title: Lookout Mountain, Lookout Sea Guitar Chords
+album: lookout-mountain-lookout-sea
 category: tablature
-layout: article
 ---
 
 // What Is Not But Could Be If //G D Em

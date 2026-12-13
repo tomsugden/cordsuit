@@ -1,11 +1,19 @@
 ---
-title: "Window Swimming with David Berman and the Titans"
+title: Window Swimming with David Berman and the Titans
 category: articles
 layout: article
 author:
   name: Domenic Maltempi
 source:
   name: Unknown
+songs:
+  - trains-across-the-sea
+records:
+  - starlite-walker
+  - the-natural-bridge
+  - american-water
+  - bright-flight
+  - the-arizona-record
 ---
 
 I am a 'fan' of the music and the over-all art of David's for a long time, the music came to me. I'm sure more than a few readers are in the same submarine, enough said then. No 'all the news that's fit to print,' quasi-objectivity or something here. 
@@ -78,4 +86,4 @@ Q: Why does the humor of Bobcat Goldthwaite seem unthinkable in the year 2002 as
 
 DB: I was in L.A. last month for the first time. There was a map of the stars homes taped to the window of a convenience store. I jotted a few addresses down. Later on the sun was setting and I knew I only had time to see one. I fiddled with the city map and my list and after many twists and reverses found myself in front of Pauly Shore's place. It was fairly big, dark brown and fronted by a high brown wooden fence with an arch exposing the front door and about a third of the front of the house. It was a rather gloomy complex compared to its neighbors. It was almost dark and the only light was a small window, like something out of a German fairy tale, about two by three, six feet of the ground, with an dark orange light coming through old glass. It seemed like it stood for the fading of his career. It also seemed like it stood for the fading of my career. 
 
-My very special thanks to Jason for his assistance in setting up the interview, and Lisa at Drag City Records, and of course to David Berman (thanks David). 
+My very special thanks to Jason for his assistance in setting up the interview, and Lisa at Drag City Records, and of course to David Berman (thanks David).

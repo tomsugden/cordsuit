@@ -1,26 +1,26 @@
 ---
 venue: The 40 Watt
 location: Athens, GA
-date: 10th March 2006
+date: 2006-03-10
+tour: North America, March–April 2006
 setlist:
   - Random Rules
-  - Smith and Jones Forever
+  - Smith & Jones Forever
   - I'm Getting Back Into Getting Back Into You
   - Sometimes a Pony Gets Depressed
   - Trains Across the Sea
   - New Orleans
-  - How Can I Love You (If You Won't Lie Down)
+  - How Can I Love You If You Won't Lie Down
   - Inside the Golden Days of Missing You
   - Dallas
   - Horseleg Swastikas
   - Sleeping is the Only Love
   - Slow Education
   - Punks in the Beerlight
-  - I Loved Them Every One (TG Sheppard)
+  - I Loved Them Every One (T.G. Sheppard cover)
 encore:
   - Buckingham Rabbit
 category: gigs
-layout: gig
 ---
 
 This was the first show of Silver Jews' first tour. Spiritual Family Reunion opened the show.

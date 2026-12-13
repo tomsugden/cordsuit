@@ -1,9 +1,9 @@
 ---
 venue: Bluebird
 location: Bloomington IN
-date: 13th Apr 2006
+date: 2006-04-13
+tour: North America, March–April 2006
 category: gigs
-layout: gig
 ---
 
 Setlist unknown.

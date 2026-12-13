@@ -4,9 +4,11 @@ category: articles
 layout: article
 source:
   name: Village Voice
-author:
-  name: Unknown
 date: April 2008
+sort_date: 2008-04
+records:
+  - tanglewood-numbers
+  - lookout-mountain-lookout-sea
 ---
 
 "My Morning Jacket - love the way it sounds... until you're on the subway, and you can concentrate on what he's saying, and all of a sudden, you're like 'Oh my God, this guy had no idea what he was doing, and he was just hoping to get this stuff by without anyone really noticing.' And he's done a wonderful job of it, because if you don't pay attention, you don't notice these terribly embarrassing things."
@@ -117,4 +119,4 @@ David: For me, and maybe you'll be surprised at this - but I think that music fa
 
 I think it's more of a I don't know who they are, versus those that love. I've never heard of a hate. Maybe I'm just not talking to the right people.
 
-David: Google “I hate the Silver Jews.” I did that once, and there was a quote from Sufjan Stevens interview. He said “I hate bands that make fun of religion ... I hate the Silver Jews and other bands that make fun of religion.” 
+David: Google “I hate the Silver Jews.” I did that once, and there was a quote from Sufjan Stevens interview. He said “I hate bands that make fun of religion ... I hate the Silver Jews and other bands that make fun of religion.”

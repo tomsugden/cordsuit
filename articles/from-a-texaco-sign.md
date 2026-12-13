@@ -9,6 +9,22 @@ source:
 author:
   name: Matt Gonzales
 date: 1st November 2005
+sort_date: 2005-11-01
+songs:
+  - im-getting-back-into-getting-back-into-you
+  - inside-the-golden-days-of-missing-you
+  - new-orleans
+  - sometimes-a-pony-gets-depressed
+  - there-is-a-place
+  - time-will-break-the-world
+  - we-are-real
+records:
+  - starlite-walker
+  - the-natural-bridge
+  - american-water
+  - bright-flight
+  - tanglewood-numbers
+  - the-arizona-record
 ---
 
 About 10 years ago I bought The Arizona Record by the Silver Jews because it listed R. Nastanovich (Bob Nastanovich, the percussionist for Pavement) as one of the members, along with D.C. Berman and Hazel Figurine. At the time I was hot for anything remotely Pavement-related, and was later elated when I figured out that guitarist Hazel Figurine was really Steve Malkmus. The record itself sounded more or less like a folkier Pavement, with Malkmus singing backing vocals and some lead vocals on every song. It wasn't easy listening; it sounded as if they'd sat a boom box down in the room and pressed record before launching into each song -- which is exactly what they did.

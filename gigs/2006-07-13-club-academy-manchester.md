@@ -1,15 +1,16 @@
 ---
 venue: Club Academy
 location: Manchester
-date: 13th July 2006
+date: 2006-07-13
+tour: Later in 2006
 setlist:
-  - Black and Brown Blues  
+  - Black and Brown Blues
   - Animal Shapes
   - Sleeping is the Only Love
-  - Punks in the bearlight
-  - Smith and Jones Forever
-  - How can I love you when you won't lie down
-  - I'm Getting Back into Getting Back Into You
+  - Punks in the Beerlight
+  - Smith & Jones Forever
+  - How Can I Love You If You Won't Lie Down
+  - I'm Getting Back Into Getting Back Into You
   - Random Rules
   - Dallas
   - Time Will Break the World
@@ -20,7 +21,6 @@ setlist:
   - Trains Across the Sea
   - There is a Place
 category: gigs
-layout: gig
 ---
 
 Support by Marble Valley.

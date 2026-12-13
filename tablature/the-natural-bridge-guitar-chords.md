@@ -1,10 +1,8 @@
 ---
-title: "The Natural Bridge Guitar Chords"
+title: The Natural Bridge Guitar Chords
+album: the-natural-bridge
 category: tablature
-layout: article
 ---
-
-
 
 ## How to Rent a Room
 
@@ -70,7 +68,7 @@ E|---0--0--0-|
 
 ( G A D ) , ( Emin A G ) 
 
-## Albermarle Station
+## Albemarle Station
 
 
 e|-3--0--0--3-| 

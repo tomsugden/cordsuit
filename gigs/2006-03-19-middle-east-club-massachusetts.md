@@ -1,17 +1,18 @@
 ---
 venue: Middle East Club
 location: Cambridge MA
-date: 19th March 2006
+date: 2006-03-19
+tour: North America, March–April 2006
 setlist:
   - Black and Brown Blues
   - Animal Shapes
-  - Smith and Jones Forever
+  - Smith & Jones Forever
   - Pet Politics
   - Buckingham Rabbit
   - Trains Across the Sea
   - How Can I Love You If You Won't Lie Down
   - How to Rent a Room
-  - I'm Getting Back into Getting Back into You
+  - I'm Getting Back Into Getting Back Into You
   - Random Rules
   - Horseleg Swastikas
   - The Poor, The Fair and The Good
@@ -19,9 +20,8 @@ encore:
   - Slow Education
   - There is a Place
   - Punks in the Beerlight
-  - I Loved them Every One
+  - I Loved Them Every One (T.G. Sheppard cover)
 category: gigs
-layout: gig
 ---
 
 ![Setlist](http://www.bradleysalmanac.com/pictures/2006-04/sjsetlist.jpg)

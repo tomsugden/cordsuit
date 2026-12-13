@@ -1,28 +1,28 @@
 ---
 venue: Webster Hall
 location: New York NY
-date: 18th March 2006
+date: 2006-03-18
+tour: North America, March–April 2006
 setlist:
   - I'm Getting Back Into Getting Back Into You
   - Sometimes a Pony Gets Depressed
-  - Oh Captain My Captain (Walt Whitman)
+  - O Captain! My Captain! (Walt Whitman)
   - Animal Shapes
   - How to Rent a Room
   - Trains Across the Sea
-  - How Can I Love You (If You Won't Lie Down)
-  - Smith and Jones  
+  - How Can I Love You If You Won't Lie Down
+  - Smith & Jones Forever
   - Dallas
-  - Horseleg Swastikas  
-  - Slow Education  
-  - Random Rules  
-  - The Poor, The Fair, The Good
+  - Horseleg Swastikas
+  - Slow Education
+  - Random Rules
+  - The Poor, The Fair and The Good
   - Sleeping is the Only Love
   - Pretty Eyes
 encore:
   - Pet Politics
   - Punks in the Beerlight
 category: gigs
-layout: gig
 ---
 
 The songs are from memory and not in the right order.

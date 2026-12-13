@@ -1,16 +1,13 @@
 ---
-title: "Actual Air"
+title: Actual Air
 category: bibliography
-layout: article
+kind: Poems
+cover: actual-air.jpg
+isbn: 1-890447-04-8
+publisher: Open City Books
+year: 1999
+description: First paperback edition published in 1999 by Open City Books. Hardcover edition published in 2003 by Drag City, limited to 500 copies.
 ---
-
-![Actual Air Book](actual-air.jpg)
-
-ISBN: 1-890447-04-8 
-
-First paperback edition published in 1999 by Open City Books. 
-
-Hardcover edition published in 2003 by Drag City and limited to 500 copies.
 
 ## Contents
 

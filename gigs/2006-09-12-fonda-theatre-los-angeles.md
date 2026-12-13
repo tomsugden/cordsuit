@@ -1,26 +1,26 @@
 ---
 venue: Fonda Theatre
 location: Los Angeles
-date: 12th Sept 2006
+date: 2006-09-12
+tour: Later in 2006
 setlist:
-  - Trains_Across_the_Sea
-  - Getting_Back_Into_You
-  - New_Orleans
+  - Trains Across the Sea
+  - I'm Getting Back Into Getting Back Into You
+  - New Orleans
   - Dallas
-  - Smith_and_Jones
-  - Horseleg_Swastikas
-  - Random_Rules
-  - Animal_Shapes
-  - How_Can_I_Love_You
-  - Time_Will_Break
-  - Slow_Education
-  - Pretty_Eyes
-  - Sometimes_a_Pony
-  - How_to_Rent_a_Room
-  - The_Poor_the_Fair_the_Good
-  - There_is_a_Place
+  - Smith & Jones Forever
+  - Horseleg Swastikas
+  - Random Rules
+  - Animal Shapes
+  - How Can I Love You If You Won't Lie Down
+  - Time Will Break the World
+  - Slow Education
+  - Pretty Eyes
+  - Sometimes a Pony Gets Depressed
+  - How to Rent a Room
+  - The Poor, The Fair and The Good
+  - There is a Place
 category: gigs
-layout: gig
 ---
 
 Audio recording available here: [http://netzoo.net/silver-jews-in-la-sept-12-2006](http://netzoo.net/silver-jews-in-la-sept-12-2006)

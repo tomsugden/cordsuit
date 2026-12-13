@@ -1,5 +1,5 @@
 ---
-title: "Coke Machine Glow"
+title: Coke Machine Glow
 category: articles
 layout: article
 source:
@@ -7,6 +7,15 @@ source:
   url: http://www.cokemachineglow.com
 author:
   name: Peter Hepburn
+songs:
+  - advice-to-the-graduate
+  - khole
+  - punks-in-the-beerlight
+  - the-frontier-index
+records:
+  - starlite-walker
+  - american-water
+  - tanglewood-numbers
 ---
 
 In the now-defunct world of indie rock, Stephen Malkmus, Doug Martsch, Lou Barlow, J. Mascis, and Dave Berman stood as slightly larger people among boys. These guys had what it took; the guitar chops, the dry sense of humor, the personality. Of course now that the sort of cinematic, new wave, Talking Heads/David Bowie/Brian Eno-indebted independent music has come back into vogue, these guys’ record sales are smaller than ever, and their target audience isn’t getting any younger.

@@ -1,65 +1,115 @@
 ---
-title: "Tours"
+title: Tours
 category: gigs
-layout: article
+tours:
+  - name: Autumn 2008
+    dates:
+      - date: 2008-08-28
+        text: Milo Columbus, OH
+      - date: 2008-08-29
+        text: Beachland Ballroom Cleveland, OH
+      - date: 2008-08-30
+        text: William Pitt Union Assembly Pittsburgh, PA
+      - date: 2008-08-31
+        text: Crofoot Pontiac, MI
+      - date: 2008-09-02
+        text: Lee’s Palace Toronto, ON, CAN
+      - date: 2008-09-03
+        text: La Sala Rossa Montreal, QC, CAN
+      - date: 2008-09-04
+        text: Iron Horse Music Hall Northampton, MA
+      - date: 2008-09-05
+        text: Middle East Boston, MA
+      - date: 2008-09-06
+        text: Music Hall of Williamsburg Brooklyn, NY
+      - date: 2008-09-07
+        text: Bowery Ballroom New York, NY
+      - date: 2008-09-09
+        text: First Unitarian Church Philadelphia, PA
+      - date: 2008-09-10
+        text: Black Cat Washington, DC
+      - date: 2008-09-11
+        text: Cat’s Cradle Carrboro, NC
+      - date: 2008-09-12
+        text: Grey Eagle Asheville, NC
+      - date: 2008-09-13
+        text: Horizon Records/Bohemian Cafe Greenville, SC
+      - date: 2008-09-13
+        text: Variety Playhouse Atlanta, GA
+      - date: 2008-09-14
+        text: Jack Rabbits Jacksonville, FL
+      - date: 2008-09-15
+        text: The Social Orlando, FL
+      - date: 2008-09-16
+        text: Club Downunder Tallahassee, FL
+      - date: 2008-09-17
+        text: One Eyed Jack’s New Orleans, LA
+      - date: 2008-09-18
+        text: Walter’s on Washington Houston, TX
+      - date: 2008-09-19
+        text: Emo’s Austin, TX
+      - date: 2008-09-20
+        text: Hailey’s Denton, TX
+      - date: 2008-09-22
+        text: Plush Tucson, AZ
+      - date: 2008-09-23
+        text: Casbah San Diego, CA
+      - date: 2008-09-26
+        text: Echoplex Los Angeles, CA
+      - date: 2008-09-27
+        text: Fernwood Resort Big Sur, CA
+      - date: 2008-09-30
+        text: Wonder Ballroom Portland, OR
+      - date: 2008-10-02
+        text: Neumo’s Seattle, WA
+      - date: 2008-10-03
+        text: Neurolux Boise, ID
+      - date: 2008-10-04
+        text: Urban Lounge Salt Lake City, UT
+      - date: 2008-10-05
+        text: Bluebird Theater Denver, CO
+      - date: 2008-10-07
+        text: Waiting Room Lounge Omaha, NE
+      - date: 2008-10-08
+        text: Triple Rock Social Club Minneapolis, MN
+      - date: 2008-10-09
+        text: Picador Iowa City, IA
+      - date: 2008-10-10
+        text: Metro Chicago, IL
+      - date: 2008-10-11
+        text: Birdy’s Indianapolis, IN
+      - date: 2008-10-12
+        text: Exit/In Nashville, TN
+  - name: Summer 2006
+    dates:
+      - date: 2006-07-01
+        text: Roskilde Festival, Roskilde, Denmark
+      - date: 2006-07-03
+        text: w/ Accelerator Festival, Malmö, Sweden
+      - date: 2006-07-05
+        text: w/ Accelerator Festival, Göteborg, Sweden
+      - date: 2006-07-06
+        text: w/ Accelerator Festival, Stockholm, Sweden
+      - date: 2006-07-07
+        text: Peace and Love Festival, Borlange, Sweden
+      - date: 2006-07-08
+        text: Trash Pop w/ Quart Fest, Kristiansand, Norway
+      - date: 2006-07-10
+        text: Mayumana House, Tel Aviv, Israel
+      - date: 2006-07-11
+        text: The Patiphone, Tel Aviv, Israel
+      - date: 2006-07-13
+        text: Academy, Manchester, UK
+      - date: 2006-07-14
+        text: the Point, Cardiff, UK
+      - date: 2006-07-15
+        text: Mean Fiddler, London, UK
+      - date: 2006-07-28
+        text: The Duck Room, St. Louis MO
+      - date: 2006-07-29
+        text: Union Park w/ Pitchfork Music Fest, Chicago, IL
+      - date: 2006-08-19
+        text: The Greenman Festival, Powys, Wales
 ---
 
-08/28 Milo Columbus, OH
-08/29 Beachland Ballroom Cleveland, OH
-08/30 William Pitt Union Assembly Pittsburgh, PA
-08/31 Crofoot Pontiac, MI
-09/02 Lee’s Palace Toronto, ON,CAN
-09/03 La Sala Rossa Montreal, QC,CAN
-09/04 Iron Horse Music Hall Northampton, MA
-09/05 Middle East Boston, MA
-09/06 Music Hall of Williamsburg Brooklyn, NY
-09/07 Bowery Ballroom New York, NY
-09/09 First Unitarian Church Philadelphia, PA
-09/10 Black Cat Washington, DC
-09/11 Cat’s Cradle Carrboro, NC
-09/12 Grey Eagle Asheville, NC
-09/13 Horizon Records/Bohemian Cafe Greenville, SC
-09/13 Variety Playhouse Atlanta, GA
-09/14 Jack Rabbits Jacksonville, FL
-09/15 The Social Orlando, FL
-09/16 Club Downunder Tallahassee, FL
-09/17 One Eyed Jack’s New Orleans, LA
-09/18 Walter’s on Washington Houston, TX
-09/19 Emo’s Austin, TX
-09/20 Hailey’s Denton, TX
-09/22 Plush Tucson, AZ
-09/23 Casbah San Diego, CA
-09/26 Echoplex Los Angeles, CA
-09/27 Fernwood Resort Big Sur, CA
-09/30 Wonder Ballroom Portland, OR
-10/02 Neumo’s Seattle, WA
-10/03 Neurolux Boise, ID
-10/04 Urban Lounge Salt Lake City, UT
-10/05 Bluebird Theater Denver, CO
-10/07 Waiting Room Lounge Omaha, NE
-10/08 Triple Rock Social Club Minneapolis, MN
-10/09 Picador Iowa City, IA
-10/10 Metro Chicago, IL
-10/11 Birdy’s Indianapolis, IN
-10/12 Exit/In Nashville, TN
 
-You can click on some of the past tour dates for setlists and other details.
-
-|| Sat Jul 1 || Roskilde, Denmark || Roskilde Festival ||
-|| Mon Jul 3 || Malmö, Sweden || w/ Accelerator Festival ||
-|| Wed Jul 5 || Göteborg, Sweden || w/ Accelerator Festival ||
-|| Thu Jul 6 || Stockholm, Sweden || w/ Accelerator Festival ||
-|| Fri Jul 7 || Borlange, Sweden || Peace and Love Festival ||
-|| Sat Jul 8 || Kristiansand, Norway || Trash Pop w/ Quart Fest ||
-|| Thu Jul 10 || Tel Aviv, Israel || Mayumana House ||
-|| Thu Jul 11 || Tel Aviv, Israel || The Patiphone ||
-|| ((Club Academy Manchester, 13th July 2006 |Thu Jul 13)) || Manchester, UK || Academy||
-|| Fri Jul 14 || Cardiff, UK || the Point ||
-|| Sat Jul 15 || London, UK || Mean Fiddler ||
-|| Fri Jul 28 || St. Louis MO || The Duck Room ||
-|| Sat Jul 29 || Chicago, IL || Union Park w/ Pitchfork Music Fest ||
-|| Sat Aug 19 || Powys, Wales || The Greenman Festival ||
-|| Wed Sept 6 || Vancouver, BC || Richards on Richards ||
-|| Thu Sept 7 || Seattle,WA || Showbox ||
-|| Sun Sept 10 || San Francisco, CA || Mezzanine ||
-|| ((Fonda Theatre, Los Angeles, 12th Sept 2006 |Tue Sept 12)) || Los Angeles, CA || Henry Fonda Theater ||

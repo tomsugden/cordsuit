@@ -1,28 +1,28 @@
 ---
 venue: Double Door
 location: Chicago IL
-date: 14th April 2006
+date: 2006-04-14
+tour: North America, March–April 2006
 setlist:
   - Trains Across the Sea
   - How to Rent a Room
   - Random Rules
   - Slow Education
   - Dallas
-  - How Can I Love You if You Won't Lie Down
-  - Getting Back Into You
+  - How Can I Love You If You Won't Lie Down
+  - I'm Getting Back Into Getting Back Into You
   - Time Will Break the World
-  - Smith and Jones
+  - Smith & Jones Forever
   - Inside the Golden Days of Missing You
   - Horseleg Swastikas
   - Animal Shapes
-  - There Is a Place
+  - There is a Place
   - Punks in the Beerlight
 encore:
-  - Somtimes a Pony Gets Depressed  
-  - I Loved Them Everyone (T.G. Sheppard cover)
+  - Sometimes a Pony Gets Depressed
+  - I Loved Them Every One (T.G. Sheppard cover)
   - Black and Brown Blues
 category: gigs
-layout: gig
 ---
 
 ## Review

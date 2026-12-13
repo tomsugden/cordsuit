@@ -1,13 +1,16 @@
 ---
-title: "A Limited Edition Of One"
+title: A Limited Edition Of One
 subtitle: In conversation, sort of, with David Berman
 category: articles
 layout: article
-source: 
+source:
   name: The Brooklyn Rail
-author: 
+author:
   name: Justin Taylor
   url: http://www.justindtaylor.net
+records:
+  - bright-flight
+  - tanglewood-numbers
 ---
 
 Critical validation and cultural cachet, as it turns out, don't pay all that well. Touring to promote his records might have, but for David Berman, an intensely private individual, tours (and advertising) have always been out of the question. Berman releases his art into the world to succeed or fail on its own merits - an almost unthinkable position for an artist to take in today's media-saturated culture with its demands for presence. But the contrarianism is authentic, just a part of the Berman package, which he'll be first to point out you can take or leave.
@@ -100,4 +103,4 @@ Rail: So are you a musician who also writes, or are you a writer with a band?
 
 DB: Neither. I'm a limited edition of one.
 
-Justin Taylor is a freelance writer based in New York City. See his collected works online at http://www.justindtaylor.net, if you're into that sort of thing. 
+Justin Taylor is a freelance writer based in New York City. See his collected works online at http://www.justindtaylor.net, if you're into that sort of thing.
