@@ -75,7 +75,7 @@ Files rewritten by the script have their front matter re-serialised, so quoting 
 - `bibliography/index.md`: removed the Liquid template. The books page is generated.
 - `bibliography/clip-on-tie.md`, `confederate-states.md`, `nervous-ashers.md`, `the-summer-before.md`: deleted. They had no front matter, duplicated pages in `writing/` and `poems/`, and were never published as pages.
 - `poems/index.md`: replaced by `redirect: /bibliography/`.
-- `poems/self-portrait-at-28.md`, `poems/confederate-states-of-america-department-of-state-montgomery18b.md`, `writing/alternative-reason-for-songs-rejection.md`: added `author` and `source` (Actual Air, Flygirl #8, The Tennessean 28 June 2002), taken from `_data/bibliography.json` and the text.
+- `poems/self-portrait-at-28.md`, `poems/confederate-states-of-america-department-of-state-montgomery18b.md`, `writing/alternative-reason-for-songs-rejection.md`: added `author` and `source` (Actual Air, Flygirl #8, The Tennessean 28 June 2002), taken from `_data/bibliography.json` (since removed; see git history) and the text.
 - *(by hand)* `writing/clipon-tie.md`: source "Baffler #6" quoted, for the YAML comment problem above.
 
 ## news/, reviews/
@@ -90,4 +90,5 @@ Files rewritten by the script have their front matter re-serialised, so quoting 
 ## Not content, replaced
 
 - `styles.css`: the Jekyll stylesheet was replaced by the new design.
+- `_layouts/`, `_includes/`, `_config.yml`, `_scripts/`, `data/`, `_data/`: removed once the new build was live. They were the Jekyll templates and config, the wiki-to-Jekyll conversion script and the raw Tavi wiki JSON exports. Nothing reads them, and they remain in git history.
 - `_site/`: no longer tracked by git. It was a stale old build. It is now build output and is in `.gitignore`.
