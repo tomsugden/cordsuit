@@ -75,6 +75,7 @@ async function load() {
 const wordCount = text => (text.replace(/<[^>]+>|\]\([^)]*\)/g, ' ').match(/[\w’'-]+/g) ?? []).length;
 
 // Interviews: paragraphs that start "DB: ..." get the speaker in a gutter.
+// David Berman's turns are always labelled DCB, whatever the source used.
 // Only labels used three or more times count, so "Thus: ..." in prose is left alone.
 const BERMAN = /^(david|dave|db|dcb|d|berman|david berman)$/i;
 const TURN = /<p>(?:<strong>)?([A-Z][A-Za-z.!]*(?: [A-Z][a-z]+)?):(?:<\/strong>)?\s*/g;
@@ -86,7 +87,9 @@ function markTurns(html) {
   if (speakers.size < 2) return html;
   return html.replace(/<p>(?:<strong>)?([A-Z][A-Za-z.!]*(?: [A-Z][a-z]+)?):(?:<\/strong>)?\s*([\s\S]*?)<\/p>/g, (m, who, rest) =>
     speakers.has(who)
-      ? `<div class="turn"><span class="who${BERMAN.test(who) ? ' berman' : ''}">${who}</span><p>${rest}</p></div>`
+      ? (BERMAN.test(who)
+        ? `<div class="turn"><span class="who berman">DCB</span><p>${rest}</p></div>`
+        : `<div class="turn"><span class="who">${who}</span><p>${rest}</p></div>`)
       : m);
 }
 
