@@ -42,6 +42,9 @@ export function layout({ title, section, body, footer }) {
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<link rel="icon" href="${url('/icons/favicon.svg')}" type="image/svg+xml">
+<link rel="icon" href="${url('/icons/favicon-32.png')}" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="${url('/icons/apple-touch-icon.png')}">
 <link rel="stylesheet" href="${url('/styles.css')}">
 </head>
 <body>
