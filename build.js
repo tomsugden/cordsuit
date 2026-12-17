@@ -224,6 +224,8 @@ async function copyAssets() {
     }
   }
   await copyFile('styles.css', path.join(OUT, 'styles.css'));
+  await mkdir(path.join(OUT, 'icons'), { recursive: true });
+  for (const name of await readdir('icons')) await copyFile(path.join('icons', name), path.join(OUT, 'icons', name));
   await writeFile(path.join(OUT, '.nojekyll'), '');
 }
 
