@@ -6,6 +6,10 @@ author:
   name: Joep Vermaat
 source:
   name: Opscene Magazine
+songs:
+  - the-country-diary-of-a-subway-conductor
+records:
+  - starlite-walker
 ---
 
 Since a few months I've been working for a music magazine in Holland called Opscene. It's not that big a magazine, only a few thousand copies get sold. It's completely independent and because of that also completely voluntary. But it's a great way to get my opinion across to more people than usual. Recently I had the honour to do an interview with David Berman of The Silver Jews. It was quite a nice experience, although it was only my second interview ever. The editor at Opscene didn't mind me spreading the interview around the net, because you won't ever buy the magazine anyway. It's a language thing. 

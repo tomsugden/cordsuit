@@ -1,31 +1,55 @@
 ---
-title: "American Water"
+title: American Water
+type: album
+order: Third album
+year: 1998
+label: Drag City / Domino
+formats:
+  - CD
+  - LP
+catalogue:
+  - label: Drag City
+    number: DC149
+    region: US
+  - label: Domino
+    number: WIG56
+    region: Europe
+cover: american-water.jpg
+tracks:
+  - title: Random Rules
+    song: random-rules
+  - title: Smith & Jones Forever
+    song: smith-and-jones-forever
+  - title: Night Society
+  - title: Federal Dust
+    song: federal-dust
+  - title: People
+    song: people
+  - title: Blue Arrangements
+    song: blue-arrangements
+  - title: We Are Real
+    song: we-are-real
+  - title: Send in the Clouds
+    song: send-in-the-clouds
+  - title: Like like the the the Death
+    song: like-like-the-the-the-death
+  - title: Buckingham Rabbit
+    song: buckingham-rabbit
+  - title: Honk If You're Lonely
+    song: honk-if-youre-lonely
+  - title: The Wild Kindness
+    song: the-wild-kindness
+credits:
+  Band: Tim Barnes, D.C. Berman, Michael Fellows, Steve Malkmus, Chris Stroffolino
+  Produced by: Nicolas Vernhes and The Silver Jews
+  Recorded at: The Rare Book Room, Brooklyn
+  Mastered at: Abbey Road, London
+  Cover painting: Chris Kysor
 category: discography
-layout: article
 ---
-
-![american-water.png](american-water.jpg)
 
 Released in 1998 as an LP and CD on Drag City (DC149) in America and Domino (WIG56) in Europe. 
 
-## Tracklisting
-
-1. [Random Rules](../songs/random-rules.html)
-1. [Smith & Jones Forever](../songs/smith-and-jones-forever.html)
-1. Night Society
-1. [Federal Dust](../songs/federal-dust.html)
-1. [People](../songs/people.html)
-1. [Blue Arrangements](../songs/blue-arrangements.html)
-1. [We Are Real](../songs/we-are-real.html)
-1. [Send in the Clouds](../songs/send-in-the-clouds.html)
-1. [Like like the the the Death](../songs/like-like-the-the-the-death.html)
-1. [Buckingham Rabbit](../songs/buckingham-rabbit.html)
-1. [Honk If You're Lonely](../songs/honk-if-youre-lonely.html)
-1. [The Wild Kindness](../songs/the-wild-kindness.html)
-
-## Credits
-
-Produced by Nicolas Vernhes and The Silver Jews. Recorded at The Rare Book Room, Brooklyn. Mastered at Abbey Road, London. The American Water Band: Tim Barnes, D.C. Berman, Michael Fellows, Steve Malkmus, Chris Stroffolino. Cover painting by Chris Kysor. 
 ## Press Release
 
 When David Berman was in New York this past spring recording the new Silver Jews album, American Water, he could be found almost any night of the week talking emphatically about something he called the 'New Openness". Part self-help, part spiritual agenda, part cocktail party schtick, the new openness is a kind of deliberately audacious honesty that allows us to say exactly what we are feeling at any given moment It shows up everywhere on American Water: "It is Autumn and my camouflage is dying", "I feel insane when you get in my bed", "Is the problem that we can't see, or is it that the problem is beautiful to me?"

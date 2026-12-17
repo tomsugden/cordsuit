@@ -1,11 +1,9 @@
 ---
 venue: Mofo Fest
 location: Paris, France
-date: 29th June 2006
-setlist:
-encore:
+date: 2006-06-29
+tour: Europe, June 2006
 category: gigs
-layout: gig
 ---
 
 Setlist unknown.

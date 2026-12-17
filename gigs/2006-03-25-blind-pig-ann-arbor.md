@@ -1,31 +1,31 @@
 ---
 venue: Blind Pig
-location: Ann Arbor MI
-date: 25th March 2006
+location: Ann Arbor, MI
+date: 2006-03-25
+tour: North America, March–April 2006
 setlist:
   - Pet Politics
-  - Getting Back Into Getting Back Into You
+  - I'm Getting Back Into Getting Back Into You
   - Slow Education
   - Animal Shapes
-  - The Poor, the Fair, and the Good
+  - The Poor, The Fair and The Good
   - Horseleg Swastikas
   - Trains Across the Sea
   - Inside the Golden Days of Missing You
   - Random Rules
-  - How Can I Love You if You Won't Lie Down?
+  - How Can I Love You If You Won't Lie Down
   - Dallas
   - Sleeping is the Only Love
-  - Smith and Jones Forever
+  - Smith & Jones Forever
   - There is a Place
   - Black and Brown Blues
   - Punks in the Beerlight
   - Buckingham Rabbit
   - Sometimes a Pony Gets Depressed
-source: 
+source:
   name: Thunder Down Country
   url: http://www.thunderdowncountry.com/2006/03/26/silver-jews-ann-arbor-325
 category: gigs
-layout: gig
 ---
 
 ## Review

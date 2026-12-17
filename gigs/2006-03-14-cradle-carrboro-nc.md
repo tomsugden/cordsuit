@@ -1,11 +1,10 @@
 ---
 venue: Cat's Cradle
-location: Carrboro NC
-date: 14th March 2006
+location: Carrboro, NC
+date: 2006-03-14
+tour: North America, March–April 2006
+setlist: []
 category: gigs
-layout: gig
-setlist:
-  - unknown
 ---
 
 ## Review

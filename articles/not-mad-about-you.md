@@ -7,6 +7,9 @@ source:
   name: NYM Press Arts & Listings
 category: articles
 layout: article
+sort_date: 1998-10-14
+records:
+  - american-water
 ---
 
 Poet and song writer David Berman is a rebel, a mess and a mensch. Since 1993, as a frontman for the Silver Jews, he has chronicled disaffection and loss with quirky, intelligent humour and sharp, often ambiguous lyrics. On their new album, American Water, out next week on Drag City, the Jews (whose current line-up includes Steve Malkmus, Tim Barnes, Michael Fellows and Chris Stroffolino) seem smarter and sadder than ever before. Berman says he wrote most of the songs on the road and in public spaces, and it sounds like it. With lines like, "The birds of Virginia are flying within you/and like background singers they all come in threes" and "The factories on muscle relaxers/The pine perfume of hilltown floors/the lover, the thinker, the talker, the singer/won't be lucid for her anymore," he takes us on a tour of the country and his own strange mind.
@@ -85,4 +88,4 @@ No. I'm not trying to be a Jewish male, but I do feel like we could use some mor
 
 "Did you observe the high holy days? " 
 
-I was high. 
+I was high.

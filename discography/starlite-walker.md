@@ -1,30 +1,50 @@
 ---
-title: "Starlite Walker"
+title: Starlite Walker
+type: album
+order: First album
+year: 1994
+label: Drag City / Domino
+formats:
+  - CD
+  - LP
+  - Cassette
+catalogue:
+  - label: Drag City
+    number: DC55
+    region: US
+  - label: Domino
+    number: WIG15
+    region: Europe
+cover: starlite-walker.jpg
+tracks:
+  - title: Introduction II
+    song: introduction-ii
+  - title: Trains Across the Sea
+    song: trains-across-the-sea
+  - title: The Moon is the Number 18
+  - title: Advice to the Graduate
+    song: advice-to-the-graduate
+  - title: Tide to the Oceans
+    song: tide-to-the-oceans
+  - title: Pan-American Blues
+    song: panamerican-blues
+  - title: New Orleans
+    song: new-orleans
+  - title: The Country Diary of a Subway Conductor
+    song: the-country-diary-of-a-subway-conductor
+  - title: Living Waters
+    song: living-waters
+  - title: Rebel Jew
+    song: rebel-jew
+  - title: The Silver Pageant
+credits:
+  Band: David Berman, Steve Malkmus, Bob Nastanovich, John Steve West
+  Auxiliary Joos: Doug Easley, Dan Mackta, Davis McCain, Andra Sherman
+  Recorded at: Easley Recordings, Memphis, TN, late June 1994
 category: discography
-layout: article
 ---
 
-![Sleeve](starlite-walker.jpg)
-
 Released in 1994 as an LP and CD on Drag City (DC55) in America and Domino (WIG15) in Europe. 
-
-## Tracklisting
-
-1. [Introduction II](../songs/introduction-ii.html)
-2. [Trains Across the Sea](../songs/trains-across-the-sea.html)
-3. The Moon is the Number 18
-4. [Advice to the Graduate](../songs/advice-to-the-graduate.html)
-5. [Tide to the Oceans](../songs/tide-to-the-oceans.html)
-6. [Pan-American Blues](../songs/panamerican-blues.html)
-7. [New Orleans](../songs/new-orleans.html)
-8. [The Country Diary of a Subway Conductor](../songs/the-country-diary-of-a-subway-conductor.html)
-9. [Living Waters](../songs/living-waters.html)
-10. [Rebel Jew](../songs/rebel-jew.html)
-11. The Silver Pageant
-
-## Credits
-
-"Starlite Walker" was recorded in late June 1994 at Easley Recordings, Memphis, TN. The band: David Berman, Steve Malkmus, Bob Nastanovich, John Steve West. Auxilliary Joos: Doug Easley, Dan Mackta, Davis !McCain, Andra Sherman. 
 
 ## Reviews
 

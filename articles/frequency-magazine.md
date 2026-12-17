@@ -4,8 +4,12 @@ category: articles
 layout: article
 source:
   name: Frequency Magazine 1st Issue
-author: 
+author:
   name: Spencer Mindell
+records:
+  - starlite-walker
+  - dime-map-of-the-reef
+  - the-arizona-record
 ---
 
 "I heard you were going to do a Peel Session" 

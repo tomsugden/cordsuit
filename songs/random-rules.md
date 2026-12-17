@@ -1,7 +1,20 @@
 ---
-title: "Random Rules"
+title: Random Rules
 category: songs
 layout: song
+covers:
+  - artist: Dean & Britta
+    release: L'avventura
+    kind: Album
+    year: 2003
+  - artist: First Aid Kit
+    release: Tribute single
+    kind: Single
+    year: 2019
+  - artist: Kevin Morby & William Tyler
+    release: Live, 3 September 2019
+    kind: Live
+    year: 2019
 ---
 
 In 1984 I was hospitalized for approaching perfection.  

@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Cord Suit — Drawings</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&amp;family=Jost:wght@400;500;600&amp;family=Inter:wght@400;500;700&amp;family=Rubik:wght@400;500;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#24221e;text-decoration:none}a:hover{color:#8a4b2a;text-decoration:underline}
+</style>
+</helmet>
+<div style="background: #ece6d6; color: #24221e; font-family: {{body}}; min-height: 100vh">
+<header style="max-width: 1120px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 16px">
+<a href="A2.dc.html" style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase">The Cord Suit</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 24px; font-family: 'IBM Plex Mono', monospace; font-size: 13px">
+<a href="A2-songs.dc.html">Songs</a><a href="A2-records.dc.html">Records</a><a href="A2-articles.dc.html">Articles</a><a href="A2-gigs.dc.html">Gigs</a><a href="#" aria-current="page" style="color: #8a4b2a; text-decoration: underline">Drawings</a><a href="A2-tabs.dc.html">Tablature</a><a href="A2-books.dc.html">Books</a>
+</nav>
+</header>
+
+<section style="background: {{sky}}">
+<div style="max-width: 1120px; margin: 0 auto; padding: 48px 32px 0; display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 48px">
+<div style="flex: 1 1 480px; padding-bottom: 24px">
+<p style="margin: 0 0 16px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}}">20 drawings · David Berman</p>
+<h1 style="margin: 0; font-family: {{display}}; font-weight: {{weight}}; font-size: 112px; line-height: 0.9; letter-spacing: {{track}}">Drawings</h1>
+</div>
+<img src="/_blob/eae89cbc41d034a6bee7b2cedabf1f3e" alt="The Wounded Skyscraper" style="width: 240px; height: auto; display: block; mix-blend-mode: multiply; margin-bottom: -2px">
+</div>
+</section>
+<div style="height: 2px; background: #24221e"></div>
+<div style="max-width: 1120px; margin: 0 auto; padding: 20px 32px 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px">
+<p style="margin: 0; font-size: 20px; line-height: 1.45; max-width: 640px">Drawings by David Berman, collected for the site. Many more are in <a href="#" style="text-decoration: underline">The Portable February</a> (Drag City, 2009).</p>
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #4a463e; padding-top: 6px">Above: The Wounded Skyscraper</p>
+</div>
+
+<section style="max-width: 1120px; margin: 0 auto; padding: 72px 32px 0">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 12px; border-bottom: 2px solid #24221e; padding-bottom: 12px; margin-bottom: 32px">
+<h2 style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}}">All drawings, A–Z</h2>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #4a463e">Select a drawing to see it full size</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 48px 32px">
+<sc-for list="{{drawings}}" as="d" hint-placeholder-count="20">
+<a href="#" style="display: flex; flex-direction: column; gap: 12px">
+<span style="display: flex; align-items: center; justify-content: center; aspect-ratio: 1 / 1; border-bottom: 1px solid #bdb5a2; padding: 12px">
+<img src="{{d.img}}" alt="{{d.title}}" style="max-width: 100%; max-height: 100%; object-fit: contain; display: block; mix-blend-mode: multiply">
+</span>
+<span style="display: flex; justify-content: space-between; align-items: baseline; gap: 12px">
+<span style="font-family: {{display}}; font-weight: {{weight}}; letter-spacing: {{track}}; font-size: 18px; line-height: 1.2">{{d.title}}</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #4a463e">{{d.n}}</span>
+</span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<footer style="max-width: 1120px; margin: 0 auto; padding: 112px 32px 64px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; line-height: 1.8; color: #4a463e">
+<p style="margin: 0">The Cord Suit, a Silver Jews archive since 1997. <a href="#" style="text-decoration: underline">Credits and contributors</a></p>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"sky":{"editor":"color","default":"#cdd6d6","options":["#cdd6d6","#d9cfb8","#e3d3c4"]},"accent":{"editor":"color","default":"#3b5670"},"type":{"editor":"enum","default":"archivo","options":["archivo","jost","inter","rubik"]},"$preview":{"width":1280,"height":2400}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const T = {
+      archivo: { display: "'Archivo', sans-serif", weight: 700, track: '-0.02em', body: "'Archivo', sans-serif" },
+      jost: { display: "'Jost', sans-serif", weight: 600, track: '-0.01em', body: "'Jost', sans-serif" },
+      inter: { display: "'Inter', sans-serif", weight: 700, track: '-0.035em', body: "'Inter', sans-serif" },
+      rubik: { display: "'Rubik', sans-serif", weight: 700, track: '-0.02em', body: "'Rubik', sans-serif" }
+    };
+    const t = T[this.props.type ?? 'archivo'] ?? T.archivo;
+    const list = [
+      ['Andy, William, Kyle, Doug', '93e4d3b96e1d8cc979cface691228d23'],
+      ['Blue Christmas', '8bedb8f332675ea06bb770af5be4e811'],
+      ['Comptroller', '824c016dca43272dcc891ac49a50b3a6'],
+      ['Double Punk-in-a-Box', '383e39bfebdf8ed0cdd7a510acda5bc4'],
+      ['Entries for Illumination', '6c235e60164bf70500fcd4f3ed021684'],
+      ['First and Last', '5507d9f50e78d79e4208909831d8ee43'],
+      ['Ghost Towns', 'f16865188395d91276eb8883421f9f05'],
+      ['LA Diary', '1fe63e37eeac2be365aacf93102bd059'],
+      ['National Design Awards 1939', 'ea327dca2230b91d96452a10b8950db9'],
+      ['Nazareth', '3d3726e1012af5b3555998a03198b7e5'],
+      ['Nuclear Peach', '4ff727a361b26d5381187eb2c065021d'],
+      ['Oklahoma', '911d0fdd7f15ff576cd9e4e65816f8cc'],
+      ['Read This Book', 'eff2d5ad727b2d82e73d6025e142cbe2'],
+      ['SICE', '20a5549652ba8c01ce52e62ed6bbcbdb'],
+      ['Silver Jews Man', '46312641e2d4149d1c4adc757d72a1f0'],
+      ['Silver Jews T-shirt', '291f4bb5b13a03abde3cc3c64fc1209d'],
+      ['Superjoo', 'e3ab5c6e706ab46d3cb133fc4feb5d8b'],
+      ['The Wounded Skyscraper', 'eae89cbc41d034a6bee7b2cedabf1f3e'],
+      ['Tower Catalogue', 'ff1cbf7b6843134e125e75ce9b889d7e'],
+      ['Trust', 'c2e1f4033955460018bacea75e56f12c']
+    ];
+    return {
+      ...t,
+      sky: this.props.sky ?? '#cdd6d6',
+      accent: this.props.accent ?? '#3b5670',
+      drawings: list.map(([title, id], i) => ({ title, img: '/_blob/' + id, n: String(i + 1).padStart(2, '0') }))
+    };
+  }
+}
+</script>
+</body>
+</html>

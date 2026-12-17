@@ -1,31 +1,31 @@
 ---
 venue: Starlight Ballroom
-location: Philadelphia PA
-date: 21st March 2006
+location: Philadelphia, PA
+date: 2006-03-21
+tour: North America, March–April 2006
 setlist:
   - Inside the Golden Days of Missing You
   - Animal Shapes
-  - Smith and Jones Forever
+  - Smith & Jones Forever
   - Pet Politics
-  - I’m Getting Back Into Getting Back Into You
+  - I'm Getting Back Into Getting Back Into You
   - Random Rules
   - New Orleans
   - Horseleg Swastikas
   - Dallas
   - Trains Across the Sea
-  - The Poor, the Fair and the Good
+  - The Poor, The Fair and The Good
   - Black and Brown Blues
   - Slow Education
-  - How Can I Love You (If You Won’t Lie Down)
+  - How Can I Love You If You Won't Lie Down
   - Punks in the Beerlight
 encore:
-  - There Is a Place
+  - There is a Place
   - Sometimes a Pony Gets Depressed
-source: 
+source:
   name: Soi Disantra
   url: http://soidisantra.typepad.com/soi_disantra/2006/03/sd_on_the_road_.html
 category: gigs
-layout: gig
 ---
 
 ## Reviews

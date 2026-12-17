@@ -1,10 +1,13 @@
 ---
-title: "The Portable February"
+title: The Portable February
 category: bibliography
-layout: article
+kind: Drawings
+cover: the-portable-february.jpg
+isbn: "0982048017"
+publisher: Drag City
+year: 2009
+description: A collection of David Berman's cartoons, published in hardcover by Drag City in June 2009.
 ---
-
-![The Portable February Jacket](the-portable-february.jpg)
 
 The portable February is a collection of David Berman's cartoons published in hardcover by Drag City in June 2009. The ISBN is 0982048017.
 

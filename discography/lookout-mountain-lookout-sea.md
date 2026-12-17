@@ -1,29 +1,44 @@
 ---
-title: "Lookout Mountain, Lookout Sea"
+title: Lookout Mountain, Lookout Sea
+type: album
+order: Sixth album
+year: 2008
+released: 2008-06-17
+label: Drag City
+formats:
+  - CD
+  - LP
+catalogue:
+  - label: Drag City
+    number: DC358
+cover: lookout-mountain-lookout-sea.png
+tracks:
+  - title: What Is Not But Could Be If
+    song: what-is-not-but-could-be-if
+  - title: Aloysius, Bluegrass Drummer
+    song: aloysius-bluegrass-drummer
+  - title: Suffering Jukebox
+    song: suffering-jukebox
+  - title: My Pillow Is The Threshold
+    song: my-pillow-is-the-threshold
+  - title: Strange Victory, Strange Defeat
+    song: strange-victory-strange-defeat
+  - title: Open Field
+    song: open-field
+  - title: San Francisco B.C.
+    song: san-francisco-bc
+  - title: Candy Jail
+    song: candy-jail
+  - title: Party Barge
+    song: party-barge
+  - title: We Could Be Looking For The Same Thing
+    song: we-could-be-looking-for-the-same-thing
+credits:
+  Recorded at: Marble Valley of Lexington, Virginia and Lake Fever Productions of Nashville, Tennessee, March 2007 – October 2007
 category: discography
-layout: article
 ---
 
-![Sleeve](lookout-mountain-lookout-sea.png)
-
 Released on June 17th 2008 by Drag City on CD and LP. Catalogue number DC358. 
-
-## Tracklisting
-
-- [What Is Not But Could Be If](../songs/what-is-not-but-could-be-if.html)
-- [Aloysius, Bluegrass Drummer](../songs/aloysius-bluegrass-drummer.html)
-- [Suffering Jukebox](../songs/suffering-jukebox.html)
-- [My Pillow Is The Threshold](../songs/my-pillow-is-the-threshold.html)
-- [Strange Victory, Strange Defeat](../songs/strange-victory-strange-defeat.html)
-- [Open Field](../songs/open-field.html)
-- [San Francisco B.C.](../songs/san-francisco-bc.html)
-- [Candy Jail](../songs/candy-jail.html)
-- [Party Barge](../songs/party-barge.html)
-- [We Could Be Looking For The Same Thing](../songs/we-could-be-looking-for-the-same-thing.html)
-
-## Credits
-
-Recorded at Marble Valley of Lexington, Virginia and Lake Fever Productions of Nashville, Tennessee, March 2007 - October 2007.
 
 ## Reviews
 

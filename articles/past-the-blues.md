@@ -6,6 +6,10 @@ source:
   name: Dusted
 author:
   name: Ben Tausig
+songs:
+  - the-poor-the-fair-and-the-good
+records:
+  - tanglewood-numbers
 ---
 
 Dusted's Ben Tausig speaks with Silver Jews founding father David Berman. David Berman, Woody Allen of the Other America! Last week in NYC, he and Will Oldham acted in the Berman-penned short “Publicity Stunt,” in which Berman lay on the couch as psychologist Oldham probed. Funny and clever, but with a curious finale: Berman trotted out a Scottish singer-songwriter who’d handed him a killer demo, and made us listen. It wasn’t horrible. There wasn’t much to say.

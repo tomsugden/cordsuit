@@ -1,26 +1,26 @@
 ---
 venue: The Bongo Club
 location: Edinburgh
-date: 27th April 2006
+date: 2006-04-27
+tour: UK, April 2006
 setlist:
   - Random Rules
-  - Smith and Jones Forever
+  - Smith & Jones Forever
   - Slow Education
   - How to Rent a Room
-  - Trains Across The Sea
+  - Trains Across the Sea
   - How Can I Love You If You Won't Lie Down
   - Horseleg Swastikas
   - Animal Shapes
   - Pet Politics
   - Dallas
-  - O Captain! My Captain!
-  - There Is A Place
+  - O Captain! My Captain! (Walt Whitman)
+  - There is a Place
   - Sometimes a Pony Gets Depressed
   - Black and Brown Blues
 encore:
-  - Punks In The Beerlight
+  - Punks in the Beerlight
 category: gigs
-layout: gig
 ---
 
 ## Videos

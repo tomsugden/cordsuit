@@ -1,17 +1,21 @@
 ---
-title: "Dime Map of the Reef"
+title: Dime Map of the Reef
+type: EP
+year: 1992
+label: Drag City
+formats:
+  - 7"
+catalogue:
+  - label: Drag City
+    number: DC19
+cover: dime-map-of-the-reef.jpg
+tracks:
+  - title: Canada
+  - title: The Walnut Falcon
+  - title: September 1999
+  - title: SVM F.T Troops
+  - title: The Unchained Melody
 category: discography
-layout: article
 ---
 
-![Dime Map Sleeve](dime-map-of-the-reef.jpg)
-
-Released in 1993 as a 7" on Drag City (DC19). 
-
-## Tracklisting
-
-- Canada
-- The Walnut Falcon
-- September 1999
-- SVM F.T Troops
-- The Unchained Melody
+Released in 1992 as a 7" on Drag City (DC19).

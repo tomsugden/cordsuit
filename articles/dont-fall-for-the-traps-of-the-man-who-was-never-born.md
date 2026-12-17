@@ -1,5 +1,5 @@
 ---
-title: "Don't Fall For The Traps Of The Man Who Was Never Born"
+title: Don't Fall For The Traps Of The Man Who Was Never Born
 category: articles
 layout: article
 author:
@@ -9,6 +9,9 @@ source:
   name: Tally Ho Sulky
   url: http://5redpandas.tumblr.com/
 date: October 1997
+sort_date: 1997-10
+records:
+  - the-natural-bridge
 ---
 
 ## An introduction to an interview with poet and Silver Jew, David Berman  

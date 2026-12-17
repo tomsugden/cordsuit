@@ -1,7 +1,11 @@
 ---
-title: "Self Portrait at 28"
+title: Self Portrait at 28
 category: poems
 layout: poem
+source:
+  name: Actual Air
+author:
+  name: David Berman
 ---
 
 ## I

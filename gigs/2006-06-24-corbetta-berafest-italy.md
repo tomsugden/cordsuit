@@ -1,11 +1,9 @@
 ---
 venue: Corbetta Berafest
 location: Corbetta, Italy
-date: 24th June 2006
-setlist:
-encore:
+date: 2006-06-24
+tour: Europe, June 2006
 category: gigs
-layout: gig
 ---
 
 Setlist unknown.

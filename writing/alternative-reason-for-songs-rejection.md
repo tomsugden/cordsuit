@@ -1,7 +1,11 @@
 ---
-title: "Alternative Reason for Song's Rejection"
+title: Alternative Reason for Song's Rejection
 category: writing
 layout: article
+source:
+  name: The Tennessean, 28 June 2002
+author:
+  name: David Berman
 ---
 
 A letter from David Berman to the editor of The Tennessean, 28th June 2002.

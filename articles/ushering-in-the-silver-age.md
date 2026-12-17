@@ -7,6 +7,12 @@ author:
 date: 18th February 1999
 category: articles
 layout: article
+sort_date: 1999-02-18
+songs:
+  - lets-not-and-say-we-did
+  - like-like-the-the-the-death
+records:
+  - american-water
 ---
 
 David Berman may have come to your attention as the singer/lyricist in the Silver Jews. He also writes prose and poetry (he's been working on a long poem called 'Cantos for James Michener' for years). The third and most recent full-length Silver Jews record, 'American Water', reeks of substance, humour and intelligence. Berman is getting some serious attention in both the States and England as a songwriter of the highest order whose work is outside the 'Smashy Pumpky' zeigeist of self-pity and cynicism, and he is challenging the status quo depiction of our generational outlook as bleak and whiny. When we spoke to him, he was hanging out in Chicago, getting the cover together for a book of his poetry, 'Actual Air', to be be published by Open City Press in New York. Berman is especially pleased that the forthcoming book will appear with glowing reviews on the back cover by two of his favourite poets, James Tate and Billy Collins. A generous and witty conversationalist, Berman described his involvement in writing and music with the same kind of tangential logic and imagination that characterize his lyrics. 

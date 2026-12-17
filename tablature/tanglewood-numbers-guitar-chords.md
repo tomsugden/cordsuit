@@ -1,10 +1,8 @@
 ---
-title: "Tanglewood Numbers Guitar Chords"
+title: Tanglewood Numbers Guitar Chords
+album: tanglewood-numbers
 category: tablature
-layout: article
 ---
-
-
 
 ## Animal Shapes
 
@@ -14,7 +12,7 @@ layout: article
 
 (G Em C)
 
-## How Can I Love You...
+## How Can I Love You If You Won't Lie Down
 
 (G D G C G C G) between the last G and the first, there's a little noodling.
 

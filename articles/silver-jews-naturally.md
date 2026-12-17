@@ -5,8 +5,12 @@ category: articles
 layout: article
 source:
   name: Melody Maker
-author:
-  name: Unknown
+sort_date: 1996-10-05
+songs:
+  - dallas
+  - pet-politics
+records:
+  - the-natural-bridge
 ---
 
 Silver Jews release a new album, "The Natural Bridge", on Domino on October 14 - and the advance tape has met with unanimous enthusiasm here at The Maker.

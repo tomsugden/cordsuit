@@ -1,11 +1,9 @@
 ---
 venue: Scala
-location: London UK
-date: 25th April 2006
-setlist:
-encore:
+location: London, UK
+date: 2006-04-25
+tour: UK, April 2006
 category: gigs
-layout: gig
 ---
 
 Setlist unknown.

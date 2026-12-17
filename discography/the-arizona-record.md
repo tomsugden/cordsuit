@@ -1,28 +1,33 @@
 ---
-title: "The Arizona Record"
+title: The Arizona Record
+type: EP
+year: 1993
+label: Drag City
+formats:
+  - 12"
+  - CD
+catalogue:
+  - label: Drag City
+    number: DC28
+cover: the-arizona-record.jpg
+tracks:
+  - title: Secret Knowledge of Backroads
+  - title: I Love the Rights
+  - title: Jackson Nightz
+  - title: The War in Apartment 1812
+  - title: West S
+  - title: You Can't Trust it to Remain
+  - title: The Wild Palms
+  - title: Welcome to the House of the Bats
+  - title: Bar Scene From Star Wars
+credits:
+  Band: D.C. Berman, Hazel Figurine, R. Nastanovich
+  Recorded at: Along the Shores of the Secretary 200 Studios, Morgan City, Miss., July 1992
+  Front cover: '"Double Image of a Ranger with Underground City" by Steve Keene, Charlottesville, Virginia'
 category: discography
-layout: article
 ---
 
-![Sleeve](the-arizona-record.jpg)
-
 Released in 1993 as a 12" and CD on Drag City (DC28). 
-
-## Tracklisting
-
-- Secret Knowledge of Backroads
-- I Love the Rights
-- Jackson Nightz
-- The War in Apartment 1812
-- West S
-- You Can't Trust it to Remain
-- The Wild Palms
-- Welcome to the House of the Bats
-- Bar Scene From Star Wars
-
-## Credits
-
-Recorded at Along the Shores of the Secretary 200 Studios, Morgan City, Miss. July 1992. Front cover "Double Image of a Ranger with Underground City" by Steve Keene, Charlottesville, Virginia. The band: D.C. Berman, Hazel Figurine, R. Nastanovich. 
 
 ## Reviews
 

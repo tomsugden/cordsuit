@@ -5,9 +5,18 @@ layout: article
 author:
   name: Ben Oswest
   url: http://boswestblog.com
-source:
-  name: Unknown
 date: 29 September 2006
+sort_date: 2006-09-29
+songs:
+  - punks-in-the-beerlight
+  - trains-across-the-sea
+records:
+  - starlite-walker
+  - the-natural-bridge
+  - american-water
+  - bright-flight
+  - tanglewood-numbers
+  - the-arizona-record
 ---
 
 In an epic cross-hemisphere trek, writer Ben Oswest treads the long road between Cape Town and Wales to consummate a 13-year, 20,000-mile long-distance love affair with the Silver Jews.

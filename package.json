@@ -1,0 +1,26 @@
+{
+  "name": "cordsuit",
+  "version": "1.0.0",
+  "description": "The Cord Suit, a Silver Jews archive",
+  "scripts": {
+    "build": "node build.js",
+    "check": "node scripts/check.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tomsugden/cordsuit.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/tomsugden/cordsuit/issues"
+  },
+  "homepage": "https://github.com/tomsugden/cordsuit#readme",
+  "dependencies": {
+    "marked": "^18.4.1",
+    "yaml": "^2.9.1"
+  },
+  "type": "module",
+  "private": true
+}

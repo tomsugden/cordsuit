@@ -1,11 +1,9 @@
 ---
 venue: Pocket Club
-location: Bercelona, Spain
-date: 26th June 2006
-setlist:
-encore:
+location: Barcelona, Spain
+date: 2006-06-26
+tour: Europe, June 2006
 category: gigs
-layout: gig
 ---
 
 Setlist unknown.

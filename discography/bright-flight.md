@@ -1,29 +1,51 @@
 ---
-title: "Bright Flight"
+title: Bright Flight
+type: album
+order: Fourth album
+year: 2001
+label: Drag City / Domino
+formats:
+  - CD
+  - LP
+catalogue:
+  - label: Drag City
+    number: DC215
+    region: US
+  - label: Domino
+    number: WIG106
+    region: Europe
+cover: bright-flight.jpg
+tracks:
+  - title: Slow Education
+    song: slow-education
+  - title: Room Games and Diamond Rain
+    song: room-games-and-diamond-rain
+  - title: Time Will Break the World
+    song: time-will-break-the-world
+  - title: I Remember Me
+    song: i-remember-me
+  - title: Horseleg Swastikas
+    song: horseleg-swastikas
+  - title: Transylvania Blues
+  - title: Let's Not and Say We Did
+    song: lets-not-and-say-we-did
+  - title: Tennessee
+    song: tennessee
+  - title: Friday Night Fever
+    song: friday-night-fever
+  - title: Death of an Heir of Sorrows
+    song: death-of-an-heir-of-sorrows
+credits:
+  Musicians: David Berman, Mike Fellows, Tim Barnes, William Tyler, Tony Crow, Paul Niehaus, Cassie Marrett
+  Engineered and produced by: Mark Nevers
+  Assistant producer: Michael Fellows
+  Recorded at: Hum Depot, Berry Hill, TN
+  Mixed at: Wedgetone, Nashville, TN
+  Mastered at: Abbey Rd., London, August 2001
 category: discography
-layout: article
 ---
 
-![Bright Flight Sleeve](bright-flight.jpg)
-
 Released in 2001 as an LP and CD on Drag City (DC215) in America and Domino (WIG106) in Europe. 
-
-## Tracklisting
-
-- [Slow Education](../songs/slow-education.html)
-- [Room Games and Diamond Rain](../songs/room-games-and-diamond-rain.html)
-- [Time Will Break the World](../songs/time-will-break-the-world.html)
-- [I Remember Me](../songs/i-remember-me.html)
-- [Horseleg Swastikas](../songs/horseleg-swastikas.html)
-- Transylvania Blues
-- [Let's Not and Say We Did](../songs/lets-not-and-say-we-did.html)
-- [Tennessee](../songs/tennessee.html)
-- [Friday Night Fever](../songs/friday-night-fever.html)
-- [Death of an Heir of Sorrows](../songs/death-of-an-heir-of-sorrows.html)
-
-## Credits
-
-Engineered and produced by Mark Nevers. Assistant produced by Michael Fellows. Recorded at Hum Depot, Berry Hill, TN. Mixed at Wedgetone, Nashville, TN. Mastered at Abbey Rd., London, August 2001. Musicians: David Berman, Mike Fellows, Tim Barnes, William Tylor, Tony Crow, Paul Niehaus, Cassie Marret. 
 
 ## Reviews
 

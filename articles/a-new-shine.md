@@ -1,12 +1,16 @@
 ---
-title: "A New Shine"
+title: A New Shine
 subtitle: Silver Jews tunesmith/poet moves to town
 category: articles
 layout: article
-author: 
+author:
   name: Heather Nelson
-source: 
+source:
   name: Nashville Scene
+songs:
+  - we-are-real
+records:
+  - american-water
 ---
 
 Musicians are moving to Nashville all the time, and in seemingly greater numbers than ever before: Country singers and songwriters still come looking for a break, while college students have been increasingly attracted by MTSU's and Belmont's music-business programs, not to mention the relatively low cost of living. Musician and poet "David Berman" hardly fits either of those molds, but his recent relocation to Nashville only offers further proof of the growth and diversity of the city's musical talent. 

@@ -5,8 +5,6 @@ category: articles
 layout: article
 author:
   name: Gali Ohara
-source:
-  name: Unknown
 ---
 
 ## Jenny Mae, "Hey Baby" (Anyway)

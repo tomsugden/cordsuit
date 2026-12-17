@@ -1,29 +1,49 @@
 ---
-title: "The Natural Bridge"
+title: The Natural Bridge
+type: album
+order: Second album
+year: 1996
+label: Drag City / Domino
+formats:
+  - CD
+  - LP
+catalogue:
+  - label: Drag City
+    number: DC101
+    region: US
+  - label: Domino
+    number: WIG28
+    region: Europe
+cover: the-natural-bridge.jpg
+tracks:
+  - title: How to Rent a Room
+    song: how-to-rent-a-room
+  - title: Pet Politics
+    song: pet-politics
+  - title: Black and Brown Blues
+    song: black-and-brown-blues
+  - title: Ballad of Reverend War Character
+    song: ballad-of-reverend-war-character
+  - title: The Right to Remain Silent
+  - title: Dallas
+    song: dallas
+  - title: Inside the Golden Days of Missing You
+    song: inside-the-golden-days-of-missing-you
+  - title: Albemarle Station
+    song: albemarle-station
+  - title: The Frontier Index
+    song: the-frontier-index
+  - title: Pretty Eyes
+    song: pretty-eyes
+credits:
+  Band: David Berman, Matt Hunter, Rian Murphy, Peyton Pinkerton, Michael Deming
+  Produced by: Rian Murphy and the Shadwell Cougars
+  Engineered and mixed by: Michael Deming and Thom Monahan
+  Cover art: Mike Flood
 category: discography
-layout: article
 ---
 
-![Sleeve](the-natural-bridge.jpg)
-
 Released in 1996 as an LP and CD on Drag City (DC101) in America and Domino (WIG28) in Europe. 
-
-## Tracklisting
-
-1. [How to Rent a Room](../songs/how-to-rent-a-room.html)
-1. [Pet Politics](../songs/pet-politics.html)
-1. [Black and Brown Blues](../songs/black-and-brown-blues.html)
-1. [Ballad of Reverend War Character](../songs/ballad-of-reverend-war-character.html)
-1. The Right to Remain Silent
-1. [Dallas](../songs/dallas.html)
-1. [Inside the Golden Days of Missing You](../songs/inside-the-golden-days-of-missing-you.html)
-1. [Albemarle Station](../songs/albemarle-station.html)
-1. [The Frontier Index](../songs/the-frontier-index.html)
-1. [Pretty Eyes](../songs/pretty-eyes.html)
-
-## Credits
-
-Produced by Rian Murphy and the Shadwell Cougars. Engineered and mixed by Michael Deming and Thom Monahan. Cover art by Mike Flood. The band: David Berman, Matt Hunter, Rian Murphy, Peyton Pinkerton, Michael Deming. 
 
 ## Reviews
 

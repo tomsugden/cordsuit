@@ -4,7 +4,7 @@ subtitle: The Diary of a New York Art Museum Security Guard
 category: writing
 layout: article
 source:
-  name: Baffler #6
+  name: "Baffler #6"
 author:
   name: David Berman
 ---

@@ -1,0 +1,93 @@
+# Content changes for the static site build
+
+Every content file edited while replacing Jekyll with `build.js`, and why. Most of the edits came from `scripts/migrate.js`, a one-off script that moved metadata into front matter. The rest were made by hand afterwards and are marked *(by hand)*. `node scripts/check.js` validates the result.
+
+Files rewritten by the script have their front matter re-serialised, so quoting and key order changed, and unused `layout:` keys were dropped from records, gigs and tabs.
+
+## discography/
+
+- **All 11 record pages** (`american-water`, `bright-flight`, `dime-map-of-the-reef`, `hot-as-hell-live-1993`, `lookout-mountain-lookout-sea`, `silver-jews-and-nico`, `starlite-walker`, `tanglewood-numbers`, `tennessee`, `the-arizona-record`, `the-natural-bridge`): added `type`, `order`, `year`, `released`, `label`, `formats`, `catalogue`, `cover`, `tracks` (title plus song slug when a song page exists) and `credits` (role → names) to front matter.
+  - The cover image line, `## Tracklisting` and `## Credits` were removed from the body because they are now front matter.
+  - The Arizona Record is `type: EP`, as the design asks.
+  - The Bright Flight credits spell "William Tyler" and "Cassie Marrett". The source had "William Tylor" and "Cassie Marret".
+  - The Starlite Walker credits fix "Auxilliary" to "Auxiliary" and drop the wiki `!` in "Davis !McCain".
+- `hot-as-hell-live-1993.md`: the source said "on Seanote (DC28)". DC28 is The Arizona Record's catalogue number, so it now reads "on Sea Note" with no catalogue number.
+- `dime-map-of-the-reef.md`: "Released in 1993" changed to 1992 to match the discography table.
+- `index.md`: now holds the compilation appearances and the Send in the Clouds single (no page) as front matter, taken from `discography.md`.
+- `discography.md`: replaced by `redirect: /discography/`. Its tables moved into the record pages and `index.md`. The old URL still works.
+
+## songs/
+
+- `random-rules.md`: added the `covers:` list (Dean & Britta, First Aid Kit, Kevin Morby & William Tyler).
+- `smith-and-jones-forever.md`: title `Smith &amp; Jones Forever` changed to `Smith & Jones Forever`.
+
+## gigs/
+
+- **All 26 dated gigs**:
+  - `date` is now `YYYY-MM-DD`, taken from the filename. It was free text like "10th March 2006".
+  - Added `tour` (the tour leg).
+  - Setlist and encore entries now use the exact song titles: underscores removed, aliases such as "Smith and Jones" → "Smith & Jones Forever" and "Getting Back Into You" → "I'm Getting Back Into Getting Back Into You", typos such as "Somtimes", "bearlight". Covers are written "Title (Artist)".
+  - A stray `unknown` entry was removed.
+- `2006-06-23-rockin-umbertide-festival-italy.md`: "Ubertide Italy" changed to "Umbertide, Italy".
+- `2006-06-26-pocket-club-barcelona-spain.md`: "Bercelona" changed to "Barcelona".
+- `2006-04-15-high-noon-saloon-madison.md`: was empty. Venue, location and date filled in from the filename. No setlist.
+- `template.md`: deleted. It was an empty template, not a gig.
+- `tours.md`: the two date lists (2008 dates and a 2006 wiki table) moved into a `tours:` front matter list. The body was emptied.
+- `index.md`: dropped the Jekyll layout.
+- *(by hand)* All US and UK locations now use "City, ST" with a comma.
+- *(by hand)* `2006-03-12-grey-eagle-tavern-and-music-hall.md`: venue `&amp;` changed to `&`.
+
+## articles/
+
+- **All 43 articles**:
+  - Added `sort_date` (YYYY, YYYY-MM or YYYY-MM-DD) parsed from the free-text `date`, for sorting. The displayed date is unchanged.
+  - Added `songs:` and `records:` lists of what each article mentions. These were found by title search, with short or common titles only counted in quotes or italics. They can be edited by hand.
+  - Author "Unknown" or "Unknwon" removed.
+- `cool-beans-interview.md`: date "Septempber" changed to "September".
+- `provincializm.md`: source "Provincilizm 11 &amp; 12" changed to "Provincializm 11 & 12".
+- `pitchfork.md`: old wiki link syntax `(http://url text)` changed to markdown links.
+- *(by hand)* Ten articles had source name "Unknown". It was removed: `berman-untangles-new-silver-jews-album`, `david-berman-and-stephen-malkmus-interview`, `french-interview`, `gaining-on-the-green-man-a-road-odyssey-in-four-acts`, `indie-workshop`, `such-nice-boys`, `the-late-great-silver-jews`, `the-pavement-connection`, `track-marks`, `window-swimming`.
+- *(by hand)* `cool-beans-interview.md`, `take-the-lo-road.md`: source names "Cool Beans! #4" and "Option Magazine #59" are now quoted. Unquoted, YAML read `#4` and `#59` as comments, and Jekyll had the same problem.
+
+## tablature/
+
+- **All 6 album files**: added `album:` (record slug).
+  - Run-together lines split before section labels: `CChorus:`, `EChorus:`, `)Chorus:`, `(G)2nd Part:`.
+  - `Verse :` changed to `Verse:`.
+- `american-water-guitar-chords.md`: heading "Honk If You're Lonely Tonight" changed to "Honk If You're Lonely".
+- `tanglewood-numbers-guitar-chords.md`: heading "How Can I Love You..." changed to the full title.
+- `the-natural-bridge-guitar-chords.md`: heading "Albermarle Station" changed to "Albemarle Station".
+- *(by hand)* `lookout-mountain-lookout-sea-guitar-chords.md`: `// Title //` song markers changed to `##` headings.
+- *(by hand)* `starlite-walker-guitar-chords.md`, `the-natural-bridge-guitar-chords.md`: runs of tab lines (`e|---`) wrapped in `<pre>` so the spacing survives.
+
+## drawings/
+
+- `index.md`: the image list moved to a front matter `drawings:` list with a `featured:` drawing.
+  - Fixed the filename `clue-christmas.gif` → `blue-christmas.gif`.
+  - Fixed `silver-jews-man.gif` → `.jpg`.
+  - Fixed the title "Entried" → "Entries".
+  - Added the unlisted `superjoo.jpg` and `the-wounded-skyscraper.gif`.
+  - Removed `they-said-i-was-no-good.jpg`, which doesn't exist.
+
+## bibliography/, poems/, writing/
+
+- `bibliography/actual-air.md`, `bibliography/the-portable-february.md`: added `kind`, `cover`, `isbn`, `publisher`, `year` and `description`. The image, ISBN and edition lines were removed from the body.
+- `bibliography/index.md`: removed the Liquid template. The books page is generated.
+- `bibliography/clip-on-tie.md`, `confederate-states.md`, `nervous-ashers.md`, `the-summer-before.md`: deleted. They had no front matter, duplicated pages in `writing/` and `poems/`, and were never published as pages.
+- `poems/index.md`: replaced by `redirect: /bibliography/`.
+- `poems/self-portrait-at-28.md`, `poems/confederate-states-of-america-department-of-state-montgomery18b.md`, `writing/alternative-reason-for-songs-rejection.md`: added `author` and `source` (Actual Air, Flygirl #8, The Tennessean 28 June 2002), taken from `_data/bibliography.json` and the text.
+- *(by hand)* `writing/clipon-tie.md`: source "Baffler #6" quoted, for the YAML comment problem above.
+
+## news/, reviews/
+
+- `news/news-2006.md`, `news-2007.md`, `news-2008.md`, `news/news.md`, `reviews/reviews.md`: old wiki links `(http://url text)` and `((Page))` changed to markdown links or plain text.
+- *(by hand)* `news/news.md`: title "News" changed to "News 2009–2011", which is what it holds. The run-together "News Archives" line is now a linked list.
+
+## Home
+
+- *(by hand)* `index.md`: `intro`, `featured_gig`, `founder` and `contributors` moved to front matter, so the home page and footer read them from there. Ryan Feeley, listed in the README, was added to the contributors.
+
+## Not content, replaced
+
+- `styles.css`: the Jekyll stylesheet was replaced by the new design.
+- `_site/`: no longer tracked by git. It was a stale old build. It is now build output and is in `.gitignore`.

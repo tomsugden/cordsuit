@@ -1,10 +1,10 @@
 ---
-title: "News"
+title: "News 2009–2011"
 category: news
 layout: article
 ---
 
-Welcome to the Corduroy Suit, a website dedicated to the music, poetry and writing of D.C. Berman and his band, Silver Jews. This website is a public wiki, which means visitors are encouraged to edit and update the content themselves. Please read the ((Contribution Guidelines)) for more details.
+Welcome to the Corduroy Suit, a website dedicated to the music, poetry and writing of D.C. Berman and his band, Silver Jews. This website is a public wiki, which means visitors are encouraged to edit and update the content themselves. Please read the Contribution Guidelines for more details.
 
 # Buckingham Rabbit
 
@@ -16,7 +16,7 @@ A visitor to the Cord Suit has shared his instrumental cover version of Buckingh
 
 # David Berman drawing published
 
-A drawing previously appearing in David Berman's collection of drawings (http://www.dragcity.com/products/the-portable-february The Portable February) was published in the February 2010 issue of the e-zine (http://red-boldface.blogspot.com/2010/02/stuyvesant-bee-volume-1-issue-85.html The Stuyvesant Bee). David Berman isn't credited, but in an interview with the editor Mike Topp, appearing on literary blog (http://htmlgiant.com/q-a/interview-with-mike-topp/ HTMLGIANT), he is quoted as saying "David Berman gave me a a (sic) drawing for the February 2010 issue, which was exciting. "
+A drawing previously appearing in David Berman's collection of drawings [The Portable February](http://www.dragcity.com/products/the-portable-february) was published in the February 2010 issue of the e-zine [The Stuyvesant Bee](http://red-boldface.blogspot.com/2010/02/stuyvesant-bee-volume-1-issue-85.html). David Berman isn't credited, but in an interview with the editor Mike Topp, appearing on literary blog [HTMLGIANT](http://htmlgiant.com/q-a/interview-with-mike-topp/), he is quoted as saying "David Berman gave me a a (sic) drawing for the February 2010 issue, which was exciting. "
 
 # Silver Jews End
 
@@ -94,4 +94,9 @@ There needs to be something more. I'll see what that might be.DCBif you want to 
 
 ## News Archives
 
-* ((News 2003 and Before))* ((News 2004))* ((News 2005))* ((News 2006))* ((News 2007))* ((News 2008))
+- [News 2008](news-2008.html)
+- [News 2007](news-2007.html)
+- [News 2006](news-2006.html)
+- [News 2005](news-2005.html)
+- [News 2004](news-2004.html)
+- [News 2003 and before](news-2003-and-before.html)

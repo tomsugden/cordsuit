@@ -5,7 +5,10 @@ layout: article
 author:
   name: William Bowers
 source:
-  name: Provincilizm 11 &amp; 12
+  name: Provincializm 11 & 12
+songs:
+  - im-getting-back-into-getting-back-into-you
+  - the-frontier-index
 ---
 
 ## Part 1
@@ -31,4 +34,3 @@ Yet: watching someone with such a sharp mind talk so hippie-ly about receiving u
 Jew: Return To Irony's Bosom, Tully could catch Berman eating a Goliathburger at Orlando's Jews-for-Jesus attraction The Holy Land Experience.
 
 Silver Jew has screened in Austin, Sarasota, Nashville, Boston, Glasgow, and London. It plays in Detroit November 3, and in Leeds on November 9 and 13. A DVD release is forthcoming via Drag City after the new Joos LP drops in February 2008.
-

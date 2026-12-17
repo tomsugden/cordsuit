@@ -2,11 +2,16 @@
 title: Verbal Rocket Interview
 category: articles
 layout: article
-author:
-  name: Unknown
 source:
   name: Verbal Rocket
-date: 2007
+date: "2007"
+sort_date: "2007"
+songs:
+  - i-remember-me
+records:
+  - the-natural-bridge
+  - american-water
+  - the-arizona-record
 ---
 
 _Hi there, introduce yourself and your band please?_

@@ -1,5 +1,6 @@
 ---
 title: Poems
-category: poems
-layout: category
+redirect: /bibliography/
 ---
+
+

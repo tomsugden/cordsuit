@@ -1,13 +1,19 @@
 ---
-title: "A Surprise in Itself"
+title: A Surprise in Itself
 category: articles
 layout: article
-source: 
+source:
   name: 3:AM Magazine
   url: http://www.3ammagazine.com
 author:
   name: Peter Wild
   url: http://www.bookmunch.co.uk
+songs:
+  - pet-politics
+  - punks-in-the-beerlight
+  - random-rules
+records:
+  - tanglewood-numbers
 ---
 
 About a dozen years ago, I interviewed Guided by Voices' Bob Pollard and Tobin Sprout in a grotty room above the now defunct Duchess in Leeds  -  and it was one of the most gruelling interviews of my life. I'd had such high hopes. I remember walking through the doors of the Duchess as the band were sound checking  -  and they were sound checking with a song called 'Your Name is Wild' which I thought was particularly auspicious (given my surname). The band didn't see the joke. The band were, in fact, the proverbial blood from a stone. I could just tell that they thought I was a total idiot. They didn't want to be interviewed, particularly by me. It was one of those experiences that haunts you. And it rose, like a grisly spectre, as I made my way to interview Silver Jews' frontman David Berman. Because. Well. I read that David Berman didn't like giving interviews. I read that David Berman had suffered some ups and downs in recent years (going as far as trying to take his life a few years back). I thought "oh no oh no oh no: it's going to be another Guided by Voices. "Which just goes to show that you shouldn't believe everything you read.

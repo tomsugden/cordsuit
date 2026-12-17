@@ -3,10 +3,6 @@ title: The Pavement Connection
 subtitle: David Berman on the Pavement connection
 category: articles
 layout: article
-source:
-  name: Unknown
-author:
-  name: Unknown
 ---
 
 _The Pavement connection is really throwing the Silver Jews in the spotlight at the moment._

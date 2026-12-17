@@ -1,32 +1,32 @@
 ---
 venue: Ottobar
-location: Baltimore MD
-date: 22nd March 2006
-source: 
-  name: Soi Disantra
-  url: http://soidisantra.typepad.com/soi_disantra/2006/03/rock_to_baltimo.html
+location: Baltimore, MD
+date: 2006-03-22
+tour: North America, March–April 2006
 setlist:
-  - Slow Education  
+  - Slow Education
   - Animal Shapes
   - Black and Brown Blues
   - Inside the Golden Days of Missing You
-  - Smith and Jones Forever
-  - O Captain! My Captain!
+  - Smith & Jones Forever
+  - O Captain! My Captain! (Walt Whitman)
   - Trains Across the Sea
-  - How Can I Love You (If You Won't Lie Down)
+  - How Can I Love You If You Won't Lie Down
   - Dallas
   - I'm Getting Back Into Getting Back Into You
   - Pet Politics
-  - There Is a Place
+  - There is a Place
   - Horseleg Swastikas
   - How to Rent a Room
-  - The Poor, the Fair and the Good
+  - The Poor, The Fair and The Good
   - Punks in the Beerlight
-encore:  
-  - Random Rules  
+encore:
+  - Random Rules
   - Sometimes a Pony Gets Depressed
+source:
+  name: Soi Disantra
+  url: http://soidisantra.typepad.com/soi_disantra/2006/03/rock_to_baltimo.html
 category: gigs
-layout: gig
 ---
 
 ## Videos

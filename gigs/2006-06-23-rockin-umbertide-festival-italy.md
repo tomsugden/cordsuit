@@ -1,11 +1,9 @@
 ---
 venue: Rockin Umbertide Festival
-location: Ubertide Italy
-date: 23rd June 2006
-setlist:
-encore:
+location: Umbertide, Italy
+date: 2006-06-23
+tour: Europe, June 2006
 category: gigs
-layout: gig
 ---
 
 Setlist unknown.

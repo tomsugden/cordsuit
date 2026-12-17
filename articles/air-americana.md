@@ -1,13 +1,23 @@
 ---
-title: "Air Americana"
+title: Air Americana
 category: articles
 layout: article
 source:
   name: San Francisco Bay Guardian
   url: http://www.sfbg.com
-author: 
+author:
   name: Ari Messer
 date: September, 2006
+sort_date: 2006-09
+songs:
+  - how-can-i-love-you-if-you-wont-lie-down
+  - im-getting-back-into-getting-back-into-you
+  - tennessee
+records:
+  - the-natural-bridge
+  - bright-flight
+  - tanglewood-numbers
+  - tennessee
 ---
 
 Madonna and her scantily-clad kabbalah practice may have been ousted by the Russian Orthodox Church, but rest assured, oh ye faithful, the Silver Jews are finally coming to San Francisco. The band, often mislabeled as a Pavement side project, actually coalesced before Pavement, though the two backstories share a history of caustic revelation.

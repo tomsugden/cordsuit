@@ -1,7 +1,11 @@
 ---
-title: "Confederate States of America, Department of State, Montgomery.....18'b"
+title: Confederate States of America, Department of State, Montgomery.....18'b
 category: poems
 layout: poem
+source:
+  name: "Flygirl #8"
+author:
+  name: David Berman
 ---
 
 This morning I had a yard sale to organize.  

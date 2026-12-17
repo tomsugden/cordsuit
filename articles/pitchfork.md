@@ -7,11 +7,20 @@ source:
 date: January 2002
 category: articles
 layout: article
+sort_date: 2002-01
+songs:
+  - how-to-rent-a-room
+  - i-remember-me
+  - tennessee
+  - we-are-real
+records:
+  - bright-flight
+  - tennessee
 ---
 
 Silver Jews started when David Berman began playing with Steve Malkmus and Bob Nastanovich in the late 80s at the University of Virginia. Early singles with Drag City were noisy and lo-fi, very much in step with the indie rock of the early 90s. With each new album, Berman simplified his approach and refined his writing technique, adopting a progressively countrified sound to complement his always witty and insightful lyrics. Sometimes Malkmus, Nastanovich or Steve West showed up for a record, and sometimes they didn't, but over time the erroneous assumption that Silver Jews were a "Pavement side project" faded.
 
-Meanwhile, Berman continued to pursue writing apart from music. The Baffler was wise enough to run his terrifically accomplished poetry regularly through the mid-90s, and he later placed his work with the highly regarded Open City. A book of poetry on Open City's publishing imprint made some waves in 1999, and he contributed an (http://www.gpalabs.com/ entertaining essay) about high school and ecstasy to Feed Magazine.
+Meanwhile, Berman continued to pursue writing apart from music. The Baffler was wise enough to run his terrifically accomplished poetry regularly through the mid-90s, and he later placed his work with the highly regarded Open City. A book of poetry on Open City's publishing imprint made some waves in 1999, and he contributed an [entertaining essay](http://www.gpalabs.com/) about high school and ecstasy to Feed Magazine.
 
 Gore Vidal said of writer Italo Calvino, "Reading (him), I had the unnerving sense that I was also writing what he had written; thus does his art prove his case as writer and reader become One. " This is something like the sensation I get from listening to the Silver Jews. David Berman's writing, both with his music and in his poetry, has an uncanny ability to outline and map the blurry edges of consciousness. The following email interview took place in January.
 

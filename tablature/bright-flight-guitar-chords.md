@@ -1,18 +1,20 @@
 ---
-title: "Bright Flight Guitar Chords"
+title: Bright Flight Guitar Chords
+album: bright-flight
 category: tablature
-layout: article
 ---
-
-
 
 ## Slow Education
 
 1st Part:  
 When God was young, he made the wind and sun...  
-(G) (C) (G)2nd Part:  
+(G) (C) (G)
+
+2nd Part:  
 And you got that one idea again the one about dying  
-(D) (C) (G)Chorus:  
+(D) (C) (G)
+
+Chorus:  
 Oh oh oh I'm lightning...  
 (G) (D) (C)
 
@@ -30,7 +32,9 @@ you can make lies real
 you can make me feel  
 (Am) (Em)  
 like drinking wine in the shade all afternoon...  
-(F) (G) (C)Chorus:  
+(F) (G) (C)
+
+Chorus:  
 Room games and diamond rain  
 (C) (G)  
 it's a fox hunt, it's an f-stop  
@@ -48,9 +52,13 @@ and i can dance real good uh huh huh real good uh huh huh
 
 1st Part:  
 The sun and the shutters and the sun shattered hair...  
-(Am) (C) (D)2nd Part:  
+(Am) (C) (D)
+
+2nd Part:  
 It's so very cold in the mansion at sunset...  
-(F) (Em) (Am)Chorus:  
+(F) (Em) (Am)
+
+Chorus:  
 All my poor hungry children (x3)  
 (Am) (E)  
 time will break the world (x3)  
@@ -66,7 +74,9 @@ Oh man she was a sight to see
 At the party down the hall  
 (C) (Am) (F)  
 He said "you are the highest apple in the tree"...  
-(C) (F) (C)Chorus:  
+(C) (F) (C)
+
+Chorus:  
 I remember you and I remember me  
 (F) (C)  
 the sunshine walking inside you/ and the man you could see in me  
@@ -86,7 +96,9 @@ in a duplex near the reservoir
 and every single thought is like a punch in the face  
 (Dm) (G)  
 i'm like a rabbit freezin on a star...  
-(C) (Am)Chorus:  
+(C) (Am)
+
+Chorus:  
 And I wanna be like water if I can  
 (D) (F) (Am)  
 cause water doesn't give a damn (x2)  
@@ -118,9 +130,13 @@ and that's exactly what we did...
 
 1st Part:  
 I saw the river playing in the valley...  
-(Am) (Em)2nd Part:  
+(Am) (Em)
+
+2nd Part:  
 Her doorbell plays a bar of Stephen Foster...  
-(G) (F) (C)Chorus:  
+(G) (F) (C)
+
+Chorus:  
 marry me, leave Kentucky and come to Tennesee  
 (G) (Am) (C) (G) (D)  
 cause you're the only ten I see (X2)  
@@ -128,7 +144,9 @@ cause you're the only ten I see (X2)
 I've looked through offices and honkytonks  
 (G) (Am)  
 for a man man enough to be Mr. Mrs. Tennessee...  
-(C) (G) (D) (G) (Am) (D)3rd Part:  
+(C) (G) (D) (G) (Am) (D)
+
+3rd Part:  
 Punk rock died when the first kid said  
 (C) (Em)  
 "punk's not dead, punk's not dead"  
@@ -167,7 +185,9 @@ I wish it wasn't Saturday night
 Cause I can't raise hell,  
 (G)  
 no I can't raise hell for two (x2)  
-(D) (C) (G)Chorus:  
+(D) (C) (G)
+
+Chorus:  
 When I was summoned to the phone  
 (C) (G)  
 I knew in my bones you'd died alone  

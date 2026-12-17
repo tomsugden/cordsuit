@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The Cord Suit — Horizon, sans</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;700&amp;family=Jost:wght@400;500;600&amp;family=Inter:wght@400;500;700&amp;family=Rubik:wght@400;500;700&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#24221e;text-decoration:none}a:hover{color:#8a4b2a;text-decoration:underline}
+</style>
+</helmet>
+<div style="background: #ece6d6; color: #24221e; font-family: {{body}}; min-height: 100vh">
+<header style="max-width: 1120px; margin: 0 auto; padding: 24px 32px; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 16px">
+<a href="#" style="font-family: 'IBM Plex Mono', monospace; font-size: 13px; letter-spacing: 0.08em; text-transform: uppercase">The Cord Suit</a>
+<nav style="display: flex; flex-wrap: wrap; gap: 24px; font-family: 'IBM Plex Mono', monospace; font-size: 13px">
+<a href="A2-songs.dc.html">Songs</a><a href="A2-records.dc.html">Records</a><a href="A2-articles.dc.html">Articles</a><a href="A2-gigs.dc.html">Gigs</a><a href="A2-drawings.dc.html">Drawings</a><a href="A2-tabs.dc.html">Tablature</a><a href="A2-books.dc.html">Books</a>
+</nav>
+</header>
+
+<section style="background: {{sky}}">
+<div style="max-width: 1120px; margin: 0 auto; padding: 120px 32px 20px">
+<h1 style="margin: 0; font-family: {{display}}; font-weight: {{weight}}; font-size: 112px; line-height: 0.9; letter-spacing: {{track}}">The Cord Suit</h1>
+</div>
+</section>
+<div style="height: 2px; background: #24221e"></div>
+<div style="max-width: 1120px; margin: 0 auto; padding: 20px 32px 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px">
+<p style="margin: 0; font-size: 22px; line-height: 1.4; max-width: 640px">An archive of the Silver Jews — songs, records, interviews, tour dates and drawings, kept since 1997.</p>
+<p style="margin: 0; font-family: 'IBM Plex Mono', monospace; font-size: 12px; line-height: 1.7; color: #4a463e">63 songs · 44 articles<br>29 shows · 20 drawings</p>
+</div>
+
+<section style="max-width: 1120px; margin: 0 auto; padding: 96px 32px 0">
+<h2 style="margin: 0 0 28px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}}">Records, 1994–2008</h2>
+<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 24px; border-bottom: 2px solid #24221e; padding-bottom: 24px">
+<sc-for list="{{albums}}" as="a" hint-placeholder-count="6">
+<a href="#" style="display: flex; flex-direction: column; gap: 10px">
+<img src="{{a.img}}" alt="{{a.title}} cover" style="width: 100%; aspect-ratio: 1 / 1; object-fit: cover; display: block">
+<span style="font-size: 16px; line-height: 1.25; font-weight: 500">{{a.title}}</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #4a463e">{{a.year}} · {{a.cat}}</span>
+</a>
+</sc-for>
+</div>
+</section>
+
+<section style="max-width: 1120px; margin: 0 auto; padding: 96px 32px 0; display: flex; flex-wrap: wrap; gap: 64px">
+<div style="flex: 3 1 480px; min-width: 0">
+<h2 style="margin: 0 0 20px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}}">From the press</h2>
+<sc-for list="{{articles}}" as="r" hint-placeholder-count="6">
+<a href="#" style="display: flex; justify-content: space-between; gap: 24px; padding: 14px 0; border-top: 1px solid #bdb5a2">
+<span style="font-size: 18px; font-weight: 500">{{r.title}}</span>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #4a463e; white-space: nowrap; padding-top: 4px">{{r.src}} · {{r.date}}</span>
+</a>
+</sc-for>
+<a href="#" style="display: inline-block; margin-top: 16px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8a4b2a">All 44 articles →</a>
+</div>
+<aside style="flex: 2 1 300px; min-width: 0">
+<h2 style="margin: 0 0 20px; font-family: 'IBM Plex Mono', monospace; font-weight: 500; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}}">On the road</h2>
+<div style="border-top: 1px solid #bdb5a2; padding-top: 14px">
+<p style="margin: 0; font-family: {{display}}; font-weight: {{weight}}; font-size: 30px; line-height: 1.1; letter-spacing: {{track}}">Webster Hall</p>
+<p style="margin: 6px 0 18px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #4a463e">New York NY · 17 March 2006</p>
+<ol style="margin: 0; padding-left: 22px; font-size: 16px; line-height: 1.7">
+<li>Slow Education</li><li>Smith and Jones</li><li>Animal Shapes</li><li>Random Rules</li><li>Dallas</li><li>Horseleg Swastikas</li><li>Black and Brown Blues</li>
+</ol>
+<a href="#" style="display: inline-block; margin-top: 16px; font-family: 'IBM Plex Mono', monospace; font-size: 13px; color: #8a4b2a">All 29 shows →</a>
+</div>
+</aside>
+</section>
+
+<section style="max-width: 1120px; margin: 0 auto; padding: 112px 32px 0; display: flex; flex-wrap: wrap; align-items: flex-end; gap: 48px">
+<img src="/_blob/eae89cbc41d034a6bee7b2cedabf1f3e" alt="The Wounded Skyscraper, a drawing by David Berman" style="width: 220px; height: auto; mix-blend-mode: multiply; display: block">
+<div style="flex: 1 1 320px; padding-bottom: 12px; border-bottom: 2px solid #24221e">
+<p style="margin: 0 0 8px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase; color: {{accent}}">From the drawings</p>
+<p style="margin: 0; font-family: {{display}}; font-weight: {{weight}}; font-size: 32px; line-height: 1.1; letter-spacing: {{track}}">The Wounded Skyscraper</p>
+<p style="margin: 8px 0 0; font-size: 16px; color: #4a463e">David Berman. One of twenty drawings in the archive; more in <a href="#" style="text-decoration: underline">The Portable February</a> (Drag City, 2009).</p>
+</div>
+</section>
+
+<footer style="max-width: 1120px; margin: 0 auto; padding: 112px 32px 64px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; line-height: 1.8; color: #4a463e">
+<p style="margin: 0; max-width: 760px">Started in 1997 by Tom Sugden. Thanks to Jason Benjamin, David Berman, Vassilis Bibas, Travis Bursik, Kody Ford, Peter Jenks, Adalena Kavanagh, Stephen McRobbie, Katrina Mitchell, Alex Parish, Gate Pratt, Omri Rosen, Justin Taylor, David Todd, Ryan Walsh and David Weintraub.</p>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"sky":{"editor":"color","default":"#cdd6d6","options":["#cdd6d6","#d9cfb8","#e3d3c4"]},"accent":{"editor":"color","default":"#3b5670"},"type":{"editor":"enum","default":"archivo","options":["archivo","jost","inter","rubik"]},"$preview":{"width":1280,"height":2000}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const b = (id) => '/_blob/' + id;
+    const T = {
+      archivo: { display: "'Archivo', sans-serif", weight: 700, track: '-0.02em', body: "'Archivo', sans-serif" },
+      jost: { display: "'Jost', sans-serif", weight: 600, track: '-0.01em', body: "'Jost', sans-serif" },
+      inter: { display: "'Inter', sans-serif", weight: 700, track: '-0.035em', body: "'Inter', sans-serif" },
+      rubik: { display: "'Rubik', sans-serif", weight: 700, track: '-0.02em', body: "'Rubik', sans-serif" }
+    };
+    const t = T[this.props.type ?? 'archivo'] ?? T.archivo;
+    return {
+      ...t,
+      sky: this.props.sky ?? '#cdd6d6',
+      accent: this.props.accent ?? '#3b5670',
+      albums: [
+        { title: 'Starlite Walker', year: '1994', cat: 'DC55', img: b('f0f1cc315a8dd77cf806afdbdbb0a880') },
+        { title: 'The Natural Bridge', year: '1996', cat: 'DC101', img: b('25e665ef9f8ef4df801f779fbeb1fc25') },
+        { title: 'American Water', year: '1998', cat: 'DC149', img: b('2369e30fd6c06a68f0eb65ca5fa68451') },
+        { title: 'Bright Flight', year: '2001', cat: 'DC215', img: b('2931cc259668328bb6905b2011f54e1d') },
+        { title: 'Tanglewood Numbers', year: '2005', cat: 'DC297', img: b('7cd7ff97fb2b78c7b86d760f9275dfb0') },
+        { title: 'Lookout Mountain, Lookout Sea', year: '2008', cat: 'DC358', img: b('25f7df03d68ad1e979e0ab5e5b8ace5b') }
+      ],
+      articles: [
+        { title: 'Village Voice Interview', src: 'Village Voice', date: 'Apr 2008' },
+        { title: 'The Aquarium Drunkard Interview', src: 'Aquarium Drunkard', date: 'Jun 2008' },
+        { title: 'Gaining on the Green Man', src: 'PopMatters', date: 'Sep 2006' },
+        { title: 'Air Americana', src: 'SF Bay Guardian', date: 'Sep 2006' },
+        { title: 'Past the Blues', src: 'Dusted', date: 'n.d.' },
+        { title: 'Pitchfork Interview', src: 'Pitchfork', date: 'Jan 2002' }
+      ]
+    };
+  }
+}
+</script>
+</body>
+</html>
