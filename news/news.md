@@ -44,7 +44,7 @@ You might be surprised to know he is famous, for terrible reasons.
 
 My father is a despicable man. My father is a sort of human molestor.
 
-An exploiter. A scoundrel. A world historical motherfucking son of a bitch. (sorry grandma)
+An exploiter. A scoundrel. A world historical motherfucking son of a bitch. (sorry grandma) You can read about him here: _(the link, to bermanexposed.org, no longer works)_
 
 My life is so wierd. It's allegorical to the nth. My father went to college at Transylvania University.
 
@@ -95,6 +95,8 @@ It hurts.
 There needs to be something more. I'll see what that might be.
 
 DCB
+
+if you want to know what evil Herr Attackdog is currently up to look here: _(the link, to an alternet.org article, no longer works)_
 
 ## News Archives
 
