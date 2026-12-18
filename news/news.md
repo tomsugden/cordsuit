@@ -92,7 +92,7 @@ And i'll tell you it's not just a metaphor. The desire for it actually burns.
 
 It hurts.
 
-There needs to be something more. I'll see what that might be.DCBif you want to know what evil Herr Attackdog is currently up to look here:http://www.alternet.org/workplace/120426/ad_wars%3A_%27dr._evil%27_vs._unions_over_employee_free_choice_act/
+There needs to be something more. I'll see what that might be.DCBif you want to know what evil Herr Attackdog is currently up to look here: http://www.alternet.org/workplace/120426/ad_wars%3A_%27dr._evil%27_vs._unions_over_employee_free_choice_act/
 
 ## News Archives
 

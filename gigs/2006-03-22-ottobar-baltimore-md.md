@@ -31,8 +31,8 @@ category: gigs
 
 ## Videos
 
-- [http://www.youtube.com/watch?vc109u8Sagbs](http://www.youtube.com/watch?vc109u8Sagbs)
-- [http://youtube.com/watch?vZS2ZzWbciAs](http://youtube.com/watch?vZS2ZzWbciAs)
+- [http://www.youtube.com/watch?v=c109u8Sagbs](http://www.youtube.com/watch?v=c109u8Sagbs)
+- [http://youtube.com/watch?v=ZS2ZzWbciAs](http://youtube.com/watch?v=ZS2ZzWbciAs)
 - [http://www.youtube.com/watch?v=CYLgB2cGaA8](http://www.youtube.com/watch?v=CYLgB2cGaA8)
 
 ## Reviews

@@ -103,6 +103,8 @@ Files rewritten by the script have their front matter re-serialised, so quoting 
 - `news/news-2006.md`, `news-2007.md`, `news-2008.md`, `news/news.md`, `reviews/reviews.md`: old wiki links `(http://url text)` and `((Page))` changed to markdown links or plain text.
 - *(by hand)* `news/news.md`: title "News" changed to "News 2009–2011", which is what it holds. The run-together "News Archives" line is now a linked list.
 - *(by hand)* `news/news-2008.md`, `news/news.md`: URLs run into the surrounding text (`advance.http://www.gft.org.uk`, `here.http://www.bermanexposed.orgMy`) separated, so they become links.
+- *(by hand)* External links broken by text run into the URL: `news/news-2005.md` (`dragcity.com:Big`, `dragcity.com:Hey`, `donewaiting.com:All`), `news/news-2003-and-before.md` (`infernalbridegroom.com:18th`), `news/news-2008.md` (`monorail_film_clubGFT`), `news/news.md` (`here:http`), `reviews/lookout-mountain-lookout-sea-reviews.md` (`archive.htmlThis`), `gigs/2006-03-19-middle-east-club-massachusetts.md` (`.jpgFrom`, `.html:There`, `.htm:As`). Separated so the links work.
+- *(by hand)* `gigs/2006-03-22-ottobar-baltimore-md.md`: two YouTube links had lost the `=` in `?v=`. `articles/a-surprise-in-itself.md`: the same in an Amazon link.
 
 ## Home
 
