@@ -11,7 +11,7 @@ formats:
 catalogue:
   - label: Drag City
     number: DC358
-cover: lookout-mountain-lookout-sea.png
+cover: lookout-mountain-lookout-sea.jpg
 tracks:
   - title: What Is Not But Could Be If
     song: what-is-not-but-could-be-if

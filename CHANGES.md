@@ -15,6 +15,8 @@ Files rewritten by the script have their front matter re-serialised, so quoting 
 - `dime-map-of-the-reef.md`: "Released in 1993" changed to 1992 to match the discography table.
 - `index.md`: now holds the compilation appearances and the Send in the Clouds single (no page) as front matter, taken from `discography.md`.
 - `discography.md`: replaced by `redirect: /discography/`. Its tables moved into the record pages and `index.md`. The old URL still works.
+- *(by hand)* Cover images: nine low-resolution covers were replaced with larger scans from the Cover Art Archive (coverartarchive.org, through MusicBrainz), shrunk to at most 1000px. They are `american-water.jpg` (1998 US CD, which keeps the original blue sky), `bright-flight.jpg`, `hot-as-hell-live-1993.jpg`, `lookout-mountain-lookout-sea.jpg` (was `.png`, so `cover:` in `lookout-mountain-lookout-sea.md` changed), `starlite-walker.jpg`, `tanglewood-numbers.jpg`, `tennessee.jpg`, `the-arizona-record.jpg` and `the-natural-bridge.jpg`. `dime-map-of-the-reef.jpg` and `silver-jews-and-nico.jpg` were kept because no larger version was found.
+- *(by hand)* `index.md`: added `cover: send-in-the-clouds.jpg` to the Send in the Clouds single, with a new image from the Cover Art Archive.
 
 ## songs/
 
