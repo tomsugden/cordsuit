@@ -6,7 +6,7 @@ layout: article
 
 ## Stereo Sanctity
 
-From http://stereosanctity.blogspot.com/20090101archive.html
+From stereosanctity.blogspot.com
 
 This year, I found myself devouring, internalising and generally clinging on to the Silver Jews back catalogue, much like a post-apocalyptic caveman who’s just discovered the bible. So it was with perfect timing that David Berman released one of his band’s strongest, and certainly their brightest, collections of songs to date, right on schedule to catch me at the height of my devotions. In a brief Q&A with Plan B magazine back in May, Berman said: “Touring gave me a good look at who I’d be speaking to when I wrote again. In the past I only had a blurry face to go on. What I saw was a lot of tender-hearted young people with little in the way of wisdom gained from harsh experience, leaving them vulnerable to the saturation and aftermath”. And indeed, his newfound confidence as a mentor to his listeners is obvious throughout ‘Lookout Mountain Lookout Sea’, as he steps boldly forward from the emotionally shaky foundations of 2005’s ‘comeback’ record ‘Tanglewood Numbers’, combining the gutter-bound wit of old with the infectious wisdom and musical perfectionism of a man born again, ready to share some lessons learned.
 

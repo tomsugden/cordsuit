@@ -26,11 +26,9 @@ category: gigs
 
 ![Setlist](http://www.bradleysalmanac.com/pictures/2006-04/sjsetlist.jpg)
 
-MP3s are avaiable here: [http://www.bradleysalmanac.com/2006/04/mp3s-silver-jews-in-cambridge-ma.htm](http://www.bradleysalmanac.com/2006/04/mp3s-silver-jews-in-cambridge-ma.htm)
-
 ## Review
 
-From http://www.bradleysalmanac.com/2006/04/mp3s-silver-jews-in-cambridge-ma.htm: As DC Berman said from the stage when he and his Silver Jews came to town a few weeks back: "It's not a once in a lifetime thing... ". Before this first ever Joos tour, most of us figured it'd be a "not in our lifetime" thing, but Berman, his wife Cassie, and some musical friends made it happen. Only took him 15 years or so, and he even promised they'd return to these parts again.
+From bradleysalmanac.com: As DC Berman said from the stage when he and his Silver Jews came to town a few weeks back: "It's not a once in a lifetime thing... ". Before this first ever Joos tour, most of us figured it'd be a "not in our lifetime" thing, but Berman, his wife Cassie, and some musical friends made it happen. Only took him 15 years or so, and he even promised they'd return to these parts again.
 
 Until then, or until another Silver Jews album arrives, here's something to hold onto... the entire set from their show at The Middle East in Cambridge, MA. It was the 8th night of the tour, and according to someone there who'd also seen the two previous NY shows, it was a night that they really came together as a 'band'. I've got nothing to compare it to, but it all worked for me.
 
@@ -39,8 +37,6 @@ The only real drawback? People, of course. While most of the sold-out crowd was 
 Fortunately the mix helps mightily. The usual difficulty of mixing in the confines of the low-ceilinged Middle East downstairs was overcome by their touring soundman, who just happened to be Pavement drummer Steve West. I thought I recognized him when checking to see if it was cool to record the show (and of course, it was), and sure enough, he was along for the trip. Definitely explains why the drum sounds, which can be the first things to get lost in a sometimes-muddy Mid
 
 East mix, come through pretty damn clear. This equal-parts Joos & Pavement fan got a little kick out of seeing West behind the board when his ex-bandmate (and now tour manager) Bob Nostanovich came on stage to drum on a couple songs. I've loved "Trains Across The Sea" for what seems like forever, and having him play his original part was a real treat.
-
-Photo: http://static.flickr.com/34/116151475_c65c978683.jpg
 
 From http://false45th.blogspot.com/2006/03/silver-jews-middle-east-mar-19th.html: There are certain things in life that I've always accepted as fact regardless of whether they are true absolutes...I'm never going to be the centerfielder for the Yankees, Preki is going to shoot with his left foot, Yo La Tengo is going to close their main set with "Blue Line Swinger" or "I Heard You Looking", I'm never going to be a millionaire, etc. I just accept things like this and move on.
 

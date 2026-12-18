@@ -8,7 +8,7 @@ layout: article
 
 ## Actual Air On Stage
 
-From http://www.infernalbridegroom.com: 18th February 2003. Infernal Bridegroom Productions kicks off the new year with the first in a series of four consecutive world premiere productions, and the indie rock world is already buzzing about it.
+From infernalbridegroom.com: 18th February 2003. Infernal Bridegroom Productions kicks off the new year with the first in a series of four consecutive world premiere productions, and the indie rock world is already buzzing about it.
 
 Having introduced Houston audiences to the works of Suzan-Lori Parks, Brian Jucha, Sarah Kane, Wallace Shawn, Mac Wellman and several other theater artists who represent the most exciting work happening in contemporary theater, IBP has found another outstanding playwright in rock and roll poet David Berman.  And, as was the case with our recent production of The Kinks’ Soap Opera, people from around the country are already booking their tickets.
 

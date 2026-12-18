@@ -4,10 +4,8 @@ category: articles
 layout: article
 author:
   name: Adalena Kavanagh
-  url: http://5redpandas.tumblr.com/
 source:
   name: Tally Ho Sulky
-  url: http://5redpandas.tumblr.com/
 date: October 1997
 sort_date: 1997-10
 records:

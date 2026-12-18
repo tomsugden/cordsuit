@@ -28,4 +28,3 @@ category: gigs
 
 The order is wrong - please correct it if you can.
 
-![Glasgow Photo](http://florian13.f2s.com/SilverJews/Glasgow)

@@ -4,7 +4,6 @@ category: articles
 layout: article
 source:
   name: The Red Alert
-  url: http://www.theredalert.com/features/silverjews.htm
 author:
   name: Adam McKibbin
 songs:

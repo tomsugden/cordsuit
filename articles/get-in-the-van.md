@@ -7,7 +7,6 @@ author:
   name: Cassie Berman
 source:
   name: Discollective
-  url: http://www.discollective.com
 ---
 
 There's nothing like a good song to free your mind on the open road. Some of my earliest memories are the twin Willies, Boxcar and Nelson, singing of trains and a-travellin' on our family 8-track. Whether it be by plane, train or motorcycle - where there's a wheel there's a tune it seems. To celebrate the kick-off of the Silver Jews first ever tour, I present to you my favorite music to get a move on.

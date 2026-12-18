@@ -16,7 +16,7 @@ A visitor to the Cord Suit has shared his instrumental cover version of Buckingh
 
 # David Berman drawing published
 
-A drawing previously appearing in David Berman's collection of drawings [The Portable February](http://www.dragcity.com/products/the-portable-february) was published in the February 2010 issue of the e-zine [The Stuyvesant Bee](http://red-boldface.blogspot.com/2010/02/stuyvesant-bee-volume-1-issue-85.html). David Berman isn't credited, but in an interview with the editor Mike Topp, appearing on literary blog [HTMLGIANT](http://htmlgiant.com/q-a/interview-with-mike-topp/), he is quoted as saying "David Berman gave me a a (sic) drawing for the February 2010 issue, which was exciting. "
+A drawing previously appearing in David Berman's collection of drawings [The Portable February](http://www.dragcity.com/products/the-portable-february) was published in the February 2010 issue of the e-zine The Stuyvesant Bee. David Berman isn't credited, but in an interview with the editor Mike Topp, appearing on literary blog [HTMLGIANT](http://htmlgiant.com/q-a/interview-with-mike-topp/), he is quoted as saying "David Berman gave me a a (sic) drawing for the February 2010 issue, which was exciting. "
 
 # Silver Jews End
 
@@ -44,7 +44,7 @@ You might be surprised to know he is famous, for terrible reasons.
 
 My father is a despicable man. My father is a sort of human molestor.
 
-An exploiter. A scoundrel. A world historical motherfucking son of a bitch. (sorry grandma) You can read about him here: http://www.bermanexposed.org
+An exploiter. A scoundrel. A world historical motherfucking son of a bitch. (sorry grandma)
 
 My life is so wierd. It's allegorical to the nth. My father went to college at Transylvania University.
 
@@ -92,7 +92,9 @@ And i'll tell you it's not just a metaphor. The desire for it actually burns.
 
 It hurts.
 
-There needs to be something more. I'll see what that might be.DCBif you want to know what evil Herr Attackdog is currently up to look here: http://www.alternet.org/workplace/120426/ad_wars%3A_%27dr._evil%27_vs._unions_over_employee_free_choice_act/
+There needs to be something more. I'll see what that might be.
+
+DCB
 
 ## News Archives
 

@@ -4,7 +4,6 @@ category: articles
 layout: article
 author:
   name: Ben Oswest
-  url: http://boswestblog.com
 date: 29 September 2006
 sort_date: 2006-09-29
 songs:
@@ -73,4 +72,4 @@ But the night was not over. I ran through the muck to the stone wall that separa
 
 We rejoined the Jews, took photos all 'round, and eventually fell into conversation with guitarist Peyton Pinkerton (who also has his own band, New Radiant Storm King). The merits of Azita and the Fiery Furnaces were debated (Azita is listed in the credits of "Tanglewood Numbers", but apparently there was no room for her contribution in the final cut). Parts of America's socialist history were explored (Pinkerton is a Pinkerton - that is, he's from the family whose name was notorious among American unionizers in the early 1900s). A few Brythonic pronunciations were attempted (Pinkerton's taking a course in Welsh) and a final Dorothy Goodbody's was downed. And thus we concluded the somewhat incongruous, one-off gig in fit and proper style: Band and groupies meeting, boozing, and parting at the halfway point between Nashville and Cape Town. 
 
-_Ben Oswest is author of "The New Suffolk Hymnbook", a novel, and his less-literary ramblings can be found at [boswestblog.com](http://boswestblog.com)_
+_Ben Oswest is author of "The New Suffolk Hymnbook", a novel, and his less-literary ramblings can be found at boswestblog.com_
