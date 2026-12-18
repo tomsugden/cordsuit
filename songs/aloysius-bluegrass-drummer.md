@@ -28,7 +28,9 @@ In the middle of a field
 Brick Butterfly had a history  
 Of sleeping with the kitchen staff  
 She was a hardcore gobbler  
-And a longtime guzzler of hydrogenated crapSuet, tallow, liquid squeals  
+And a longtime guzzler of hydrogenated crap
+
+Suet, tallow, liquid squeals  
 Great mounds of plastic lard  
 That’s what she got the lad to steal  
 On the night that he got fired

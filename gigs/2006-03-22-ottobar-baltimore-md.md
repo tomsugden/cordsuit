@@ -25,14 +25,13 @@ encore:
   - Sometimes a Pony Gets Depressed
 source:
   name: Soi Disantra
-  url: http://soidisantra.typepad.com/soi_disantra/2006/03/rock_to_baltimo.html
 category: gigs
 ---
 
 ## Videos
 
-- [http://www.youtube.com/watch?vc109u8Sagbs](http://www.youtube.com/watch?vc109u8Sagbs)
-- [http://youtube.com/watch?vZS2ZzWbciAs](http://youtube.com/watch?vZS2ZzWbciAs)
+- [http://www.youtube.com/watch?v=c109u8Sagbs](http://www.youtube.com/watch?v=c109u8Sagbs)
+- [http://youtube.com/watch?v=ZS2ZzWbciAs](http://youtube.com/watch?v=ZS2ZzWbciAs)
 - [http://www.youtube.com/watch?v=CYLgB2cGaA8](http://www.youtube.com/watch?v=CYLgB2cGaA8)
 
 ## Reviews

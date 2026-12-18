@@ -21,4 +21,4 @@ every morning until she died.
 "I WAS BORN TOO LATE" I heard a man  
 wearing a black quiet riot visor say.  
 "all the doctors, even my mother, were fast asleep. I had to crawl out myself.  
-I've been on the streets ever since, trying to think of a bad ass nickname for myself. "
+I've been on the streets ever since, trying to think of a bad ass nickname for myself."

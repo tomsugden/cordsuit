@@ -24,7 +24,6 @@ encore:
   - Sometimes a Pony Gets Depressed
 source:
   name: Soi Disantra
-  url: http://soidisantra.typepad.com/soi_disantra/2006/03/sd_on_the_road_.html
 category: gigs
 ---
 

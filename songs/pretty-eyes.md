@@ -19,10 +19,14 @@ I've been dreaming in your yard One of these days these days will end
 Thru the kitchen window the light will bend  
 You'll be carving a pumpkin with a knife  
 when someone at the table says  
-"That's not what I call a life! " The elephants are so ashamed of their size  
+"That's not what I call a life!"
+
+The elephants are so ashamed of their size  
 Hosing 'em down I tell them "you got pretty eyes"  
 Out in the backyard I used to make like I was a cowboy  
-I'd set my dog before a hoop and say "now boy, now boy! " When the governer's heart fails  
+I'd set my dog before a hoop and say "now boy, now boy!"
+
+When the governer's heart fails  
 The state bird falls from its branch  
 Icicles on hell's higher hills  
 Meanwhile back home at the ranch  

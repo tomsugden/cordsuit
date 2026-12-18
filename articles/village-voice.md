@@ -19,9 +19,9 @@ This June, the Silver Jews will release the excellent "Lookout Mountain, Lookout
 
 VV: I was asked to talk to you about a documentary you were involved in.
 
-David Berman: Mmmhmm. What was the documentary?
+David: Mmmhmm. What was the documentary?
 
-Cassie Berman: The Silver Jews documentary? 
+Cassie: The Silver Jews documentary? 
 
 Yes.
 

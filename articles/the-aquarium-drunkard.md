@@ -18,15 +18,15 @@ records:
 
 ## Part 1
 
-Earlier this week Aquarium Drunkard caught up with Silver Jews’ David Berman whose new album Lookout Mountain, Lookout Sea (the Joos sixth LP) drops June 17th via the Drag City label. Here, in part one of the interview, Berman discusses his faith, recovery, the documentary film Silver Jew, songwriting and his fairly recent role as bandleader in a live setting after years of non-touring, and what effect that has on one’s creative process. Stay tuned for part two of the interview which digs into the new LP and more.-Aquarium 
+Earlier this week Aquarium Drunkard caught up with Silver Jews’ David Berman whose new album Lookout Mountain, Lookout Sea (the Joos sixth LP) drops June 17th via the Drag City label. Here, in part one of the interview, Berman discusses his faith, recovery, the documentary film Silver Jew, songwriting and his fairly recent role as bandleader in a live setting after years of non-touring, and what effect that has on one’s creative process. Stay tuned for part two of the interview which digs into the new LP and more. – Aquarium Drunkard
 
-Drunkard: What made you decide to go on tour for the last couple of albums after so much silence? In a Pop Matters interview, you listed your reasons for going as “1) I’m on a mission from G-d and 2) I’m not joking.” Can you elaborate on that? Are your reasons still the same?David 
+AD: What made you decide to go on tour for the last couple of albums after so much silence? In a Pop Matters interview, you listed your reasons for going as “1) I’m on a mission from G-d and 2) I’m not joking.” Can you elaborate on that? Are your reasons still the same?
 
-Berman: I was the hedgehog and not the fox the day I did that interview. Maybe I should list all the reasons at once. Perhaps the most interesting one I don’t talk about, is the way it helped me put a second act of my life into play. Intentionally or not, I was able to enter a sort of mythic structure through which I could keep growing and survive. I think I was so stuck in life, I needed to find a heroic narrative for myself. There it was, ready-made and waiting and one day I just realized “hey I’ve got an idea for an odyssey!”Sometimes the album cover art looks like a good parody of this, my midlife idealism.
+DB: I was the hedgehog and not the fox the day I did that interview. Maybe I should list all the reasons at once. Perhaps the most interesting one I don’t talk about, is the way it helped me put a second act of my life into play. Intentionally or not, I was able to enter a sort of mythic structure through which I could keep growing and survive. I think I was so stuck in life, I needed to find a heroic narrative for myself. There it was, ready-made and waiting and one day I just realized “hey I’ve got an idea for an odyssey!”Sometimes the album cover art looks like a good parody of this, my midlife idealism.
 
-Aquarium Drunkard: As someone who had never toured before, you had the benefit of being more grown-up, more mature your first time on the road. How was the experience?David 
+AD: As someone who had never toured before, you had the benefit of being more grown-up, more mature your first time on the road. How was the experience?
 
-Berman: I like it fine. The driving is too much. I’d rather travel by ambulance. And I like doing the shows and signing records. I’m generally open or open to being open, but I shutdown and get real quiet around other bands.
+DB: I like it fine. The driving is too much. I’d rather travel by ambulance. And I like doing the shows and signing records. I’m generally open or open to being open, but I shutdown and get real quiet around other bands.
 
 AD: What was it like playing in Israel? Do you know Hebrew?
 
@@ -62,9 +62,7 @@ DB: Well there is a kind of hysterical atheism I’ve noticed lately coming out 
 
 AD: Israel was obviously a very emotionally challenging time for you, between the emotional rush of the tour itself, where you yourself were in life, and having discovered your faith, and it was all under the gaze of video cameras. So you went from this semi-seclusion as a non-touring artist to all of this exposure in an intense, emotionally naked moment, though you seemed to handle it really well.
 
-DB: It helps that I’ve never seen the film. I had some friends watch it for me and evaluate it. I was on the fence about it for a long time but when I heard about the crying at the wall I knew I wanted to let it go out. I like curve balls but I don’t get to throw them much. Releasing that
-
-Seemed a little more audacious than adding bagpipes to a song, and so it redeemed the idea of releasing it at all.
+DB: It helps that I’ve never seen the film. I had some friends watch it for me and evaluate it. I was on the fence about it for a long time but when I heard about the crying at the wall I knew I wanted to let it go out. I like curve balls but I don’t get to throw them much. Releasing that seemed a little more audacious than adding bagpipes to a song, and so it redeemed the idea of releasing it at all.
 
 AD: One of my favorite things about the film is watching you and your wife Cassie interact. She looks so proud of you throughout the film, and the love that you guys have for each other comes across as genuine. How did the trip affect her as someone coming from a non-Jewish background? It seems to have ultimately tied you guys closer together, which is a beautiful thing.
 
@@ -82,9 +80,9 @@ If you were to stand on a dark Opry stage back in 1946 with Mother Maybelle Cart
 
 And so this is where the Silver Jew finds himself, riding the dark horse through the city of gloss...
 
-Aquarium Drunkard: Let’s shift now to Lookout Mountain, Lookout Sea. Tell me about the song “Suffering Jukebox.” Coming from someone who has always been so loath to tour, it’s easy to read a line like “Suffering Jukebox, such a sad machine/You’re all filled up with what other people mean/And they never seem to turn you up loud/Gotta lotta chatterboxes in this town” as a complaint from the stage.
+AD: Let’s shift now to Lookout Mountain, Lookout Sea. Tell me about the song “Suffering Jukebox.” Coming from someone who has always been so loath to tour, it’s easy to read a line like “Suffering Jukebox, such a sad machine/You’re all filled up with what other people mean/And they never seem to turn you up loud/Gotta lotta chatterboxes in this town” as a complaint from the stage.
 
-David Berman: Well it wouldn’t be me. I get to sing what I mean, and get turned up loud and it seems the people who come to Silver Jews shows are the type that really pays attention to what’s being said. I guess I’m commiserating with my opposite, which means the guys who play in the bars on Lower Broad, playing country classics. The ones who don’t get to tour, who are stuck playing for tips, even know they can play a thousand times better than me.
+DB: Well it wouldn’t be me. I get to sing what I mean, and get turned up loud and it seems the people who come to Silver Jews shows are the type that really pays attention to what’s being said. I guess I’m commiserating with my opposite, which means the guys who play in the bars on Lower Broad, playing country classics. The ones who don’t get to tour, who are stuck playing for tips, even know they can play a thousand times better than me.
 
 AD: What about “My Pillow is the Threshold;” while the lyrics in the chorus are theoretically positive, the tremoloed guitars seem to suggest otherwise, almost as if entering a relationship with someone who’s going to truly know you is more terrifying than it’s worth. In essence, it captures the push-pull of wanting to be known versus fear of actually being known.
 

@@ -22,9 +22,11 @@ In the now-defunct world of indie rock, Stephen Malkmus, Doug Martsch, Lou Barlo
 
 Not that they haven’t been fighting back. Malkmus put out his strongest solo record, Face the Truth, earlier this year, and now Berman, far and away the best songwriter of the group, has released the Silver Jews’s long-anticipated fifth album: the fantastic Tanglewood Numbers. It’s the darkest, most concentrated album to date from The Silver Jews, and can stand to-to-toe with '98s indie classic American Water.
 
-So throw on that dusty old copy of Starlite Walker, kick back, and let Dave Berman tell it like it is.-
+So throw on that dusty old copy of Starlite Walker, kick back, and let Dave Berman tell it like it is.
 
-CMG: What are your five favorite records of all time? (I get to ask this because it's an email interview)Dave Berman (DB): These are the five that come to my mind: X Wild Gift, Charlie Rich Behind Closed Doors, The Darkness Permission to Land, Dinosaur Jr. You're Living All Over Me and R.E.M. Fables of the Reconstruction.
+CMG: What are your five favorite records of all time? (I get to ask this because it's an email interview)
+
+DB: These are the five that come to my mind: X Wild Gift, Charlie Rich Behind Closed Doors, The Darkness Permission to Land, Dinosaur Jr. You're Living All Over Me and R.E.M. Fables of the Reconstruction.
 
 CMG: What have you been listening to lately?
 
@@ -36,7 +38,7 @@ DB: Everything is boring about them. What's more boring than a can? And they put
 
 CMG: It seems like a lot of the music being made and received well critically today just doesn't have the things that made indie rock of the early to mid '90s great. There isn't that loose, relaxed feel, those sprawling guitars, or that inability to play one's instrument. Even Tanglewood Numbers feels like a record from someone distinctly older and wiser. Is indie rock dead? Does it matter?
 
-DB: If by indie rock you mean independently produced and distributed music, then no. If by indie rock you mean the barely overground music listened to by college age and college educated white humans in the nineteen nineties. then yes, it's dead. These names change you'll see. What they call "post-punk" now, at the time was called "new wave. "
+DB: If by indie rock you mean independently produced and distributed music, then no. If by indie rock you mean the barely overground music listened to by college age and college educated white humans in the nineteen nineties. then yes, it's dead. These names change you'll see. What they call "post-punk" now, at the time was called "new wave."
 
 CMG: Do you worry about the Silver Jews becoming anachronistic in the face of this modern post-punk?
 
@@ -128,7 +130,7 @@ DB: Less in the sense that I took way more control. More collaborative in the se
 
 CMG: Why no instrumental track?
 
-DB: There was one but it gots some vocals put on to it. “How Can I Love You” used to be an instrumental called "Belle Toke. " Which was Will's old phone number in New York. BEL-TOKE.
+DB: There was one but it gots some vocals put on to it. “How Can I Love You” used to be an instrumental called "Belle Toke." Which was Will's old phone number in New York. BEL-TOKE.
 
 CMG: What's your favorite track on the record? What's Cassie's favorite?
 
@@ -152,7 +154,7 @@ CMG: How many copies has American Water sold?
 
 DB: No more than 30,000.
 
-CMG: The first track on CocoRosie's Noah's Ark is titled "K-Hole. " Is Special K making a big come back in indie circles? Is a CocoRosie/Silver Jews duet inevitable?
+CMG: The first track on CocoRosie's Noah's Ark is titled "K-Hole." Is Special K making a big come back in indie circles? Is a CocoRosie/Silver Jews duet inevitable?
 
 DB: My song is about the K Street Project. I think theirs is about some drug.
 

@@ -16,7 +16,7 @@ Since a few months I've been working for a music magazine in Holland called Opsc
 
 Named after Silva Joao, an ancient Brazillian hero. That was what the release info said about The Silver Jews' third record, Starlite Walker. But the boss of Drag City didn't hear the name right and made 'Silver Jews' out of it. 
 
-"I don't know what you're talking about", David said, amused, when I asked him a question about the hero, "but I think you're the victim of a bullshit story thought up by Drag City; they're notorious for that. No, we have had the name for a long time. And we just thought it up because we're fan of a lot of bands like The Silver Apples and The Silver Beatles. We wanted something with Silver in it, but Jewish. So, Silver Jews it became. " 
+"I don't know what you're talking about", David said, amused, when I asked him a question about the hero, "but I think you're the victim of a bullshit story thought up by Drag City; they're notorious for that. No, we have had the name for a long time. And we just thought it up because we're fan of a lot of bands like The Silver Apples and The Silver Beatles. We wanted something with Silver in it, but Jewish. So, Silver Jews it became." 
 
 The Silver Jews were founded around 1989 when David, Steve Malkmus and Bob Nastanovich still went to college together in Virginia. Far before Pavement had recorded anything. 
 
@@ -24,7 +24,7 @@ The Silver Jews were founded around 1989 when David, Steve Malkmus and Bob Nasta
 
 Because of their popularity, Silver Jews became more and more a solo vehicle for David. 
 
-"Still, we have lots of plans to do more things together in Silver Jews. Steve wants to make an album of his own, singing my songs. And there's gonna be a new EP on which I'm playing with other people for the first time, but still by the name of Silver Jews. And in January me and Will Oldham of Palace are going into the studio to record two very long songs by the name of Silver Palace. And we'll be touring early next year. " 
+"Still, we have lots of plans to do more things together in Silver Jews. Steve wants to make an album of his own, singing my songs. And there's gonna be a new EP on which I'm playing with other people for the first time, but still by the name of Silver Jews. And in January me and Will Oldham of Palace are going into the studio to record two very long songs by the name of Silver Palace. And we'll be touring early next year." 
 
 Although this is a very busy schedule, David still sees making music as a hobby. 
 

@@ -5,7 +5,9 @@ layout: song
 ---
 
 When God was young, he made the wind and the sun  
-Since then, it's been a slow educationAnd you got that one idea again  
+Since then, it's been a slow education
+
+And you got that one idea again  
 The one about dying.
 
 Chorus:  

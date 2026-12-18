@@ -49,7 +49,7 @@ Rail: I read this old interview where you were talking about reading Raymond Car
 
 DB: It's worked in the sense that reading over a lifetime has consistently widened my sympathy for other human beings, particularly other people in trouble. Following the failures (in terms of the characters' lives) of Oedipus and Madame Bovary should make you kinder and more aware of the way chance maims our best plans.
 
-Rail: Like with touring? I mean, it's clear that you don't really want to tour, but I've been hearing that you might do it for this record. Do you ever look at it and say, "Well, X would make the whole thing a lot more palatable. "
+Rail: Like with touring? I mean, it's clear that you don't really want to tour, but I've been hearing that you might do it for this record. Do you ever look at it and say, "Well, X would make the whole thing a lot more palatable."
 
 DB: Opportunities for isolation and space. So maybe a Ryder truck with a living room set up inside it.
 
@@ -59,7 +59,7 @@ DB: I don't know. Not if I can avoid it. I should stay away from the rock clubs 
 
 Rail: Any particular reason? I mean, academia has its drawbacks, obvious and otherwise, but you must have some faith in that system since you got an MFA…Or was it getting the MFA that cured you of that faith?
 
-DB: At that time in my life, getting an MFA and teaching bought me three years in which to become a better writer. Somewhere in those three years I started writing songs. I just mean for the sake of any art form it's healthy for some to stay away from "central command. "
+DB: At that time in my life, getting an MFA and teaching bought me three years in which to become a better writer. Somewhere in those three years I started writing songs. I just mean for the sake of any art form it's healthy for some to stay away from "central command."
 
 Rail: I suppose Nashville offers that distance. I've heard you talk about becoming involved with the Jewish community there. Were you raised Jewish?
 
@@ -81,13 +81,13 @@ Rail: Maybe. Incidentally, my sister is about to start her last year of high sch
 
 DB: It's a thought from 
 
-Schopenhauer: "In this world there is only a choice between loneliness and vulgarity. "
+Schopenhauer: "In this world there is only a choice between loneliness and vulgarity."
 
 Rail: That's a hell of a choice. Have you made yours?
 
 DB: Well it's been loneliness up till now but it looks like things are changing for the better/worse.
 
-Rail: I tried to frame this next question a lot of different ways, including, "What's up with all the water? " and, "What does water mean to you? " I finally came up with, "Could you talk about how you use water as an image or symbol? " which sounds more intelligent, but maybe isn't.
+Rail: I tried to frame this next question a lot of different ways, including, "What's up with all the water?" and, "What does water mean to you?" I finally came up with, "Could you talk about how you use water as an image or symbol?" which sounds more intelligent, but maybe isn't.
 
 DB: Well, you know no one's ever asked that before, seriously. It seems obvious now that you bring it up. I was mowing the lawn and it was 96 degrees yesterday and I poured a bottle of cold water over my head and I felt like a commercial even though nobody was looking.
 

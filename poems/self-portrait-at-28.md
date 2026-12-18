@@ -22,6 +22,7 @@ by then having absently wandered
 one hundred yards from the house  
 while still seated in this chair  
 with my eyes closed.
+
 It is a certain hill  
 the one I imagine when I hear the word "hill"  
 and if the apocalypse turns out  
@@ -31,6 +32,7 @@ well I'd call that a surprise ending
 and this hill would still be beautiful  
 a place I wouldn't mind dying  
 alone or with you.
+
 I am trying to get at something  
 and I want to talk very plainly to you  
 so that we are both comforted by the honesty.  
@@ -79,13 +81,14 @@ until you have learned much more about Alaska
 than you ever will about Holly Springs or Coral Gables.  
 Sometimes I am buying a newspaper  
 in a strange city and think  
-"I am about to learn what it's like to live here. "  
+"I am about to learn what it's like to live here."  
 Oftentimes there is a news item  
 about the complaints of homeowners  
 who live beside the airport  
 and I realize that I read an article  
 on this subject nearly once a year  
 and always receive the same image.
+
 I am in bed late at night  
 in my house near the airport  
 listening to the jets fly overhead  
@@ -131,7 +134,7 @@ to stay in touch, stand as proof of the uselessness
 of a teenager's promise. Not like I'm dying  
 for a letter from the class stoner  
 ten years on but... Do you remember the way the girls  
-would call out "love you! "  
+would call out "love you!"  
 conveniently leaving out the "I"  
 as if they didn't want to commit  
 to their own declarations.  
@@ -222,7 +225,7 @@ Let's get an update on this.
 But first I have some business to take care of.  
 I walked out to the hill behind our house  
 which looks positively Alaskan today  
-and it would be easier to explain this
+and it would be easier to explain this  
 if I had a picture to show you  
 but I was with our young dog  
 and he was running through the tall grass  
