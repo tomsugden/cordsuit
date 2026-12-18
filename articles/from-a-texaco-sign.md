@@ -37,9 +37,9 @@ Now, on Tanglewood Numbers, the first Silver Jews album in four years, Berman ha
 
 Berman recently answered some of my questions via e-mail. Below is our correspondence.
 
-PopMatters: Which most satisfies you: 1) Putting your songs together in the studio, 2) playing guitar and singing on the porch or in your living room, or 3) having just finished a poem that you feel good about?David 
+PM: Which most satisfies you: 1) Putting your songs together in the studio, 2) playing guitar and singing on the porch or in your living room, or 3) having just finished a poem that you feel good about?
 
-Berman: One and three. I don't take much pleasure in the activity of making music live, even around the house. Isn't that terrible? I guess I'm obsessed with achievement. I wouldn't sell me an important guitar.
+DB: One and three. I don't take much pleasure in the activity of making music live, even around the house. Isn't that terrible? I guess I'm obsessed with achievement. I wouldn't sell me an important guitar.
 
 PM: Tanglewood Numbers is what a lot of people would probably call a "departure". More rockin'. Female backing vocals from your wife, Cassie. Why did it turn out that way?
 

@@ -50,6 +50,10 @@ Files rewritten by the script have their front matter re-serialised, so quoting 
 - `pitchfork.md`: old wiki link syntax `(http://url text)` changed to markdown links.
 - *(by hand)* Ten articles had source name "Unknown". It was removed: `berman-untangles-new-silver-jews-album`, `david-berman-and-stephen-malkmus-interview`, `french-interview`, `gaining-on-the-green-man-a-road-odyssey-in-four-acts`, `indie-workshop`, `such-nice-boys`, `the-late-great-silver-jews`, `the-pavement-connection`, `track-marks`, `window-swimming`.
 - *(by hand)* `cool-beans-interview.md`, `take-the-lo-road.md`: source names "Cool Beans! #4" and "Option Magazine #59" are now quoted. Unquoted, YAML read `#4` and `#59` as comments, and Jekyll had the same problem.
+- *(by hand)* Speaker labels made consistent, so every David Berman turn shows as DCB:
+  - `the-aquarium-drunkard.md`: "Berman:", "David Berman:", "Aquarium Drunkard:" and "Drunkard:" changed to `DB:` and `AD:`. Line breaks in the source had split "-Aquarium Drunkard" and "David Berman:" across paragraphs, and a stray "David" was left at the end of a question. Also rejoined a paragraph split mid-sentence ("Releasing that seemed…").
+  - `from-a-texaco-sign.md`: "PopMatters:" and "Berman:" changed to `PM:` and `DB:`, and a stray "David" removed from the end of a question.
+  - `village-voice.md`: "David Berman:" and "Cassie Berman:" changed to `David:` and `Cassie:`, matching the rest of the interview.
 
 ## tablature/
 
