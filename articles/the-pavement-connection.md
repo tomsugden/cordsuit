@@ -7,7 +7,7 @@ layout: article
 
 _The Pavement connection is really throwing the Silver Jews in the spotlight at the moment._
 
-Yeah, when I was in England last week, I was sitting in a bar doing a Melody Maker interview when I thought "What the hell am I doing here? " This doesn't make any sense as far as my life goes. So I said to the guy "Are you doing this because you like the record or because of the Pavement connection? " He said because of the Pavement connection. 
+Yeah, when I was in England last week, I was sitting in a bar doing a Melody Maker interview when I thought "What the hell am I doing here?" This doesn't make any sense as far as my life goes. So I said to the guy "Are you doing this because you like the record or because of the Pavement connection?" He said because of the Pavement connection. 
 
 _Up until a few years ago only a handfull of people knew that the Silver Jews featured members of Pavement - what's changed?_
 

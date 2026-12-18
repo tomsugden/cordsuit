@@ -38,7 +38,7 @@ A private school that was (small) and ... hippie ... We had a 75-year-old Englis
 
 I did. My dad was determined that I wouldn't go to public school and so he did everything he could to get me in there. But we lived on food stamps for a long time. 
 
-"Were you raised religious? " 
+"Were you raised religious?" 
 
 Not at all ... My dad really turned his back on religion ... but in a way, it's made it easier to raise myself through a kind of religion. I feel like I have a personal relationship with God and I pray all the time. That's the kind of thing that saves lives. 
 
@@ -58,7 +58,7 @@ I like Rufus Wainwright's record a lot ... And it's funny to me because all my f
 
 These people like Townes Van Zandt and Bob Dylan and Leonard Cohen and Willie Nelson, they were all told that they couldn't sing their own songs. These are the people who were writing the interesting songs, who had something to say, and they knew that they were the only ones who could say it right ... When I listen to music, I want to hear a person and a person that I trust. I don't want to hear the sound of a culture ... Rock'n' roll started when the lessons were ripped up and burned, it was just, "This is charisma, this is personality, this is persona," and it's given to you and it's a real confrontation with the person in the room, and that's what I seek out ... If there's a revolution in America, which I can never conceive of, it wouldn't be a rebel army marching into Washington and burning it down. It would be a rebel army marching into Hollywood and burning it down, and everyone would cheer ... (I)f Whoopi Goldberg got in a horrible car accident with Sean Lennon, I know a lot of people who would celebrate- not the death of these individuals, but the death of what they mean. Which is a bunch of bullshit, which is basically untalented people who have nothing to offer occupying a lot of space and money and time, and this machine keeps going on and it turns people into audiences and I resent that ... 
 
-"Is that why you didn't tour your last album? " 
+"Is that why you didn't tour your last album?" 
 
 I have a huge reluctance. I don't understand why four animals should be onstage while 200 animals are watching them ... Unless you're really bring the music alive in a way that you weren't on the record, you should just get off the stage 'cause all you're doing at that point is asking for more money ... 
 
@@ -70,7 +70,7 @@ Because of what this record is, because it has a story that isn't completely wri
 
 No, because when I bring a problem in, number one, I'll try to leaven it with hope or humour, and number two, the problem isn't just mine ... (Smith and others like him) have made their business making me the audience of their problems ... When I write music, I really hope, whether it's true or not, I'm trying to write music for people who aren't even born yet ... Not to tie it down to contemporary or transitory angst ... I find Sebadoh's music already to be dated for that reason, because it seems to be tied up with a kind of self-indulgent, early nineties gloom. 
 
-"How did you come up with the name of your band? " 
+"How did you come up with the name of your band?" 
 
 It was in 1989 and I had just moved to New York and I was on the subway with my friend Steve (Malkmus) and we needed a name for the band and he said, "It should be silver something" ... And then maybe there was something across from me with a yarmulke or something ... Jew is just a proper noun and it's a beautiful word and it should be a beautiful word, but Jews themselves have wondered how you can say the word. If you use the wrong tone of voice, it's a slur ... It shouldn't be that way. I'm interested in cutting off the associative baggage around it ... 
 
@@ -80,12 +80,12 @@ No he's not, but in his nature, he's the most Jewish WASP I've ever known ...
 
 "Do you think the Jewish male has been emasculated by American society?"
 
-You mean- what's that guy, I hate that TV show, Mad About You. "Paul Reiser? " Yeah. If he's the candidate, then it's true. 
+You mean- what's that guy, I hate that TV show, Mad About You. "Paul Reiser?" Yeah. If he's the candidate, then it's true. 
 
-"Do you see yourself as providing any counterpoint to that emasculation? " 
+"Do you see yourself as providing any counterpoint to that emasculation?" 
 
 No. I'm not trying to be a Jewish male, but I do feel like we could use some more linebackers and cowboys. But there's a lot of Jewish mama's boys out there. It's the way they're raised, and that accounts for a lot of the things about Jewish culture, so you can't really take it away. 
 
-"Did you observe the high holy days? " 
+"Did you observe the high holy days?" 
 
 I was high.

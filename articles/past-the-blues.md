@@ -18,7 +18,7 @@ The incongruity of the event was an apt metaphor for the history of the Silver J
 
 Dusted: Increasingly, the Silver Jews rock out - why this direction?
 
-DCB: The same reason an aging man tries to look healthy in a singles bar. He wears that certain sweater. The brown one. Ten years ago I didn't rock out much because there was a lot of rocking going on and I didn't perceive a place where I could contribute. Today bands live inside something called Rockworld. A perfectly safe and fully regulated arena with roped off seating for Mom and Dad. The chicks are hot, the players are good looking and the audience gets laid. Dead bands built Rockworld in the seventies and eighties. Today's stylish rockchilde has inherited the infrastructure and furnishings but instead of building on spends most of his time in "Joe Cocker's Bathroom. " Kings of Leon and the Killers should pay estate taxes just to exist. All of this creates the illusion that I'm really rocking out when I'm just kind of rocking out by any other era's standard.
+DCB: The same reason an aging man tries to look healthy in a singles bar. He wears that certain sweater. The brown one. Ten years ago I didn't rock out much because there was a lot of rocking going on and I didn't perceive a place where I could contribute. Today bands live inside something called Rockworld. A perfectly safe and fully regulated arena with roped off seating for Mom and Dad. The chicks are hot, the players are good looking and the audience gets laid. Dead bands built Rockworld in the seventies and eighties. Today's stylish rockchilde has inherited the infrastructure and furnishings but instead of building on spends most of his time in "Joe Cocker's Bathroom." Kings of Leon and the Killers should pay estate taxes just to exist. All of this creates the illusion that I'm really rocking out when I'm just kind of rocking out by any other era's standard.
 
 Dusted: Which bands rocked you into a corner in the 90's?
 
@@ -84,7 +84,7 @@ Dusted: Did it seep in philosophically?
 
 DCB: In the last year I've started to think of myself as a Jew. I want the strength to weather life. Judaism can grant you that strength. And it's so old. So time-tested. It makes me very happy. And there is so much to read.
 
-Dusted: You and your wife Cassie sing, together, "let's not kid ourselves, it gets really, really bad," but life, you sing unaccompanied, is "sweeter than Jewish wine. " What gives?
+Dusted: You and your wife Cassie sing, together, "let's not kid ourselves, it gets really, really bad," but life, you sing unaccompanied, is "sweeter than Jewish wine." What gives?
 
 DCB: The statements aren't in opposition to each other. In fact sweetness and badness are definitively interdependent.
 

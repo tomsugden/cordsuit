@@ -44,7 +44,9 @@ You might be surprised to know he is famous, for terrible reasons.
 
 My father is a despicable man. My father is a sort of human molestor.
 
-An exploiter. A scoundrel. A world historical motherfucking son of a bitch. (sorry grandma)You can read about him here.http://www.bermanexposed.orgMy life is so wierd. It's allegorical to the nth. My father went to college at Transylvania University.
+An exploiter. A scoundrel. A world historical motherfucking son of a bitch. (sorry grandma) You can read about him here: http://www.bermanexposed.org
+
+My life is so wierd. It's allegorical to the nth. My father went to college at Transylvania University.
 
 You see what I'm saying.
 

@@ -56,6 +56,12 @@ Files rewritten by the script have their front matter re-serialised, so quoting 
   - `village-voice.md`: "David Berman:" and "Cassie Berman:" changed to `David:` and `Cassie:`, matching the rest of the interview.
   - `coke-machine-glow.md`: the first question and answer were run together on one line, with the answer labelled "Dave Berman (DB):". Split into a `CMG:` question and a `DB:` answer. A stray "-" after the introduction was removed.
 - *(by hand)* `cross-your-palms-with-silver-jews.md`: the wiki export had moved closing quote marks after the following space (`him. "If`), losing the paragraph breaks there, and had added breaks inside quotes. Quotes and paragraphs restored. A bare URL to `superjoo.jpg` on the old weeblackskelf.co.uk site, run into the text, was removed.
+- *(by hand)* Quote marks and paragraphs damaged by the wiki export, fixed with a one-off script and checked by hand. The export moved closing quotes after the following space (`said. "If` for `said."`), and where it had joined two paragraphs the closing quote ran into the next word. Closing quotes were moved back, and a paragraph break was restored wherever one ran into the next word. Paragraphs with an odd number of quote marks were left alone or fixed by hand. Files:
+  - articles: `a-limited-edition-of-one`, `a-new-shine`, `a-surprise-in-itself`, `air-americana`, `berman-untangles-new-silver-jews-album`, `coke-machine-glow`, `cool-beans-interview`, `david-berman-and-stephen-malkmus-interview`, `dont-fall-for-the-traps-of-the-man-who-was-never-born`, `french-interview`, `frequency-magazine`, `from-a-texaco-sign`, `gaining-on-the-green-man-a-road-odyssey-in-four-acts`, `get-in-the-van`, `meet-the-silver-jews`, `not-mad-about-you`, `opscene`, `past-the-blues`, `pinky-poo-no2`, `pitchfork`, `poetic-contradictions-with-actual-air`, `rebelious-jukebox`, `silver-jews-make-splash-with-american-water`, `subspace-is-colder`, `the-late-great-silver-jews`, `the-pavement-connection`, `window-swimming`
+  - `writing/clipon-tie.md`, `writing/nervous-ashers.md`, `writing/the-summer-before-the-night-ecstasy-became-illegal-in-the-state-of-texas.md`, `poems/self-portrait-at-28.md`: spacing only; line breaks unchanged.
+  - `reviews/bright-flight-reviews.md`, `reviews/lookout-mountain-lookout-sea-reviews.md`, `reviews/reviews.md`, `news/news-2003-and-before.md`, `news/news-2006.md`
+  - `pinky-poo-no2.md`: the wiki line break `//` after each French question became a paragraph break.
+- *(by hand)* `poetic-groans-and-musical-apprehensions.md`: the whole interview had been run into one paragraph. Split back into questions (in quotes, as in the rest of the piece) and answers, with its section titles ("The Inaudible Groove", "Inside American Water", "Vicious Idiocy", "What's In a Word?", "Poetry vs. Music", "The Anti-Message Era") as headings. Added a missing closing quote after "put it into practice." The introduction is still one long paragraph because there is nothing to show where its breaks were.
 
 ## tablature/
 
@@ -90,6 +96,7 @@ Files rewritten by the script have their front matter re-serialised, so quoting 
 
 - `news/news-2006.md`, `news-2007.md`, `news-2008.md`, `news/news.md`, `reviews/reviews.md`: old wiki links `(http://url text)` and `((Page))` changed to markdown links or plain text.
 - *(by hand)* `news/news.md`: title "News" changed to "News 2009–2011", which is what it holds. The run-together "News Archives" line is now a linked list.
+- *(by hand)* `news/news-2008.md`, `news/news.md`: URLs run into the surrounding text (`advance.http://www.gft.org.uk`, `here.http://www.bermanexposed.orgMy`) separated, so they become links.
 
 ## Home
 

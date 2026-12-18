@@ -79,7 +79,7 @@ until you have learned much more about Alaska
 than you ever will about Holly Springs or Coral Gables.  
 Sometimes I am buying a newspaper  
 in a strange city and think  
-"I am about to learn what it's like to live here. "  
+"I am about to learn what it's like to live here."  
 Oftentimes there is a news item  
 about the complaints of homeowners  
 who live beside the airport  
@@ -131,7 +131,7 @@ to stay in touch, stand as proof of the uselessness
 of a teenager's promise. Not like I'm dying  
 for a letter from the class stoner  
 ten years on but... Do you remember the way the girls  
-would call out "love you! "  
+would call out "love you!"  
 conveniently leaving out the "I"  
 as if they didn't want to commit  
 to their own declarations.  

@@ -54,7 +54,7 @@ This song has an emotional pull so strong I feel like I'm the one that got the l
 
 ## Honorable Mention: Elvis Theme Music - Elvis Presley
 
-Technically this is not a "song" but there is nothing like the Elvis theme music (da da da -- da da da) to get me on my feet. A life long session player round here says they call this kind of thing "walk-in music. " I guess that's cuz that's what the band plays whenever a star takes the stage. Or "exits the building" in this case. I just think it's so exciting sounding!
+Technically this is not a "song" but there is nothing like the Elvis theme music (da da da -- da da da) to get me on my feet. A life long session player round here says they call this kind of thing "walk-in music." I guess that's cuz that's what the band plays whenever a star takes the stage. Or "exits the building" in this case. I just think it's so exciting sounding!
 
 Take the Skinheads Bowling - Camper Van Beethoven. I've just always wanted to put this song on a top ten list. It really is not about traveling, unless you count the Ten Pin as a destination.
 

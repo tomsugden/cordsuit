@@ -27,9 +27,9 @@ David: Yeah, and then we'd just start playing. We'd call other people and basica
 
 CB: So you'd make them up on the spot, play them a few times and then record them?
 
-David: Yeah. Usually it would just start out like "this song is going to be-" to give a specific example, on the first 7" there's a song called "Walnut Falcon" and so if I can remember correctly, we'd been watching PBS nature films, and I said "we're just going to do sort of a song based on a PBS nature film. " Steve just started playing, and I started playing, and then we'd sing right on the spot. Usually we'd just sing almost straight out. We did "Canada" which was supposed to be a song the Canadian Tourist Bureau could use in a commercial campaign; and then just sort of whatever happens straight out.
+David: Yeah. Usually it would just start out like "this song is going to be-" to give a specific example, on the first 7" there's a song called "Walnut Falcon" and so if I can remember correctly, we'd been watching PBS nature films, and I said "we're just going to do sort of a song based on a PBS nature film." Steve just started playing, and I started playing, and then we'd sing right on the spot. Usually we'd just sing almost straight out. We did "Canada" which was supposed to be a song the Canadian Tourist Bureau could use in a commercial campaign; and then just sort of whatever happens straight out.
 
-Bob: All those recordings were recordings of just practice sessions and jams that Silver Jews never intended to put out. We're one of those bands that never really intended to exist. We were just playing because it was like "oh, that sounds good, we should tape it. " I mean, there are thousands of bands that do that, but Dan (from Drag City) probably has only listened to 20 of them. So he's the reason why the band exists as far as putting out records.
+Bob: All those recordings were recordings of just practice sessions and jams that Silver Jews never intended to put out. We're one of those bands that never really intended to exist. We were just playing because it was like "oh, that sounds good, we should tape it." I mean, there are thousands of bands that do that, but Dan (from Drag City) probably has only listened to 20 of them. So he's the reason why the band exists as far as putting out records.
 
 CB: You'd just have the tape recorder on right at first?
 
@@ -77,7 +77,7 @@ David: Yeah, really. What am I afraid of? I'm really afraid of hurting people. I
 
 CB: Why?
 
-David: She's a battleaxe, she's like a lot of people in Northampton. She's just really really harsh. They live next door, so I always hear her outside. She was yelling this morning at her grandson. Her grandson has this little stuffed owl and she was saying "The owl goes 'hoot!'" and she asked her grandson "Now what does the owl say? " and her grandson didn't say anything, he was really quiet. She says "WHAT DOES THE OWL SAY? " and her grandson didn't say anything and so she said "THE OWL SAYS 'HOOT!' WHAT DOES THE OWL SAY?!!"
+David: She's a battleaxe, she's like a lot of people in Northampton. She's just really really harsh. They live next door, so I always hear her outside. She was yelling this morning at her grandson. Her grandson has this little stuffed owl and she was saying "The owl goes 'hoot!'" and she asked her grandson "Now what does the owl say?" and her grandson didn't say anything, he was really quiet. She says "WHAT DOES THE OWL SAY?" and her grandson didn't say anything and so she said "THE OWL SAYS 'HOOT!' WHAT DOES THE OWL SAY?!!"
 
 CB: Yeow.
 
@@ -125,7 +125,7 @@ David: Yeah
 
 CB: I've got that bootleg!
 
-David: Remember the part where she goes up to I think it's Lou Reed and she says "What are you doing? " and he says "I'm making a record" and she says "What is it a record of? " and he says "It's a record of us, here. " and then she's quiet for like 30 seconds and you can hear people talking in the background and she's not saying anything, and as far as I understand, she's staring at the tape recorder wondering what to say, and she leans over real close cause it's real loud and sings "Good morning, good morning, good morning" and some drunk guy in the background obviously trying to make it with her says "yeah, good morning, ehhh... "
+David: Remember the part where she goes up to I think it's Lou Reed and she says "What are you doing?" and he says "I'm making a record" and she says "What is it a record of?" and he says "It's a record of us, here." and then she's quiet for like 30 seconds and you can hear people talking in the background and she's not saying anything, and as far as I understand, she's staring at the tape recorder wondering what to say, and she leans over real close cause it's real loud and sings "Good morning, good morning, good morning" and some drunk guy in the background obviously trying to make it with her says "yeah, good morning, ehhh..."
 
 CB: So what kind of tape recorder did you guys use when you recorded your early stuff?
 
@@ -173,7 +173,7 @@ David: I honestly mean this, I think that Drag City is putting out the most amaz
 
 CB: How does he find bands?
 
-David: I think he's just got weird luck. He's a weird guy. He's one of the best people I know, but he's living in a dream world. He comes up with these plans that no one else would think of. Half of them there's a good reason why no one would think of them. They're horrible ideas. The half of 'em are just amazing and he found 'em. I mean, he has these awful ideas like he really dreams of moving to Orlando. If you ask him why, he'll give you this really vague answer of "Well, because they have two police forces and two fire departments. "
+David: I think he's just got weird luck. He's a weird guy. He's one of the best people I know, but he's living in a dream world. He comes up with these plans that no one else would think of. Half of them there's a good reason why no one would think of them. They're horrible ideas. The half of 'em are just amazing and he found 'em. I mean, he has these awful ideas like he really dreams of moving to Orlando. If you ask him why, he'll give you this really vague answer of "Well, because they have two police forces and two fire departments."
 
 CB: He's fascinated by Disney World?
 
@@ -181,11 +181,11 @@ David: Yeah, like he claims his dream would be to live in a hotel room. He loves
 
 CB: Like a new car thing?
 
-David: Yeah, the eternal new car. But he's a genius, he comes up with stuff and I don't think people in Chicago take him seriously. I think that's to his advantage. You know that book The Art of War by Sun Soo (sic)? He says something like "Even though you are competent, appear to be incompetent. If you are effective, appear to be ineffective. " That's how Dan is. He just comes out of left field, no one takes him real seriously and he comes up with this brilliant shit. He wants to bring all the bands to Cuba this winter and have a big show. He's been in touch with the Cuban consulate and he's trying to get a flatboat or a fishing boat to drag everyone over and we're supposed to wash up on shore like marines or something.
+David: Yeah, the eternal new car. But he's a genius, he comes up with stuff and I don't think people in Chicago take him seriously. I think that's to his advantage. You know that book The Art of War by Sun Soo (sic)? He says something like "Even though you are competent, appear to be incompetent. If you are effective, appear to be ineffective." That's how Dan is. He just comes out of left field, no one takes him real seriously and he comes up with this brilliant shit. He wants to bring all the bands to Cuba this winter and have a big show. He's been in touch with the Cuban consulate and he's trying to get a flatboat or a fishing boat to drag everyone over and we're supposed to wash up on shore like marines or something.
 
 CB: That's amazing. How did he find you?
 
-David: I guess he came to a show in Charlottesville once when Pavement was playing, they were on his label still then. We were just talking and I mentioned all the tapes I have at home and he asked me to send them to him. He's always been a big supporter. Sometimes I'll wonder, "people who are helping me, are they just trying to get to Pavement through the back door? " But Dan doesn't even give a shit about that. He's always trying to convince me to play by myself or with other people, so I'm really grateful to him for that. I've never known anyone who's as interested in what I've done.
+David: I guess he came to a show in Charlottesville once when Pavement was playing, they were on his label still then. We were just talking and I mentioned all the tapes I have at home and he asked me to send them to him. He's always been a big supporter. Sometimes I'll wonder, "people who are helping me, are they just trying to get to Pavement through the back door?" But Dan doesn't even give a shit about that. He's always trying to convince me to play by myself or with other people, so I'm really grateful to him for that. I've never known anyone who's as interested in what I've done.
 
 CB: He's obviously been interested and been a big fan and taking chances like putting out records that I think a lot of people can't listen to.
 
