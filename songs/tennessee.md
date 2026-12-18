@@ -7,7 +7,9 @@ layout: song
 I saw the river playing in the valley (C, Am, Em)  
 Rushing round a bend and skipping stones (C, Am, Em)  
 I saw the meadow wobble in the moonlight (C, Am, Em)  
-I've come to get my girl and take her home. (C, Am, Em)Her doorbell plays a bar of Stephen Foster (Am, G, C)  
+I've come to get my girl and take her home. (C, Am, Em)
+
+Her doorbell plays a bar of Stephen Foster (Am, G, C)  
 Her sister never left and look what it cost her (Am, G, C)  
 We're gonna live in Nashville and I'll make a career (Am, G, C, Am)  
 Out of writing sad songs and getting paid by the tear.
@@ -15,7 +17,7 @@ Out of writing sad songs and getting paid by the tear.
 Chorus:
 
 Marry me, leave Kentucky and come to Tennessee (G, C, G, D)  
-Cause you're the only ten I see, you're the only ten I see. (G, C, D)
+Cause you're the only ten I see, you're the only ten I see. (G, C, D)  
 I've looked through offices and honkytonks for a man man enough to be (G, C, G, D)  
 Mr. and Mrs. Tennessee, Mr. and Mrs. Tennessee (G, C, D)
 

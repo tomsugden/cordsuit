@@ -10,7 +10,9 @@ who've suffered for so many years
 The shattered glass cussed  
 and when it broke it spoke to us  
 It said "Hey"  
-It said "I know you... what's your name? " I wish they didn't set mirrors behind the bar  
+It said "I know you... what's your name?"
+
+I wish they didn't set mirrors behind the bar  
 cause I can't stand to look at my face  
 when I don't know where you are  
 Then the feeling fades away  

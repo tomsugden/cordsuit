@@ -22,6 +22,6 @@ black-eyed susans from the maryland shore.
 we'll trim back the thorns around the hospital door.  
 more will be seen than will be understood.  
 go with the poor, the fair, and the good.  
-go with the poor, the fair, and the good.© D.C.
+go with the poor, the fair, and the good.
 
-Berman & Cassie Berman, (Civil Jar Music/BMI)/(Ganaan/BMI)
+© D.C. Berman & Cassie Berman, (Civil Jar Music/BMI)/(Ganaan/BMI)

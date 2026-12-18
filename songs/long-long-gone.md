@@ -25,7 +25,9 @@ I'd like to horsewhip all these vcrs
 Screw the soft rock and the salad bars  
 Let's turn our backs on all the movie stars  
 Let's raise our voices up and sing:  
-"We are not one with everything. "O Lord, please come down from the mountain,  
+"We are not one with everything."
+
+O Lord, please come down from the mountain,  
 Some of us are broke and having problems,  
 And everybody knows, that I know what's going on  
 And if cars could run on teardrops, I'd be long, long gone.  

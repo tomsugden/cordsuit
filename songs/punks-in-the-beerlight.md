@@ -20,7 +20,9 @@ if it ever gets really really badlet's not kid ourselves.
 it gets really really badpunks in the beerlight, burnouts in love.  
 punks in the beerlight, toulose-lautrec.  
 punks in the beerlight, two burnouts in love.  
-I always loved you to the max!I love you to the max!  
+I always loved you to the max!
+
+I love you to the max!  
 I love you to the max!  
 I love you to the max!  
 I love you to the max!  

@@ -22,7 +22,9 @@ Seeds of prey in its little black eye
 I shift in looking for the dog in the rain
 
 And the walnut falcon will soar  
-Into my heart, away from the ?Dream about the swarm  
+Into my heart, away from the ?
+
+Dream about the swarm  
 Time is the lonely thing  
 Time, time is the lonely thing  
 Time, time is the lonely thing  

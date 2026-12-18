@@ -13,10 +13,10 @@ I flagged down a stranger in a worn wooden wheelchair,
 and when I asked if he knew of a hotel  
 he said "if I get your meaning, then I'm definitely leaning  
 towards recommending the Farmer's Hotel. "as I left to find the place, a mother looked me in the face  
-and whispered "please sir, not the Farmer's Hotel. "  
+and whispered "please sir, not the Farmer's Hotel."  
 once where I was headed, she swore I would regret it,  
 what might happen she wouldn't foretell.the old place it was vicious, wicked and pernicious,  
-"please stay clear of that rank abattoir. "  
+"please stay clear of that rank abattoir."  
 though her words alarmed me, I was stuck until morning  
 and in the end we must be who we are.with no light on the door, I wasn't quite sure  
 if a night clerk was working within.  
@@ -44,6 +44,6 @@ things so unclean, are better left unseen.
 keep away from the Farmer's Hotel.the lights went out in Goshen, just like poetry in motion,  
 and I checked into the Farmer's Hotel.  
 so if you get a notion to travel to Goshen,  
-please stay away from the Farmer's Hotel.© D.C.
+please stay away from the Farmer's Hotel.
 
-Berman, Steve Malkmus & Gate Pratt, (Civil Jar Music/BMI)/(Treble Kicker/BMI)/(King Bunkley/BMI)
+© D.C. Berman, Steve Malkmus & Gate Pratt, (Civil Jar Music/BMI)/(Treble Kicker/BMI)/(King Bunkley/BMI)

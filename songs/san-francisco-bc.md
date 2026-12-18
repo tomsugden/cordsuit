@@ -18,8 +18,8 @@ They were looking for a male with a bad hair cut
 Enter tumbleweed, exit love and our affaire d'amour  
 Was set on self-destruct.
 
-She said "you don't make enough to provide for me. "  
-I said "what about the stuff that we quote believe? "  
+She said "you don't make enough to provide for me."  
+I said "what about the stuff that we quote believe?"  
 She said "I left that on the sands of history  
 I've found a new man to take care of me  
 He dresses for success and emergency  
@@ -47,7 +47,7 @@ Gene took off his hat and I noticed his hair
 It was neatly trimmed but a patch was bare  
 I knew it wasn't the wave, it was human error.
 
-Before I knew what I said, I said "killer cut. "  
+Before I knew what I said, I said "killer cut."  
 I watched him silently putting out a cigarette butt.  
 Then he came at me with some fist cuisine  
 I had to duck aside and that was bad for Gene  

@@ -22,6 +22,11 @@ Files rewritten by the script have their front matter re-serialised, so quoting 
 
 - `random-rules.md`: added the `covers:` list (Dean & Britta, First Aid Kit, Kevin Morby & William Tyler).
 - `smith-and-jones-forever.md`: title `Smith &amp; Jones Forever` changed to `Smith & Jones Forever`.
+- *(by hand)* Verse breaks restored in 26 songs. The wiki export kept line breaks but joined each verse to the next, either with a space (`hands shake. I know you like…`) or with none (`slow educationAnd`). A sentence break inside a line was taken as a lost verse break unless the line really holds two sentences (for example "Send in the clouds. Bring down the rain."). Files: `aloysius-bluegrass-drummer`, `buckingham-rabbit`, `dallas`, `friday-night-fever`, `honk-if-youre-lonely`, `inside-the-golden-days-of-missing-you`, `khole`, `like-like-the-the-the-death`, `long-long-gone`, `new-orleans`, `open-field`, `party-barge`, `people`, `pet-politics`, `pretty-eyes`, `punks-in-the-beerlight`, `random-rules`, `send-in-the-clouds`, `slow-education`, `smith-and-jones-forever`, `strange-victory-strange-defeat`, `tennessee`, `the-wild-kindness`, `tide-to-the-oceans`, `walnut-falcon-live-1990`, `we-are-real`.
+  - `honk-if-youre-lonely.md`, `smith-and-jones-forever.md`: the choruses used `:` as a line break (`Chorus::Honk if you're lonely tonight:If you need…`). Split into lines.
+  - Copyright lines in `honk-if-youre-lonely`, `khole`, `the-farmers-hotel`, `the-poor-the-fair-and-the-good` were run into the last line and split after "© D.C."; rejoined as "© D.C. Berman…" on their own line.
+  - Closing quotes moved back where the export had put them after a space, in these and other songs (`the-country-diary-of-a-subway-conductor`, `san-francisco-bc`, `sometimes-a-pony-gets-depressed`).
+  - Left as they are: `federal-dust` ("I know you're blue; They don't…"), `panamerican-blues`, `the-country-diary-of-a-subway-conductor` (prose-like lines), `candy-jail`.
 
 ## gigs/
 
@@ -91,6 +96,7 @@ Files rewritten by the script have their front matter re-serialised, so quoting 
 - `poems/index.md`: replaced by `redirect: /bibliography/`.
 - `poems/self-portrait-at-28.md`, `poems/confederate-states-of-america-department-of-state-montgomery18b.md`, `writing/alternative-reason-for-songs-rejection.md`: added `author` and `source` (Actual Air, Flygirl #8, The Tennessean 28 June 2002), taken from `_data/bibliography.json` (since removed; see git history) and the text.
 - *(by hand)* `writing/clipon-tie.md`: source "Baffler #6" quoted, for the YAML comment problem above.
+- *(by hand)* `poems/self-portrait-at-28.md`: three stanza breaks restored (the lines ending them had lost their line-break spaces), and one line break mid-sentence. `poems/confederate-states-…-montgomery18b.md`: a closing quote moved back.
 
 ## news/, reviews/
 
