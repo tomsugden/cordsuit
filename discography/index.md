@@ -4,6 +4,7 @@ category: discography
 other_singles:
   - title: Send in the Clouds
     type: single
+    cover: send-in-the-clouds.jpg
     year: 1998
     label: Domino
     formats:
