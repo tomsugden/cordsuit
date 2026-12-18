@@ -55,6 +55,7 @@ Files rewritten by the script have their front matter re-serialised, so quoting 
   - `from-a-texaco-sign.md`: "PopMatters:" and "Berman:" changed to `PM:` and `DB:`, and a stray "David" removed from the end of a question.
   - `village-voice.md`: "David Berman:" and "Cassie Berman:" changed to `David:` and `Cassie:`, matching the rest of the interview.
   - `coke-machine-glow.md`: the first question and answer were run together on one line, with the answer labelled "Dave Berman (DB):". Split into a `CMG:` question and a `DB:` answer. A stray "-" after the introduction was removed.
+- *(by hand)* `cross-your-palms-with-silver-jews.md`: the wiki export had moved closing quote marks after the following space (`him. "If`), losing the paragraph breaks there, and had added breaks inside quotes. Quotes and paragraphs restored. A bare URL to `superjoo.jpg` on the old weeblackskelf.co.uk site, run into the text, was removed.
 
 ## tablature/
 
