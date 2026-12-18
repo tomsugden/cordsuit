@@ -78,6 +78,7 @@ Files rewritten by the script have their front matter re-serialised, so quoting 
 - `the-natural-bridge-guitar-chords.md`: heading "Albermarle Station" changed to "Albemarle Station".
 - *(by hand)* `lookout-mountain-lookout-sea-guitar-chords.md`: `// Title //` song markers changed to `##` headings.
 - *(by hand)* `starlite-walker-guitar-chords.md`, `the-natural-bridge-guitar-chords.md`: runs of tab lines (`e|---`) wrapped in `<pre>` so the spacing survives.
+- *(by hand)* `the-natural-bridge-guitar-chords.md`, `starlite-walker-guitar-chords.md`: every tab block rebuilt from the original wiki export (`_data/tablature.json`, in git history). The first Jekyll conversion had put each side-by-side diagram on its own line, so the string lines were interleaved (four `e|` lines, then four `B|` lines…), and had shortened runs of dashes, which lost the timing. The notes run onto the last tab line ("chorus: D -> A -> G", "The rest is just patterns of barring…", "when changing between E and Emin…") now follow the tab as text.
 
 ## drawings/
 
