@@ -22,9 +22,11 @@ In the now-defunct world of indie rock, Stephen Malkmus, Doug Martsch, Lou Barlo
 
 Not that they haven’t been fighting back. Malkmus put out his strongest solo record, Face the Truth, earlier this year, and now Berman, far and away the best songwriter of the group, has released the Silver Jews’s long-anticipated fifth album: the fantastic Tanglewood Numbers. It’s the darkest, most concentrated album to date from The Silver Jews, and can stand to-to-toe with '98s indie classic American Water.
 
-So throw on that dusty old copy of Starlite Walker, kick back, and let Dave Berman tell it like it is.-
+So throw on that dusty old copy of Starlite Walker, kick back, and let Dave Berman tell it like it is.
 
-CMG: What are your five favorite records of all time? (I get to ask this because it's an email interview)Dave Berman (DB): These are the five that come to my mind: X Wild Gift, Charlie Rich Behind Closed Doors, The Darkness Permission to Land, Dinosaur Jr. You're Living All Over Me and R.E.M. Fables of the Reconstruction.
+CMG: What are your five favorite records of all time? (I get to ask this because it's an email interview)
+
+DB: These are the five that come to my mind: X Wild Gift, Charlie Rich Behind Closed Doors, The Darkness Permission to Land, Dinosaur Jr. You're Living All Over Me and R.E.M. Fables of the Reconstruction.
 
 CMG: What have you been listening to lately?
 

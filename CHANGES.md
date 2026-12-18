@@ -54,6 +54,7 @@ Files rewritten by the script have their front matter re-serialised, so quoting 
   - `the-aquarium-drunkard.md`: "Berman:", "David Berman:", "Aquarium Drunkard:" and "Drunkard:" changed to `DB:` and `AD:`. Line breaks in the source had split "-Aquarium Drunkard" and "David Berman:" across paragraphs, and a stray "David" was left at the end of a question. Also rejoined a paragraph split mid-sentence ("Releasing that seemed…").
   - `from-a-texaco-sign.md`: "PopMatters:" and "Berman:" changed to `PM:` and `DB:`, and a stray "David" removed from the end of a question.
   - `village-voice.md`: "David Berman:" and "Cassie Berman:" changed to `David:` and `Cassie:`, matching the rest of the interview.
+  - `coke-machine-glow.md`: the first question and answer were run together on one line, with the answer labelled "Dave Berman (DB):". Split into a `CMG:` question and a `DB:` answer. A stray "-" after the introduction was removed.
 
 ## tablature/
 
