@@ -8,5 +8,3 @@ source:
   url: https://www.drownedinsound.org/archive-silver-jews-to-tour-uk-and-ireland-3038191/
 category: gigs
 ---
-
-Listed in the tour dates announced in March 2008. No recording or review of the show has been found.
