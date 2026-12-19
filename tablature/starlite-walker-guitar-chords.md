@@ -2,6 +2,49 @@
 title: Starlite Walker Guitar Chords
 album: starlite-walker
 category: tablature
+# Chord shapes for songs not in standard tuning, taken from the tabs below.
+# Frets run from the lowest string to the highest; x = not played.
+shapes:
+  - song: Introduction II
+    tuning: CGDGBE
+    chords:
+      C: 0 5 5 x 5 x
+      G5: 7 7 x 7 x x
+      A5: 9 9 x 9 x x
+  - song: Advice to the Graduate
+    guitar: Gtr 1
+    tuning: Standard
+    chords:
+      D: x x 0 2 3 2
+      A6/E: x x 2 2 2 2
+      G/D: x 5 5 0 x x
+      Gm: x x 5 3 3 3
+  - song: Advice to the Graduate
+    guitar: Gtr 2
+    tuning: CGDGBE
+    chords:
+      D: x 7 7 7 x x
+      A: x 2 2 2 2 x
+      G: x 0 0 0 0 x
+      Bb6: x 3 x 0 3 x
+      Bb6b5: x 3 x 0 5 x
+  - song: Tide to the Oceans
+    tuning: DGCFAD
+    chords:
+      F7: 3 5 x 0 6 x
+      Bb: x 3 2 0 1 0
+      Bbm: x 3 x 0 4 x
+      F: 3 2 0 0 3 x
+  - song: Living Waters
+    guitar: Gtr 1
+    tuning: DADABE
+    chords:
+      Dsus2: 12 12 x 0 0 0
+      Bm11: 9 9 x 0 0 0
+      G6/9: 5 5 x 0 0 0
+      A: 7 7 x 0 0 0
+      Gsus2: 5 5 5 5 8 5
+      Asus2: 7 7 7 7 10 7
 ---
 
 ## Introduction II
