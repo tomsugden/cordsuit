@@ -18,6 +18,7 @@ setlist:
   - "Slow Education"
   - "Random Rules"
   - "We Could Be Looking For The Same Thing"
+encore:
   - "Pretty Eyes"
   - "Tennessee"
   - "Punks in the Beerlight"

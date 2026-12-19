@@ -3,6 +3,29 @@ venue: "Lee's Palace"
 location: "Toronto, ON"
 date: 2008-09-02
 tour: "North America, August–October 2008"
+setlist:
+  - "Smith & Jones Forever"
+  - "Aloysius, Bluegrass Drummer"
+  - "Sometimes a Pony Gets Depressed"
+  - "Inside the Golden Days of Missing You"
+  - "San Francisco B.C."
+  - "Dallas"
+  - "Trains Across the Sea"
+  - "Horseleg Swastikas"
+  - "Random Rules"
+  - "K-Hole"
+  - "Black and Brown Blues"
+  - "The Wild Kindness"
+  - "Strange Victory, Strange Defeat"
+  - "We Could Be Looking For The Same Thing"
+  - "Slow Education"
+  - "What Is Not But Could Be If"
+encore:
+  - "Suffering Jukebox"
+  - "Punks in the Beerlight"
+source:
+  name: setlist.fm
+  url: https://www.setlist.fm/setlist/silver-jews/2008/lees-palace-toronto-on-canada-1b84695c.html
 videos:
   - id: bXOIZ5aBCeM
     title: "Part 1: Smith & Jones Forever; Aloysius, Bluegrass Drummer"
