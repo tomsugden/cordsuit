@@ -441,7 +441,7 @@ export function gigsPage(site) {
   const legs = [...new Set(site.gigs.map(g => g.tour))];
   const withSet = site.gigs.filter(setlistSize).length;
   const body = `${hero({ crumb: 'Live', title: 'Gigs' })}
-${meta([plural(site.gigs.length, 'show'), plural(withSet, 'setlist'), '2006'])}
+${meta([plural(site.gigs.length, 'show'), plural(withSet, 'setlist'), `${site.gigs[0].date.slice(0, 4)}–${site.gigs.at(-1).date.slice(0, 4)}`])}
 <section class="wrap section first cols">
 <div class="main">
 ${legs.map((leg, i) => `<h2 style="margin: ${i ? '56px' : '0'} 0 12px; font-size: 28px; line-height: 1.1">${esc(leg)}</h2>
@@ -449,14 +449,6 @@ ${legs.map((leg, i) => `<h2 style="margin: ${i ? '56px' : '0'} 0 12px; font-size
 ${site.gigs.filter(g => g.tour === leg).map(g => `<a class="row" style="flex-wrap: wrap; gap: 4px 20px" href="${gigUrl(g)}"><span class="when">${fmtDate(g.date, true)}</span><span style="flex: 1 1 220px"><span style="font-weight: 500">${esc(g.venue)}</span>, ${esc(g.location)}</span>${g.videos?.length ? '<span class="tag">Recording</span>' : ''}<span class="tag${setlistSize(g) ? '' : ' grey'}">${setlistSize(g) ? plural(setlistSize(g), 'song') : 'No setlist'}</span></a>`).join('\n')}
 </div>`).join('\n')}
 </div>
-<aside class="aside">
-${site.tours.map(t => `<div>${label(`Tour dates, ${esc(t.name)}`)}
-<ul class="list" style="font-size: 14px">${t.dates.map(d => {
-    const g = site.gigs.find(x => x.date === d.date);
-    const text = g ? `<a href="${gigUrl(g)}">${esc(d.text)}</a>` : esc(d.text);
-    return `<li class="row" style="padding: 6px 0; gap: 12px"><span class="when" style="width: 56px">${fmtDate(d.date, true)}</span><span>${text}</span></li>`;
-  }).join('')}</ul></div>`).join('\n')}
-</aside>
 </section>`;
   return layout({ title: 'Gigs', section: 'gigs', body });
 }

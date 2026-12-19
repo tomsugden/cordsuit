@@ -1,6 +1,6 @@
 ---
 venue: The Bongo Club
-location: Edinburgh
+location: Edinburgh, UK
 date: 2006-04-27
 tour: UK, April 2006
 setlist:
@@ -20,6 +20,11 @@ setlist:
   - Black and Brown Blues
 encore:
   - Punks in the Beerlight
+videos:
+  - id: p67JH4wCQy4
+    title: "Punks in the Beerlight"
+    by: "Shannon McClean"
+    length: "3:03"
 category: gigs
 ---
 

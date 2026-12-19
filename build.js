@@ -50,7 +50,7 @@ async function load() {
   const records = (await loadDir('discography')).filter(r => r.tracks).sort((a, b) => a.year - b.year);
   for (const r of records) Object.assign(r, splitSections(r.body));
 
-  const gigs = (await loadDir('gigs')).filter(g => g.slug !== 'tours').sort((a, b) => a.date.localeCompare(b.date));
+  const gigs = (await loadDir('gigs')).sort((a, b) => a.date.localeCompare(b.date));
   const articles = await loadDir('articles');
   const tabs = await loadDir('tablature');
   const drawingsDoc = (await readDoc('drawings/index.md')).data;
@@ -58,7 +58,6 @@ async function load() {
 
   return {
     songs, records, gigs, articles, tabs,
-    tours: (await readDoc('gigs/tours.md')).data.tours,
     discography: (await readDoc('discography/index.md')).data,
     drawings: { list: drawingsDoc.drawings, featured: drawingsDoc.featured },
     home: { ...home.data, html: md(home.body) },

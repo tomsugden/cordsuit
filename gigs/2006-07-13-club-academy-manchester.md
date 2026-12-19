@@ -1,8 +1,8 @@
 ---
 venue: Club Academy
-location: Manchester
+location: Manchester, UK
 date: 2006-07-13
-tour: Later in 2006
+tour: Europe, Israel and US, July–August 2006
 setlist:
   - Black and Brown Blues
   - Animal Shapes

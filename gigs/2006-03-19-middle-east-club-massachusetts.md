@@ -21,6 +21,11 @@ encore:
   - There is a Place
   - Punks in the Beerlight
   - I Loved Them Every One (T.G. Sheppard cover)
+videos:
+  - id: WxRnaH9b0VQ
+    title: "How to Rent a Room (partial)"
+    by: "Tyson Nichols"
+    length: "1:25"
 category: gigs
 ---
 

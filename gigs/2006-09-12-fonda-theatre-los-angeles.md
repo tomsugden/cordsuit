@@ -1,8 +1,8 @@
 ---
 venue: Fonda Theatre
-location: Los Angeles
+location: Los Angeles, CA
 date: 2006-09-12
-tour: Later in 2006
+tour: US West Coast, September 2006
 setlist:
   - Trains Across the Sea
   - I'm Getting Back Into Getting Back Into You
