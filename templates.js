@@ -583,7 +583,8 @@ export function chordsIn(text) {
   const found = new Set();
   // Skip tab staff lines such as "B|--5--|": their string names are not chords.
   text = text.replace(/^\s*[A-Ga-g][#b]?\|.*$/gm, '');
-  for (const [, c] of text.matchAll(/(?<![\w#])([A-G][#b]?(?:maj7|m7|m|7|sus[24]|add9|6)?)(?![\w#])/g)) found.add(c);
+  // "B string" names a string, not a chord.
+  for (const [, c] of text.matchAll(/(?<![\w#])([A-G][#b]?(?:maj7|m7|m|7|sus[24]|add9|6)?)(?![\w#]|\s+strings?\b)/g)) found.add(c);
   return [...found].filter(c => SHAPES[c]);
 }
 
