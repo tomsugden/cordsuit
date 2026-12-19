@@ -12,7 +12,7 @@ Open an issue at [github.com/tomsugden/cordsuit/issues/new](https://github.com/t
 
 Every page is a plain text file in the repository. Songs are in `songs/`, gigs in `gigs/`, articles in `articles/`, and so on.
 
-1. Find the file on GitHub and click the pencil icon to edit it.
+1. Click **Edit this page** at the bottom of the page you want to change. This opens its file in GitHub's editor.
 2. Make your change and describe it in a sentence.
 3. Click **Propose changes**, then **Create pull request**.
 

@@ -166,7 +166,7 @@ async function write(rel, html) {
 async function render(site) {
   await write('index.html', T.homePage(site));
   const contributing = await readDoc('contributing.md');
-  await write('contributing.html', T.textPage({ title: contributing.data.title, html: md(contributing.body) }));
+  await write('contributing.html', T.textPage({ title: contributing.data.title, html: md(contributing.body), source: 'contributing.md' }));
 
   await write('discography/index.html', T.recordsPage(site, site.discography.compilations, site.discography.other_singles));
   for (const r of site.records) await write(`discography/${r.slug}.html`, T.recordPage(r, site));

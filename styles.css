@@ -53,6 +53,7 @@ h1, h2, h3 { font-weight: 700; letter-spacing: -0.02em; }
 }
 .site-footer p { margin: 0; max-width: 760px; }
 .site-footer a { text-decoration: underline; }
+.site-footer .edit { margin-top: 8px; }
 
 /* Horizon: sky band, 2px line, metadata row */
 

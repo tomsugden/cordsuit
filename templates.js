@@ -30,7 +30,11 @@ const plural = (n, one, many = one + 's') => `${n} ${n === 1 ? one : many}`;
 
 // ------------------------------------------------------------------ layout
 
-export function layout({ title, section, body, footer }) {
+const EDIT = 'https://github.com/tomsugden/cordsuit/edit/gh-pages/';
+// The markdown file a page is built from, for its "Edit this page" link.
+const srcOf = d => `${d.dir}/${d.slug}.md`;
+
+export function layout({ title, section, body, footer, source }) {
   const nav = NAV.map(([key, label, href]) =>
     `<a href="${url(href)}"${key === section ? ' aria-current="page"' : ''}>${label}</a>`).join('');
   return `<!DOCTYPE html>
@@ -57,6 +61,7 @@ ${body}
 </main>
 <footer class="wrap site-footer">
 ${footer ?? `<p>The Cord Suit, a Silver Jews archive since 1997. <a href="${url('/#credits')}">Credits and contributors</a> · <a href="${url('/contributing.html')}">Contributing</a></p>`}
+${source ? `<p class="edit"><a href="${EDIT}${esc(source)}">Edit this page</a> on GitHub</p>` : ''}
 </footer>
 </body>
 </html>
@@ -176,7 +181,7 @@ ${drawing ? `<section class="wrap section" style="padding-top: 112px; display: f
 
   const names = home.contributors;
   const footer = `<p id="credits">${home.html.replace(/<\/?p>/g, '').trim()} Started in 1997 by ${esc(home.founder)}. Thanks to ${esc(names.slice(0, -1).join(', '))} and ${esc(names.at(-1))}. <a href="${url('/contributing.html')}">Contributing</a></p>`;
-  return layout({ title: 'The Cord Suit', section: null, body, footer });
+  return layout({ title: 'The Cord Suit', section: null, body, footer, source: 'index.md' });
 }
 
 // A setlist entry, linked if it is a song with a page.
@@ -272,7 +277,7 @@ ${r.articles.length ? `<div>${label('Articles about this record')}${linkList(r.a
 
 ${pager(prev && { href: recordUrl(prev), img: coverUrl(prev), label: prev.year, title: prev.title },
     next && { href: recordUrl(next), img: coverUrl(next), label: next.year, title: next.title })}`;
-  return layout({ title: r.title, section: 'discography', body });
+  return layout({ title: r.title, section: 'discography', body, source: srcOf(r) });
 }
 
 // ------------------------------------------------------------------ songs
@@ -366,7 +371,7 @@ ${s.gigs.map(g => `<a href="${url(`/gigs/${g.slug}.html`)}"><span class="when sm
 ${album ? pager({ href: recordUrl(album.record), label: 'Back to the record', title: album.record.title },
     nextSong && { href: songUrl(nextSong), label: `Track ${nextN}`, title: nextSong.title })
     : pager({ href: url('/songs/'), label: 'All songs', title: 'Songs' }, null)}`;
-  return layout({ title: s.title, section: 'songs', body });
+  return layout({ title: s.title, section: 'songs', body, source: srcOf(s) });
 }
 
 // ------------------------------------------------------------------ articles
@@ -429,7 +434,7 @@ ${aside}
 </section>
 ${pager(opts.prev && { href: articleUrl(opts.prev), label: 'Previous', title: opts.prev.title },
     opts.next && { href: articleUrl(opts.next), label: 'Next', title: opts.next.title })}`;
-  return layout({ title: a.title, section: opts.section, body });
+  return layout({ title: a.title, section: opts.section, body, source: srcOf(a) });
 }
 
 // ------------------------------------------------------------------ gigs
@@ -490,7 +495,7 @@ ${g.body.trim() ? `<div class="prose" style="margin-top: 48px">${g.html}</div>` 
 </section>
 ${pager(prev && { href: gigUrl(prev), label: fmtDate(prev.date), title: prev.venue },
     next && { href: gigUrl(next), label: fmtDate(next.date), title: next.venue })}`;
-  return layout({ title: `${g.venue}, ${fmtDate(g.date)}`, section: 'gigs', body });
+  return layout({ title: `${g.venue}, ${fmtDate(g.date)}`, section: 'gigs', body, source: srcOf(g) });
 }
 
 // ------------------------------------------------------------------ books
@@ -550,7 +555,7 @@ ${reviews ? `${label('Reviews')}${reviews.subsections.map(s => `<details><summar
 </dl></div></aside>
 </section>
 ${pager(null, other && { href: bookUrl(other), label: 'Other book', title: other.title, img: url(`/bibliography/${other.cover}`) })}`;
-  return layout({ title: b.title, section: 'bibliography', body });
+  return layout({ title: b.title, section: 'bibliography', body, source: srcOf(b) });
 }
 
 // ------------------------------------------------------------------ drawings
@@ -568,7 +573,7 @@ ${label('A–Z')}
 ${sorted.map(d => `<figure><a href="${img(d)}"><img src="${img(d)}" alt="${esc(d.title)}, a drawing by David Berman" loading="lazy"></a><figcaption>${esc(d.title)}</figcaption></figure>`).join('\n')}
 </div>
 </section>`;
-  return layout({ title: 'Drawings', section: 'drawings', body });
+  return layout({ title: 'Drawings', section: 'drawings', body, source: 'drawings/index.md' });
 }
 
 // ------------------------------------------------------------------ tablature
@@ -670,17 +675,17 @@ ${songShapes(tab, s.heading)}
   }).join('\n')}
 </div>
 </div>`;
-  return layout({ title: `${tab.albumTitle} guitar chords`, section: 'tablature', body,
+  return layout({ title: `${tab.albumTitle} guitar chords`, section: 'tablature', body, source: srcOf(tab),
     footer: `<p>The Cord Suit, a Silver Jews archive since 1997. Tabs are fan transcriptions and may be wrong. <a href="${url('/#credits')}">Credits and contributors</a> · <a href="${url('/contributing.html')}">Contributing</a></p>` });
 }
 
 // ------------------------------------------------------------------ news and reviews
 
 // A standalone page of prose, such as the contributing guide.
-export function textPage({ title, html }) {
+export function textPage({ title, html, source }) {
   const body = `${hero({ crumb: 'The Cord Suit', title })}
 <section class="wrap section first"><div class="prose">${html}</div></section>`;
-  return layout({ title, section: null, body });
+  return layout({ title, section: null, body, source });
 }
 
 export function listPage({ title, crumb, items, section, note }) {
