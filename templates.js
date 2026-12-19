@@ -446,7 +446,7 @@ ${meta([plural(site.gigs.length, 'show'), plural(withSet, 'setlist'), '2006'])}
 <div class="main">
 ${legs.map((leg, i) => `<h2 style="margin: ${i ? '56px' : '0'} 0 12px; font-size: 28px; line-height: 1.1">${esc(leg)}</h2>
 <div class="list">
-${site.gigs.filter(g => g.tour === leg).map(g => `<a class="row" style="flex-wrap: wrap; gap: 4px 20px" href="${gigUrl(g)}"><span class="when">${fmtDate(g.date, true)}</span><span style="flex: 1 1 220px"><span style="font-weight: 500">${esc(g.venue)}</span>, ${esc(g.location)}</span><span class="tag${setlistSize(g) ? '' : ' grey'}">${setlistSize(g) ? plural(setlistSize(g), 'song') : 'No setlist'}</span></a>`).join('\n')}
+${site.gigs.filter(g => g.tour === leg).map(g => `<a class="row" style="flex-wrap: wrap; gap: 4px 20px" href="${gigUrl(g)}"><span class="when">${fmtDate(g.date, true)}</span><span style="flex: 1 1 220px"><span style="font-weight: 500">${esc(g.venue)}</span>, ${esc(g.location)}</span>${g.videos?.length ? '<span class="tag">Recording</span>' : ''}<span class="tag${setlistSize(g) ? '' : ' grey'}">${setlistSize(g) ? plural(setlistSize(g), 'song') : 'No setlist'}</span></a>`).join('\n')}
 </div>`).join('\n')}
 </div>
 <aside class="aside">
@@ -459,6 +459,18 @@ ${site.tours.map(t => `<div>${label(`Tour dates, ${esc(t.name)}`)}
 </aside>
 </section>`;
   return layout({ title: 'Gigs', section: 'gigs', body });
+}
+
+// The first video is embedded unless its uploader has turned embedding off (embed: false).
+function videos(g) {
+  const [first] = g.videos;
+  const embed = first.embed !== false
+    ? `<iframe class="video" src="https://www.youtube-nocookie.com/embed/${esc(first.id)}" title="${esc(`${first.title}, ${g.venue}`)}" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe>`
+    : '';
+  return `<h3 class="label" style="margin-top: 48px">Recordings</h3>
+${embed}
+<ol class="list">${g.videos.map((v, k) => `<li class="row"><span class="n">${k + 1}</span><span class="t"><a href="https://www.youtube.com/watch?v=${esc(v.id)}">${esc(v.title)}</a><span class="note" style="display: block; margin: 4px 0 0">${[v.by, v.length, v.note].filter(Boolean).map(esc).join(' · ')}</span></span></li>`).join('')}</ol>
+<p class="note">On YouTube, uploaded by fans.</p>`;
 }
 
 export function gigPage(g, site) {
@@ -478,6 +490,7 @@ ${label('Setlist')}
 ${g.setlist?.length ? `<ol class="list">${items(g.setlist, 0)}</ol>` : '<p class="note" style="border-top: 2px solid var(--ink); padding-top: 14px; margin: 0">No setlist in the archive.</p>'}
 ${g.encore?.length ? `<h3 class="label" style="margin-top: 32px">Encore</h3><ol class="list">${items(g.encore, g.setlist?.length ?? 0)}</ol>` : ''}
 ${src ? `<p class="note">Source: ${src}</p>` : ''}
+${g.videos?.length ? videos(g) : ''}
 ${g.body.trim() ? `<div class="prose" style="margin-top: 48px">${g.html}</div>` : ''}
 </div>
 <aside class="aside"><div>${label(esc(g.tour))}<div class="list">${leg.map(x =>

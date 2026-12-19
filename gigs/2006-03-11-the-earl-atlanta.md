@@ -22,6 +22,11 @@ setlist:
   - Buckingham Rabbit
 encore:
   - Sometimes a Pony Gets Depressed
+videos:
+  - id: QWzDwbDs5yw
+    title: "Full show (audio)"
+    by: "Acid Casualties: The Live Pavement Archive"
+    length: "1:08:03"
 category: gigs
 ---
 

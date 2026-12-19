@@ -25,6 +25,15 @@ encore:
   - Sometimes a Pony Gets Depressed
 source:
   name: Soi Disantra
+videos:
+  - id: ZS2ZzWbciAs
+    title: "O Captain! My Captain!"
+    by: "David Malitz"
+    length: "2:46"
+  - id: CYLgB2cGaA8
+    title: "Trains Across the Sea"
+    by: "postmodernfossil"
+    length: "3:52"
 category: gigs
 ---
 

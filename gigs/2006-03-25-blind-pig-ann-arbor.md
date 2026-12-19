@@ -24,6 +24,11 @@ setlist:
   - Sometimes a Pony Gets Depressed
 source:
   name: Thunder Down Country
+videos:
+  - id: KsPW6AdExuY
+    title: "Full show (audio)"
+    by: "Acid Casualties: The Live Pavement Archive"
+    length: "1:10:17"
 category: gigs
 ---
 

@@ -43,6 +43,7 @@ Files rewritten by the script have their front matter re-serialised, so quoting 
 - `index.md`: dropped the Jekyll layout.
 - *(by hand)* All US and UK locations now use "City, ST" with a comma.
 - *(by hand)* `2006-03-12-grey-eagle-tavern-and-music-hall.md`: venue `&amp;` changed to `&`.
+- *(by hand)* 11 gigs gained a `videos:` list of fan recordings on YouTube (`id`, `title`, `by`, `length`, optional `note` and `embed: false`): 40 Watt, The Earl, Grey Eagle, Satellite Ballroom, Webster Hall (18 Mar), Starlight Ballroom, Ottobar, Blind Pig, Bluebird, Scala (24 Apr) and Mofo Fest. Each was matched by its title and description.
 
 ## articles/
 

@@ -57,6 +57,10 @@ async function main() {
       // A cover is written "Title (Artist)" and need not match a song.
       if (!knownTitles.has(s) && !/\(.+\)$/.test(s)) err(g.file, `setlist entry is not a known song title: ${s}`);
     }
+    for (const v of d.videos ?? []) {
+      if (!/^[\w-]{11}$/.test(v.id ?? '')) err(g.file, `bad YouTube id ${v.id}`);
+      for (const k of ['title', 'by', 'length']) if (!v[k]) err(g.file, `video ${v.id} missing ${k}`);
+    }
   }
 
   for (const a of await readDir('articles')) {
