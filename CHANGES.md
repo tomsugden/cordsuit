@@ -51,6 +51,8 @@ Files rewritten by the script have their front matter re-serialised, so quoting 
 - *(by hand)* Setlists from setlist.fm added to 17 gigs that had none: Exit/In, Metro, Wonder Ballroom, The Casbah, Hailey's, Emo's, Walter's on Washington, Variety Playhouse, Horizon Records / Bohemian Cafe, Black Cat, Music Hall of Williamsburg, Middle East (2008), Lee's Palace, Crystal Ballroom, Pocket Club (Barcelona), Scala (24 Apr 2006) and Green Man. setlist.fm setlists marked incomplete, or with three songs or fewer, were not used. The "Setlist unknown." line was removed from Scala and Pocket Club.
 - *(by hand)* `2006-03-18-webster-hall-new-york.md`: setlist reordered to match setlist.fm and the timestamps of the full-show recording on YouTube.
 - *(by hand)* `2008-09-11-cats-cradle-carrboro.md`: last three songs marked as the encore, as on setlist.fm.
+- *(by hand)* `2006-03-17-webster-hall-new-york.md`: setlist replaced with setlist.fm's (adds "Inside the Golden Days of Missing You" as song 2; Punks, Pony and There is a Place are the encore). Source set to setlist.fm.
+- *(by hand)* `2006-03-12-grey-eagle-tavern-and-music-hall.md`: removed "I'm Getting Back Into Getting Back Into You" and "The Poor, The Fair and The Good", which are not in the full-show video or on setlist.fm.
 - *(by hand)* Green Man 2006 moved from "Powys, Wales" to "Crickhowell, UK" (Glanusk Park), as on setlist.fm and the BBC broadcast recording. File renamed to `2006-08-19-green-man-festival-crickhowell.md`.
 - *(by hand)* All Tomorrow's Parties 2008 dated 18 May from setlist.fm (was the 16 May placeholder). File renamed to `2008-05-18-all-tomorrows-parties-minehead.md`.
 - *(by hand)* `2006-06-26-pocket-club-barcelona-spain.md`: notes that setlist.fm gives the venue as Sala Apolo.

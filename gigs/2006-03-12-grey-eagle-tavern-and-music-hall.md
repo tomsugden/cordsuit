@@ -13,10 +13,8 @@ setlist:
   - Black and Brown Blues
   - Smith & Jones Forever
   - Pet Politics
-  - I'm Getting Back Into Getting Back Into You
   - Horseleg Swastikas
   - Sleeping is the Only Love
-  - The Poor, The Fair and The Good
 encore:
   - Trains Across the Sea
   - Punks in the Beerlight
