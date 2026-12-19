@@ -20,6 +20,15 @@ setlist:
   - I Loved Them Every One (T.G. Sheppard cover)
 encore:
   - Buckingham Rabbit
+videos:
+  - id: UWCGcJLQ-04
+    title: "Full show, part 1 of 2 (audio)"
+    by: "bristone8"
+    length: "35:25"
+  - id: HxQj13Xtkt0
+    title: "Full show, part 2 of 2 (audio)"
+    by: "bristone8"
+    length: "32:00"
 category: gigs
 ---
 

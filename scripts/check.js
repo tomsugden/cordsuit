@@ -45,17 +45,15 @@ async function main() {
   for (const g of await readDir('gigs')) {
     const d = g.data;
     if (g.slug === 'index') continue;
-    if (g.slug === 'tours') {
-      for (const t of d.tours ?? []) for (const x of t.dates) {
-        if (!ISO.test(x.date)) err(g.file, `bad date ${x.date}`);
-      }
-      continue;
-    }
     for (const k of ['venue', 'location', 'date', 'tour']) if (!d[k]) err(g.file, `missing ${k}`);
     if (!ISO.test(d.date) || !g.slug.startsWith(d.date)) err(g.file, `date ${d.date} must be YYYY-MM-DD and match the filename`);
     for (const s of [...(d.setlist ?? []), ...(d.encore ?? [])]) {
       // A cover is written "Title (Artist)" and need not match a song.
       if (!knownTitles.has(s) && !/\(.+\)$/.test(s)) err(g.file, `setlist entry is not a known song title: ${s}`);
+    }
+    for (const v of d.videos ?? []) {
+      if (!/^[\w-]{11}$/.test(v.id ?? '')) err(g.file, `bad YouTube id ${v.id}`);
+      for (const k of ['title', 'by', 'length']) if (!v[k]) err(g.file, `video ${v.id} missing ${k}`);
     }
   }
 

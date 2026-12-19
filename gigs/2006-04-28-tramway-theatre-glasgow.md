@@ -1,6 +1,6 @@
 ---
 venue: Tramway Theatre
-location: Glasgow
+location: Glasgow, UK
 date: 2006-04-28
 tour: UK, April 2006
 setlist:

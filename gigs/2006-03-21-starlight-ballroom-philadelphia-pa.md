@@ -24,6 +24,12 @@ encore:
   - Sometimes a Pony Gets Depressed
 source:
   name: Soi Disantra
+videos:
+  - id: exwzc6myZ1w
+    title: "Full show (audio)"
+    by: "Acid Casualties: The Live Pavement Archive"
+    length: "1:08:08"
+    note: "Dated March 20 on YouTube"
 category: gigs
 ---
 

@@ -22,6 +22,11 @@ setlist:
 encore:
   - Pet Politics
   - Punks in the Beerlight
+videos:
+  - id: BXGwjxX1fL0
+    title: "Full show (audio)"
+    by: "demarestfarmer’s OOP Sprouts"
+    length: "1:11:21"
 category: gigs
 ---
 

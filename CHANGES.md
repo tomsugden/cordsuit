@@ -40,9 +40,16 @@ Files rewritten by the script have their front matter re-serialised, so quoting 
 - `2006-04-15-high-noon-saloon-madison.md`: was empty. Venue, location and date filled in from the filename. No setlist.
 - `template.md`: deleted. It was an empty template, not a gig.
 - `tours.md`: the two date lists (2008 dates and a 2006 wiki table) moved into a `tours:` front matter list. The body was emptied.
+- *(by hand)* `tours.md`: deleted once every date in it had its own gig page (below). The gigs index no longer shows a "Tour dates" sidebar.
 - `index.md`: dropped the Jekyll layout.
 - *(by hand)* All US and UK locations now use "City, ST" with a comma.
 - *(by hand)* `2006-03-12-grey-eagle-tavern-and-music-hall.md`: venue `&amp;` changed to `&`.
+- *(by hand)* 11 gigs gained a `videos:` list of fan recordings on YouTube (`id`, `title`, `by`, `length`, optional `note` and `embed: false`): 40 Watt, The Earl, Grey Eagle, Satellite Ballroom, Webster Hall (18 Mar), Starlight Ballroom, Ottobar, Blind Pig, Bluebird, Scala (24 Apr) and Mofo Fest. Each was matched by its title and description.
+- *(by hand)* 53 new gig pages: the 13 Summer 2006 and 38 Autumn 2008 dates from `tours.md`, plus two shows found only on YouTube (Crystal Ballroom, Portland, 2006-09-08; Maxwell's, Hoboken, 2008-09-08). Venue and city are split, and some names tidied: "Borlange" → "Borlänge", "Middle East Boston" → "Middle East, Cambridge, MA" (where the club is), "Trash Pop w/ Quart Fest" → "Trash Pop, Quart Festival". Only Cat's Cradle 2008 has a setlist, from the taper's notes on its recording. About 20 have `videos:`.
+- *(by hand)* 18 new gig pages for "UK, Ireland and Europe, May 2008", from the tour list Drowned in Sound and Gigwise published on 13 March 2008 (London at ULU, where it moved from the indigO2). Each page cites the announcement as its source. The ATP page uses 16 May, the festival's first day, because the day of the set is not known.
+- *(by hand)* New tour legs: "Europe, Israel and US, July–August 2006" (Manchester moved here from "Later in 2006"), "US West Coast, September 2006" (Fonda Theatre moved here), "North America, August–October 2008". "Later in 2006" no longer exists.
+- *(by hand)* Locations given a region: Manchester, Edinburgh, Glasgow → ", UK"; Los Angeles → ", CA".
+- *(by hand)* `2006-03-19-middle-east-club-massachusetts.md` and `2006-04-27-the-bongo-club-edinburgh.md` gained a `videos:` clip each.
 
 ## articles/
 
