@@ -79,6 +79,14 @@ async function main() {
     for (const [, h] of t.body.matchAll(/^## (.+)$/gm)) {
       if (!tracks.has(normTitle(h))) err(t.file, `heading is not a track on ${album.data.title} or a song: ${h}`);
     }
+    const headings = new Set([...t.body.matchAll(/^## (.+)$/gm)].map(m => m[1].trim()));
+    for (const s of t.data.shapes ?? []) {
+      if (!headings.has(s.song)) err(t.file, `shapes: no "## ${s.song}" heading`);
+      if (!s.tuning) err(t.file, `shapes: ${s.song} has no tuning`);
+      for (const [name, f] of Object.entries(s.chords ?? {})) {
+        if (!/^(x|\d{1,2})( (x|\d{1,2})){5}$/.test(String(f).trim())) err(t.file, `shapes: ${s.song} ${name} needs six frets or x: ${f}`);
+      }
+    }
   }
 
   const drawings = await readDoc('drawings/index.md');

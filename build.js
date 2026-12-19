@@ -97,14 +97,15 @@ function tabSections(tab, songsByNorm) {
   return tab.body.split(/^## /m).slice(1).map(part => {
     const [heading, ...rest] = part.split('\n');
     const text = rest.join('\n');
-    const excerpt = text.replace(/<pre>[\s\S]*?<\/pre>/g, '').split('\n')
+    const excerpt = text.replace(/<pre>[\s\S]*?<\/pre>/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').split('\n')
       .map(l => l.replace(/\s+$/, '')).filter(Boolean).slice(0, 6).join('\n');
-    // "Verse: C Em F C" lines become the progression list; the rest is rendered as markdown.
+    // "Verse: C Em F C" lines outside <pre> become the progression list; the rest is rendered as markdown.
     const progression = [];
-    const rest2 = text.replace(/^(Verse|Chorus|Intro|Outro|Bridge)([^:\n]{0,20}):[ \t]*(\S.*?)[ \t]*$/gm, (m, k, extra, v) => {
-      progression.push([(k + extra).trim(), v]);
-      return '';
-    });
+    const rest2 = text.split(/(<pre>[\s\S]*?<\/pre>)/).map(part => part.startsWith('<pre>') ? part
+      : part.replace(/^(Verse|Chorus|Intro|Outro|Bridge)([^:\n]{0,20}):[ \t]*(\S.*?)[ \t]*$/gm, (m, k, extra, v) => {
+        progression.push([(k + extra).trim(), v]);
+        return '';
+      })).join('');
     return { heading: heading.trim(), id: slugify(heading), text, excerpt, progression, html: md(rest2),
       song: songsByNorm.get(normTitle(heading)) };
   });

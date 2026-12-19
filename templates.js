@@ -581,12 +581,15 @@ const SHAPES = {
 
 export function chordsIn(text) {
   const found = new Set();
-  for (const [, c] of text.matchAll(/(?<![\w#])([A-G][#b]?(?:maj7|m7|m|7|sus[24]|add9|6)?)(?![\w#])/g)) found.add(c);
+  // Skip tab staff lines such as "B|--5--|": their string names are not chords.
+  text = text.replace(/^\s*[A-Ga-g][#b]?\|.*$/gm, '');
+  // "B string" names a string, not a chord.
+  for (const [, c] of text.matchAll(/(?<![\w#])([A-G][#b]?(?:maj7|m7|m|7|sus[24]|add9|6)?)(?![\w#]|\s+strings?\b)/g)) found.add(c);
   return [...found].filter(c => SHAPES[c]);
 }
 
-function chordSvg(name) {
-  const frets = SHAPES[name].split('').map(c => c === 'x' ? null : Number(c));
+// frets: low string to high, numbers or null (not played). note: a line under the name, e.g. the tuning.
+function chordSvg(name, frets = SHAPES[name].split('').map(c => c === 'x' ? null : Number(c)), note = '') {
   const played = frets.filter(f => f > 0);
   const base = Math.max(...played) > 4 ? Math.min(...played) : 1;
   const x = i => 10 + i * 11;
@@ -597,8 +600,19 @@ function chordSvg(name) {
   const marks = frets.map((f, i) => f === null ? `<text x="${x(i)}" y="10" text-anchor="middle">×</text>`
     : f === 0 ? `<circle cx="${x(i)}" cy="6" r="3" fill="none" />`
     : `<circle cx="${x(i)}" cy="${y(f)}" r="4.5" fill="currentColor" />`).join('');
-  const baseLabel = base > 1 ? `<text x="68" y="${y(base) + 4}">${base}fr</text>` : '';
-  return `<figure><svg width="84" height="90" viewBox="0 0 84 90" role="img" aria-label="${esc(name)} chord: ${SHAPES[name]}" stroke="currentColor" font-family="IBM Plex Mono, monospace" font-size="9">${lines.join('')}${marks}${baseLabel}</svg><figcaption>${esc(name)}</figcaption></figure>`;
+  const baseLabel = base > 1 ? `<text x="73" y="${y(base) + 3}">${base}fr</text>` : '';
+  const label = frets.map(f => f ?? 'x').join(' ');
+  return `<figure><svg width="96" height="90" viewBox="0 0 96 90" role="img" aria-label="${esc(name)} chord${note ? `, ${esc(note)}` : ''}: ${label}" stroke="currentColor" font-family="IBM Plex Mono, monospace" font-size="9">${lines.join('')}${marks}${baseLabel}</svg><figcaption>${esc(name)}${note ? `<br><span class="small">${esc(note)}</span>` : ''}</figcaption></figure>`;
+}
+
+// Front matter "shapes" entries for one song, as diagrams with the tuning under each.
+function songShapes(tab, heading) {
+  const sets = (tab.shapes ?? []).filter(s => s.song === heading);
+  if (!sets.length) return '';
+  const figs = sets.flatMap(s => Object.entries(s.chords).map(([name, f]) =>
+    chordSvg(name, String(f).trim().split(/\s+/).map(v => v === 'x' ? null : Number(v)),
+      [s.guitar, s.tuning].filter(Boolean).join(', '))));
+  return `<div class="chords" style="margin-bottom: 24px">${figs.join('')}</div>`;
 }
 
 const tabUrl = t => url(`/tablature/${t.slug}.html`);
@@ -618,7 +632,8 @@ ${site.tabs.map(t => `<a href="${tabUrl(t)}"><img src="${coverUrl(t.albumRecord)
 export function tabPage(tab, site) {
   const r = tab.albumRecord;
   const switcher = site.tabs.map(t => `<a href="${tabUrl(t)}"${t === tab ? ' aria-current="page"' : ''} style="padding: 10px 14px; border: 1px solid var(--placeholder)">${esc(t.albumTitle)}</a>`).join('');
-  const shapes = chordsIn(tab.sections.map(s => s.text).join('\n'));
+  // Chord diagrams are standard-tuning shapes, so leave out songs in other tunings.
+  const shapes = chordsIn(tab.sections.filter(s => !/^tuning:?[ \t]+(?![ \t]|standard)/im.test(s.text)).map(s => s.text).join('\n'));
 
   const body = `<section class="hero with-image"><div class="wrap" style="justify-content: space-between">
 <div style="flex: 1 1 520px">${`<p class="crumb"><a href="${url('/tablature/')}">Tablature</a> / Guitar chords</p><h1>${esc(tab.albumTitle)}</h1>`}</div>
@@ -630,7 +645,7 @@ ${meta(['Standard tuning unless noted', plural(tab.sections.length, 'song'), 'Tr
 <div class="wrap cols" style="padding-top: 56px">
 <aside class="aside" style="flex: 1 1 220px; max-width: 260px">
 <div>${label('Songs')}<ol class="list">${tab.sections.map(s => `<li style="padding: 7px 0"><a href="#${s.id}">${esc(s.heading)}</a></li>`).join('')}</ol></div>
-${shapes.length ? `<div>${label('Shapes on this page')}<div class="chords" style="border-top: 2px solid var(--ink); padding-top: 16px">${shapes.map(chordSvg).join('')}</div></div>` : ''}
+${shapes.length ? `<div>${label('Shapes on this page')}<div class="chords" style="border-top: 2px solid var(--ink); padding-top: 16px">${shapes.map(c => chordSvg(c)).join('')}</div></div>` : ''}
 </aside>
 <div class="main" style="flex: 999 1 560px; border-top: 2px solid var(--ink)">
 ${tab.sections.map(s => {
@@ -642,6 +657,7 @@ ${tab.sections.map(s => {
 </div>
 ${s.progression.length ? `<dl style="margin: 0 0 20px; display: grid; grid-template-columns: 88px minmax(0, 1fr); gap: 8px 16px; align-items: baseline">${s.progression.map(([k, v]) =>
       `<dt class="small" style="text-transform: uppercase; letter-spacing: 0.08em">${esc(k)}</dt><dd style="margin: 0; font-family: var(--mono); font-size: 16px; font-weight: 500">${esc(v)}</dd>`).join('')}</dl>` : ''}
+${songShapes(tab, s.heading)}
 <div class="prose tab-body">${s.html}</div>
 </section>`;
   }).join('\n')}
