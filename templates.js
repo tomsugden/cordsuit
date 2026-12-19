@@ -581,6 +581,8 @@ const SHAPES = {
 
 export function chordsIn(text) {
   const found = new Set();
+  // Skip tab staff lines such as "B|--5--|": their string names are not chords.
+  text = text.replace(/^\s*[A-Ga-g][#b]?\|.*$/gm, '');
   for (const [, c] of text.matchAll(/(?<![\w#])([A-G][#b]?(?:maj7|m7|m|7|sus[24]|add9|6)?)(?![\w#])/g)) found.add(c);
   return [...found].filter(c => SHAPES[c]);
 }
@@ -618,7 +620,8 @@ ${site.tabs.map(t => `<a href="${tabUrl(t)}"><img src="${coverUrl(t.albumRecord)
 export function tabPage(tab, site) {
   const r = tab.albumRecord;
   const switcher = site.tabs.map(t => `<a href="${tabUrl(t)}"${t === tab ? ' aria-current="page"' : ''} style="padding: 10px 14px; border: 1px solid var(--placeholder)">${esc(t.albumTitle)}</a>`).join('');
-  const shapes = chordsIn(tab.sections.map(s => s.text).join('\n'));
+  // Chord diagrams are standard-tuning shapes, so leave out songs in other tunings.
+  const shapes = chordsIn(tab.sections.filter(s => !/^tuning:?[ \t]+(?![ \t]|standard)/im.test(s.text)).map(s => s.text).join('\n'));
 
   const body = `<section class="hero with-image"><div class="wrap" style="justify-content: space-between">
 <div style="flex: 1 1 520px">${`<p class="crumb"><a href="${url('/tablature/')}">Tablature</a> / Guitar chords</p><h1>${esc(tab.albumTitle)}</h1>`}</div>
