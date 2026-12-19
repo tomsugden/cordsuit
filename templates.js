@@ -56,7 +56,7 @@ export function layout({ title, section, body, footer }) {
 ${body}
 </main>
 <footer class="wrap site-footer">
-${footer ?? `<p>The Cord Suit, a Silver Jews archive since 1997. <a href="${url('/#credits')}">Credits and contributors</a></p>`}
+${footer ?? `<p>The Cord Suit, a Silver Jews archive since 1997. <a href="${url('/#credits')}">Credits and contributors</a> · <a href="${url('/contributing.html')}">Contributing</a></p>`}
 </footer>
 </body>
 </html>
@@ -175,7 +175,7 @@ ${drawing ? `<section class="wrap section" style="padding-top: 112px; display: f
 </section>` : ''}`;
 
   const names = home.contributors;
-  const footer = `<p id="credits">${home.html.replace(/<\/?p>/g, '').trim()} Started in 1997 by ${esc(home.founder)}. Thanks to ${esc(names.slice(0, -1).join(', '))} and ${esc(names.at(-1))}.</p>`;
+  const footer = `<p id="credits">${home.html.replace(/<\/?p>/g, '').trim()} Started in 1997 by ${esc(home.founder)}. Thanks to ${esc(names.slice(0, -1).join(', '))} and ${esc(names.at(-1))}. <a href="${url('/contributing.html')}">Contributing</a></p>`;
   return layout({ title: 'The Cord Suit', section: null, body, footer });
 }
 
@@ -671,10 +671,17 @@ ${songShapes(tab, s.heading)}
 </div>
 </div>`;
   return layout({ title: `${tab.albumTitle} guitar chords`, section: 'tablature', body,
-    footer: `<p>The Cord Suit, a Silver Jews archive since 1997. Tabs are fan transcriptions and may be wrong. <a href="${url('/#credits')}">Credits and contributors</a></p>` });
+    footer: `<p>The Cord Suit, a Silver Jews archive since 1997. Tabs are fan transcriptions and may be wrong. <a href="${url('/#credits')}">Credits and contributors</a> · <a href="${url('/contributing.html')}">Contributing</a></p>` });
 }
 
 // ------------------------------------------------------------------ news and reviews
+
+// A standalone page of prose, such as the contributing guide.
+export function textPage({ title, html }) {
+  const body = `${hero({ crumb: 'The Cord Suit', title })}
+<section class="wrap section first"><div class="prose">${html}</div></section>`;
+  return layout({ title, section: null, body });
+}
 
 export function listPage({ title, crumb, items, section, note }) {
   const body = `${hero({ crumb, title })}
