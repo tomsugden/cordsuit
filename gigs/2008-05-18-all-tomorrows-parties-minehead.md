@@ -1,7 +1,7 @@
 ---
 venue: "All Tomorrow's Parties"
 location: "Minehead, UK"
-date: 2008-05-16
+date: 2008-05-18
 tour: "UK, Ireland and Europe, May 2008"
 source:
   name: "Drowned in Sound tour announcement"
@@ -26,4 +26,4 @@ videos:
 category: gigs
 ---
 
-Explosions in the Sky curated the festival, at Butlins, 16–18 May. The day of the Silver Jews set is not known; this page uses the first day.
+Explosions in the Sky curated the festival, at Butlins, 16–18 May. The date of the Silver Jews set is from setlist.fm.

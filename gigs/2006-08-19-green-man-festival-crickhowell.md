@@ -1,8 +1,20 @@
 ---
 venue: "Green Man Festival"
-location: "Powys, Wales"
+location: "Crickhowell, UK"
 date: 2006-08-19
 tour: "Europe, Israel and US, July–August 2006"
+setlist:
+  - "Trains Across the Sea"
+  - "Slow Education"
+  - "Sometimes a Pony Gets Depressed"
+  - "Punks in the Beerlight"
+  - "Animal Shapes"
+  - "New Orleans"
+  - "Dallas"
+  - "Room Games and Diamond Rain"
+source:
+  name: setlist.fm
+  url: https://www.setlist.fm/setlist/silver-jews/2006/glanusk-park-crickhowell-wales-2bf330ee.html
 videos:
   - id: pUBWN0gjiio
     title: "BBC Radio 1 broadcast, part of the set (audio)"
@@ -22,3 +34,5 @@ videos:
     length: "2:12"
 category: gigs
 ---
+
+At Glanusk Park.
