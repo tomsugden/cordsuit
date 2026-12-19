@@ -632,8 +632,10 @@ ${site.tabs.map(t => `<a href="${tabUrl(t)}"><img src="${coverUrl(t.albumRecord)
 export function tabPage(tab, site) {
   const r = tab.albumRecord;
   const switcher = site.tabs.map(t => `<a href="${tabUrl(t)}"${t === tab ? ' aria-current="page"' : ''} style="padding: 10px 14px; border: 1px solid var(--placeholder)">${esc(t.albumTitle)}</a>`).join('');
-  // Chord diagrams are standard-tuning shapes, so leave out songs in other tunings.
-  const shapes = chordsIn(tab.sections.filter(s => !/^tuning:?[ \t]+(?![ \t]|standard)/im.test(s.text)).map(s => s.text).join('\n'));
+  // Chord diagrams are standard-tuning shapes, so leave out songs in other tunings,
+  // and songs with their own shapes in front matter (drawn in the song's section).
+  const own = new Set((tab.shapes ?? []).map(s => s.song));
+  const shapes = chordsIn(tab.sections.filter(s => !own.has(s.heading) && !/^tuning:?[ \t]+(?![ \t]|standard)/im.test(s.text)).map(s => s.text).join('\n'));
 
   const body = `<section class="hero with-image"><div class="wrap" style="justify-content: space-between">
 <div style="flex: 1 1 520px">${`<p class="crumb"><a href="${url('/tablature/')}">Tablature</a> / Guitar chords</p><h1>${esc(tab.albumTitle)}</h1>`}</div>
